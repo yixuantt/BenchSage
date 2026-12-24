@@ -7,6 +7,8 @@ description: Design research tasks whose output is a typed configuration, databa
 
 Structured research-artifact tasks evaluate an agent's capability to extract quantitative scientific parameters, populate relational databases from academic literature, generate typed simulation configuration files, and produce mechanically verifiable analysis tables. Tasks enforce strict schema conformance, referential integrity, and executable analysis reproduction.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [stress-test-extensions](../../references/stress-test-extensions.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -5,6 +5,8 @@ description: Design web-search tasks where success depends on clarification, vis
 
 # Interactive and Multimodal Search
 
+- **References**: [decision-patterns](../../references/decision-patterns.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

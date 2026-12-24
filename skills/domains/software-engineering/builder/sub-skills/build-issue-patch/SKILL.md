@@ -7,6 +7,8 @@ description: Turn an issue-to-patch design into pinned task rows, reproducible r
 
 The issue-patch builder turns repository bug designs into reproducible task packages. Builders freeze authentic software codebases, extract dual-gate evaluation test partitions, implement git patch application runners, and configure regression test oracles conforming to `contracts/task_package.md`.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [specialized-oracles](../../references/specialized-oracles.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

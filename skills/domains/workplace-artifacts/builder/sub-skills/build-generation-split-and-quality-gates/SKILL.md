@@ -7,6 +7,8 @@ description: Builds versioned benchmark task families from mined or generated ca
 
 This procedure implements the construction, quality gating, difficulty calibration, and split partitioning of workplace benchmark task families. Builders convert candidate tasks from procedural generators or mined repositories into production task packages, ensuring lineage-disjoint train/test splits and empirical solver calibration.
 
+- **References**: [family-builder-run](../../references/family-builder-run.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

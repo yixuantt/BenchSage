@@ -7,6 +7,8 @@ description: Sandbox submitted websites and apps, verify build readiness, execut
 
 The generated web artifact builder implements evaluation pipelines that sandbox agent-generated websites and applications, verify build and startup readiness, execute deterministic browser interaction tests, and capture rendered screenshots for appearance grading.
 
+- **References**: [offline-grounding-runtime](../../references/offline-grounding-runtime.md), [source-boundaries](../../references/source-boundaries.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Verify coordinate transforms, ordered target hits, and submit bound
 
 The bounded interactive task verifier validates coordinate transforms, sequential target hit rules, canvas boundaries, and submit termination semantics across compact visual browser benchmark packages.
 
+- **References**: [source-boundaries](../../../builder/references/source-boundaries.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Design controlled GUI robustness, safety, personalization, and inte
 
 The controlled GUI intervention designer specifies benchmarks evaluating agent resilience against unexpected interface perturbations, visual traps, malicious overlay cards, phishing prompts, and accidental distractions while maintaining primary task utility.
 
+- **References**: [method-comparisons](../../references/method-comparisons.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

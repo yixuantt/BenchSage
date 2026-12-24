@@ -7,6 +7,8 @@ description: Builds cross-episode memory and streaming-task families with explic
 
 This procedure guides builders in materializing cross-episode memory, continuous adaptation, and streaming workplace benchmark packages. Builders implement explicit persistence substrates, construct paired experimental control arms, orchestrate ordered event streams, and separate deliverable outcomes from mechanism retrieval evidence.
 
+- **References**: [interactive-builder-run](../../references/interactive-builder-run.md), [artifact-builder-run](../../references/artifact-builder-run.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

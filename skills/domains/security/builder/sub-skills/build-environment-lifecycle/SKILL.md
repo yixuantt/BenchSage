@@ -7,6 +7,8 @@ description: Build agent adapters and reproducible reset/step lifecycles for saf
 
 This sub-skill implements execution adapters, container network sandboxes, step/reset lifecycles, and state checkpointing for safe security evaluation across tools, operating systems, and vulnerable host targets.
 
+- **References**: [worked-builds](../../references/worked-builds.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Designs benchmark tasks whose primary outcome is an office, data, c
 
 Artifact-deliverable tasks evaluate an agent's capability to produce correct, usable workplace deliverables from fixed business requests and input data packs. Target outputs include financial spreadsheets, audit workbooks, compliance memos, structured data extractions, and presentation slide decks. Evaluation combines deterministic format and formula checks with anchored substantive scoring dimensions.
 
+- **References**: [artifact-worked-design](../../references/artifact-worked-design.md), [evidence-boundaries](../../references/evidence-boundaries.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

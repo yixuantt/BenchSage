@@ -7,6 +7,8 @@ description: Verify software tasks with optimization or specialized metrics by c
 
 This procedure verifies specialized software benchmark packages involving numerical optimization, latency benchmarking, resource minimization, RTL simulation, or hardware-specific targets by enforcing functional constraint feasibility prior to metric calculation.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

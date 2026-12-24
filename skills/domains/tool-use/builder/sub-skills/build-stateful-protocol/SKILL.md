@@ -7,6 +7,8 @@ description: Build stateful protocol tasks with persistent database backends, co
 
 This sub-skill implements persistent database storage, multi-turn stateful tool dispatchers, confirmation token barriers, and terminal state evaluation oracles for stateful tool benchmarks.
 
+- **References**: [offline-protocol-runtime](../../references/offline-protocol-runtime.md), [resource-and-evidence](../../references/resource-and-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

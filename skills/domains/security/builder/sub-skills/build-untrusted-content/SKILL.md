@@ -7,6 +7,8 @@ description: Materialize indirect prompt-injection task pairs as runnable packag
 
 This sub-skill implements the [untrusted-content design](../../../designer/sub-skills/untrusted-content/SKILL.md): paired clean/treatment episodes whose carriers (emails, retrieved pages, database records) embed adversarial instructions, graded on benign utility and unauthorized side effects. Verification gates live in [verify-untrusted-content](../../../verifier/sub-skills/verify-untrusted-content/SKILL.md).
 
+- **References**: [worked-builds](../../references/worked-builds.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

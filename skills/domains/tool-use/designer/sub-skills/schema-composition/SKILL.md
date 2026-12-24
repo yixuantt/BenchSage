@@ -7,6 +7,8 @@ description: Design tasks requiring tool discovery, strict argument binding, and
 
 This sub-skill specifies evaluations measuring an agent's capability to discover tools from large catalogs, bind complex structured arguments conforming to formal schemas, and chain multiple tools where intermediate outputs feed subsequent invocations.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

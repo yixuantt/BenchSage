@@ -7,6 +7,8 @@ description: Implement reproducible agent workspaces with resettable data, expli
 
 This procedure guides builders in materializing bounded multi-source research workspace task packages conforming to `contracts/task_package.md`. Builders configure containerized multi-surface environments (scientific PDFs, SQLite databases, tabular spreadsheets, API mocks), implement typed tool interfaces, enforce execution and timeout budgets, and capture comprehensive interaction traces.
 
+- **References**: [source-workflows](../../references/source-workflows.md), [worked-implementations](../../references/worked-implementations.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

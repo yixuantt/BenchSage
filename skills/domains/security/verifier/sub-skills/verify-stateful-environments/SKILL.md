@@ -7,6 +7,8 @@ description: Verify isolated security environments using protected state, termin
 
 This procedure verifies stateful security task packages by checking isolated container networks, validating terminal exploit proof-of-concept flags, monitoring intermediate command milestones, and verifying clean environment resets.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

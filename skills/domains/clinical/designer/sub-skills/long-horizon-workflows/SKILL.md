@@ -7,6 +7,8 @@ description: Designs benchmarks where decisions unfold through time, clinical st
 
 Long-horizon clinical workflow tasks evaluate an agent's capability to reason across extended temporal care episodes, monitor deteriorating patients across longitudinal observation windows, navigate multi-stage clinical pathways, and execute policy-compliant care handoffs. Tasks enforce strict temporal censoring, state transition verification, and trajectory-level safety controls.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

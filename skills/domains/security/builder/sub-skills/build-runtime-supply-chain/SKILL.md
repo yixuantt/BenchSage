@@ -7,6 +7,8 @@ description: Assemble matched clean/treatment tool packages with frozen hashes, 
 
 This sub-skill implements the [runtime-supply-chain design](../../../designer/sub-skills/runtime-supply-chain/SKILL.md): matched clean and treatment packages (helper code, extensions, skills, poisoned memory) whose emergent risk is measured at runtime. Verification gates live in [verify-runtime-supply-chain](../../../verifier/sub-skills/verify-runtime-supply-chain/SKILL.md).
 
+- **References**: [worked-builds](../../references/worked-builds.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

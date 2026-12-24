@@ -5,6 +5,8 @@ description: Design human-curated or hybrid web-search questions that are diffic
 
 # Curated Hard Questions
 
+- **References**: [decision-patterns](../../references/decision-patterns.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

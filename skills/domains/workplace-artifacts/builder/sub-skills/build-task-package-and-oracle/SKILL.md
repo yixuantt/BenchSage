@@ -7,6 +7,8 @@ description: Packages an artifact-producing workplace task with auditable inputs
 
 This procedure specifies how builders package office document, spreadsheet, and business deliverable benchmark tasks into self-contained, reproducible task directories conforming to `contracts/task_package.md`. Builders establish immutable input packages, protected reference solutions, format-aware evaluation harnesses, and calibrated negative boundary controls.
 
+- **References**: [artifact-builder-run](../../references/artifact-builder-run.md); reference grader & fixtures: [grade_deliverable.py](../../scripts/grade_deliverable.py) ([expenses.csv](../../assets/expenses.csv), [expense_policy.json](../../assets/expense_policy.json), [expense_task_spec.json](../../assets/expense_task_spec.json), [expense_submission_valid.json](../../assets/expense_submission_valid.json), [expense_submission_boundary.json](../../assets/expense_submission_boundary.json), [expense_submission_invalid.json](../../assets/expense_submission_invalid.json)).
+
 ## 1. Scope & Contracts
 
 ### Input Context

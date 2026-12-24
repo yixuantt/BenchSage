@@ -7,6 +7,8 @@ description: Defines symbolic or natural-language game tasks with explicit actio
 
 The language and tool-mediated game designer defines interactive, text-based and tool-augmented game benchmarks where agents navigate stateful environments, inspect inventories, invoke crafting or system tools, and achieve verifiable goals through language protocols.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

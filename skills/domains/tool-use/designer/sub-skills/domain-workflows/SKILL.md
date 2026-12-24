@@ -7,6 +7,8 @@ description: Design structured-domain, database, spreadsheet, or multimodal tool
 
 This sub-skill specifies evaluations measuring agent execution over enterprise domains (SQL databases, financial ledgers, spreadsheet workbooks, multimodal search APIs) governed by rigorous domain constraints, schema invariants, and relational integrity.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Design reproducible research-agent tasks over controlled environmen
 
 Bounded multi-source workspace tasks evaluate an agent's capability to orchestrate research workflows across heterogeneous evidence surfaces—combining raw scientific papers, relational databases, experimental spreadsheets, local API tools, and code execution environments. Tasks enforce explicit cross-surface evidence joins, tool boundaries, and reproducible environment resets.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [stress-test-extensions](../../references/stress-test-extensions.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

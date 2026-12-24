@@ -7,13 +7,15 @@ description: Convert recorded browser traces and page graphs into leakage-contro
 
 The trace and grounding builder implements offline web action prediction, element grounding, and page-graph navigation packages from recorded browser states, ensuring strict observation boundaries, deterministic candidate scoring, and reproducible split manifests.
 
+- **References**: [offline-grounding-runtime](../../references/offline-grounding-runtime.md), [source-boundaries](../../references/source-boundaries.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context
 - **Input Context**: Designer handoff specifications (`TG-01`), raw MHTML/DOM snapshots, element annotation records, candidate generation shortlists, and split definitions.
 
 ### Output Artifacts
-- **Output Artifacts**: Structured task manifests (`tasks.jsonl`), pre-action DOM bundles, candidate element indices, step/task scoring scripts ([grounding_score.py](../../scripts/grounding_score.py)), and builder handoff report `BUILD.md`.
+- **Output Artifacts**: Structured task manifests (`tasks.jsonl`; worked fixture [trace_grounding_example.json](../../assets/trace_grounding_example.json)), pre-action DOM bundles, candidate element indices, step/task scoring scripts ([grounding_score.py](../../scripts/grounding_score.py)), and builder handoff report `BUILD.md`.
 
 ### Role Boundary
 - **Role Boundary**: Implements trace extraction, candidate indexing, prediction adapters, and scoring oracles.

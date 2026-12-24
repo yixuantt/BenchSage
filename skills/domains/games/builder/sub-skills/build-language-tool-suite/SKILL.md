@@ -7,6 +7,8 @@ description: Builds text or tool-mediated game tasks with stable task records, s
 
 The language and tool-mediated game builder implements executable text game environments, strict tool invocation adapters, atomic state transition engines, and protected inventory state evaluators.
 
+- **References**: [repository-patterns](../../references/repository-patterns.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

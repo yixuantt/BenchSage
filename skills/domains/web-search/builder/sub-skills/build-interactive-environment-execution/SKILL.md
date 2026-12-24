@@ -5,6 +5,8 @@ description: Implement task-specific reset/step adapters and trace capture for c
 
 # Interactive Environment Execution
 
+- **References**: [implementation-patterns](../../references/implementation-patterns.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

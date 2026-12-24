@@ -7,6 +7,8 @@ description: Builds grounded clinical QA, multimodal item sets, and tool-mediate
 
 This procedure specifies how builders package clinical multimodal, evidence-grounded, and radiological benchmark tasks conforming to `contracts/task_package.md`. Builders align image series with structured report findings, configure tool-mediated imaging execution harnesses, enforce coordinate and spacing conventions, and implement strict numeric/categorical evaluation oracles.
 
+- **References**: [implementation-evidence](../../references/implementation-evidence.md), [offline-ehr-handoff](../../references/offline-ehr-handoff.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

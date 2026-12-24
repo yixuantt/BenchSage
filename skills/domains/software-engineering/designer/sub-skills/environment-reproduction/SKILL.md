@@ -7,6 +7,8 @@ description: Design tasks that measure whether an agent can install or reproduce
 
 Environment reproduction tasks evaluate an agent's capability to configure dependencies, resolve system-level prerequisites, and construct a functional build environment from repository source code and setup documentation.
 
+- **References**: [environment-worked-design](../../references/environment-worked-design.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

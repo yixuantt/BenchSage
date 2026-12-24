@@ -7,6 +7,8 @@ description: Design benchmarks where agents generate websites or apps and artifa
 
 The generated web artifact designer specifies benchmarks where autonomous agents generate complete websites, web applications, or interactive UI components evaluated on buildability, functional correctness, and visual appearance.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

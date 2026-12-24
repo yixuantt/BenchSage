@@ -7,6 +7,8 @@ description: Design data-analysis and scientific discovery benchmarks with verif
 
 This sub-skill specifies evaluations measuring an agent's capability to clean raw scientific datasets, discover statistical correlations, estimate effect sizes, and test scientific hypotheses from empirical tables.
 
+- **References**: [design-decisions](../../references/design-decisions.md), [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

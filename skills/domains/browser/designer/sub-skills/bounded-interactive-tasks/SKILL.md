@@ -7,6 +7,8 @@ description: Design short repeatable browser benchmark tasks for components, gam
 
 The bounded interactive task designer specifies short, highly controlled browser challenges evaluating fine-grained visual perception, coordinate grounding, sequential ordering, and fast decision-making within bounded action budgets.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

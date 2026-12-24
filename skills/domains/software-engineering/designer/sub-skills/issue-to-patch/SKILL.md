@@ -7,6 +7,8 @@ description: Design repository issue-resolution tasks from pinned source states 
 
 Issue-to-patch tasks evaluate an agent's capability to read natural language issue descriptions, localize defects across multi-module codebases, implement corrective patches, and preserve all existing repository behaviors without introducing regressions.
 
+- **References**: [issue-patch-worked-design](../../references/issue-patch-worked-design.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

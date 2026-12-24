@@ -5,6 +5,8 @@ description: Package curated or encrypted web-search question sets with protecte
 
 # Package and Grade Answer Tasks
 
+- **References**: [implementation-patterns](../../references/implementation-patterns.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

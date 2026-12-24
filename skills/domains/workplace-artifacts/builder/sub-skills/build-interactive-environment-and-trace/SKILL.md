@@ -7,6 +7,8 @@ description: Implements seeded workplace interactions with explicit tools, reset
 
 This procedure guides builders in constructing stateful workplace task environments with explicit tool interfaces, deterministic lifecycle adapters, comprehensive execution trace logging, and multi-tier state/process evaluation oracles.
 
+- **References**: [interactive-builder-run](../../references/interactive-builder-run.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Designs evaluations where the evaluated agent generates, modifies, 
 
 The environment-authoring benchmark designer specifies evaluation protocols where autonomous agents generate, configure, or synthesize game environments, levels, curricula, or rulebooks, decoupling authoring quality from downstream solver performance.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

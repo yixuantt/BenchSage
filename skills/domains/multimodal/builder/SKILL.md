@@ -7,6 +7,9 @@ description: Implements multimodal benchmark contracts as reproducible task data
 
 The multimodal benchmark builder materializes raw visual and audio media files, temporal synchronization harnesses, tool execution environments, and multimodal evaluation oracles into reproducible benchmark packages.
 
+- **References**: [source-implementation-notes](references/source-implementation-notes.md).
+- **Scripts**: [check_contract_examples.py](scripts/check_contract_examples.py) (offline arithmetic and invariant checks across multimodal fixtures).
+
 ## 1. Scope & Contracts
 
 ### Input Context

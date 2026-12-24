@@ -7,13 +7,15 @@ description: Build bounded component, game, visual puzzle, and CAPTCHA browser t
 
 The bounded interactive task builder materializes short, highly focused browser challenges evaluating visual grounding, coordinate precision, sequential target hitting, and puzzle solving within strict turn budgets.
 
+- **References**: [offline-grounding-runtime](../../references/offline-grounding-runtime.md), [source-boundaries](../../references/source-boundaries.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context
 - **Input Context**: Designer handoff specifications (`BI-01`), canvas natural/display dimensions, target hit masks, tool schemas, and action limits.
 
 ### Output Artifacts
-- **Output Artifacts**: Self-contained interactive task packages (`assets/bi01_task.json`, `assets/bi01_answer.json`), Playwright canvas adapters, offline coordinate scoring scripts ([interactive_score.py](../../scripts/interactive_score.py)), and builder report `BUILD.md`.
+- **Output Artifacts**: Self-contained interactive task packages ([bi01_task.json](../../assets/bi01_task.json), [bi01_actions.json](../../assets/bi01_actions.json), [bi01_answer.json](../../assets/bi01_answer.json)), Playwright canvas adapters, offline coordinate scoring scripts ([interactive_score.py](../../scripts/interactive_score.py)), and builder report `BUILD.md`.
 
 ### Role Boundary
 - **Role Boundary**: Implements canvas environments, coordinate transforms, and hit-testing oracles.

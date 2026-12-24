@@ -7,6 +7,8 @@ description: Materialize executable code tasks with explicit input/output record
 
 The executable-tasks builder packages code synthesis, function implementation, and repository CLI tasks into self-contained packages with isolated compiler/interpreter toolchains, deterministic test harnesses, and robust special judges.
 
+- **References**: [executable-source-formats](../../references/executable-source-formats.md), [specialized-oracles](../../references/specialized-oracles.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

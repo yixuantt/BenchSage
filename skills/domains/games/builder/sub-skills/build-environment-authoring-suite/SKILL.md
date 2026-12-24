@@ -7,13 +7,15 @@ description: Implements an environment-generation evaluation pipeline with schem
 
 The environment-authoring benchmark builder operationalizes evaluations of generative game environment creation, providing strict schema validators, sandboxed execution runners, algorithmic solvability oracles, and separate reporting of generator acceptance and solver performance.
 
+- **References**: [repository-patterns](../../references/repository-patterns.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context
 - **Input Context**: Designer environment-generation specifications (`authored-grid-v1`), generation request prompts, grid dimension and wall constraints, BFS reachability oracles, and novelty registries.
 
 ### Output Artifacts
-- **Output Artifacts**: Candidate validation pipelines (`validate_candidate`), sandboxed execution harnesses, candidate acceptance logs (`candidate_records.json`), authoring score reports, and builder handoffs ([verify-environment-authoring-suite](../../../verifier/sub-skills/verify-environment-authoring-suite/SKILL.md)).
+- **Output Artifacts**: Candidate validation pipelines ([validate_grid_candidate.py](../../scripts/validate_grid_candidate.py) with fixture [grid_candidates.json](../../assets/grid_candidates.json)), sandboxed execution harnesses, candidate acceptance logs (`candidate_records.json`), authoring score reports, and builder handoffs ([verify-environment-authoring-suite](../../../verifier/sub-skills/verify-environment-authoring-suite/SKILL.md)).
 
 ### Role Boundary
 - **Role Boundary**: Implements automated validation and execution pipelines for generated game environments.

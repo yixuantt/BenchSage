@@ -9,6 +9,7 @@ The tool-use benchmark builder materializes accepted design specifications into 
 
 - **Sub-skills**: [build-clarification-proactivity](sub-skills/build-clarification-proactivity/SKILL.md), [build-domain-workflows](sub-skills/build-domain-workflows/SKILL.md), [build-robust-recovery](sub-skills/build-robust-recovery/SKILL.md), [build-schema-composition](sub-skills/build-schema-composition/SKILL.md), [build-stateful-protocol](sub-skills/build-stateful-protocol/SKILL.md).
 - **References**: [offline-protocol-runtime](references/offline-protocol-runtime.md), [resource-and-evidence](references/resource-and-evidence.md).
+- **Scripts**: [run_jsonl_policy.py](scripts/run_jsonl_policy.py), [approval_gate.py](scripts/approval_gate.py).
 
 ## 1. Scope & Contracts
 

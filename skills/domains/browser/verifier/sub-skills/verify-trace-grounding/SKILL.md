@@ -7,6 +7,8 @@ description: Verify pre-action snapshots, element equivalence, and candidate rec
 
 The trace and grounding verifier validates offline web action prediction and element localization benchmark packages, ensuring strict capture timing, rigorous element equivalence boundaries, and uncompromised split isolation.
 
+- **References**: [offline-grounding-runtime](../../../builder/references/offline-grounding-runtime.md), [source-boundaries](../../../builder/references/source-boundaries.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

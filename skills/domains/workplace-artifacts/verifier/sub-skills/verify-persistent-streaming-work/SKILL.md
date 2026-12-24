@@ -7,6 +7,8 @@ description: Verify workplace persistence and streaming comparisons for permitte
 
 This procedure defines the verification protocol for cross-episode memory and streaming workplace task packages. Verifiers evaluate causal contrast conditions, audit state substrate read/write operations, inspect memory invalidation during rule updates, and confirm sequence-level metric aggregation across multi-episode executions.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

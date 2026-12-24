@@ -7,6 +7,8 @@ description: Implements synchronized multi-agent game episodes with registered p
 
 The multi-agent interaction suite builder implements synchronized multi-agent game environments, turn schedulers, pre-turn observation snapshots, simultaneous action resolvers, and cross-play evaluation matrices.
 
+- **References**: [repository-patterns](../../references/repository-patterns.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

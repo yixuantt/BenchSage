@@ -7,6 +7,8 @@ description: Verify seeded workplace interactions by replaying state transitions
 
 This procedure defines the verification protocol for interactive workplace task packages. Verifiers execute state transition replays, audit persistent storage mutations, inspect execution traces for process and safety compliance, and confirm environment reset determinism across containerized applications.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

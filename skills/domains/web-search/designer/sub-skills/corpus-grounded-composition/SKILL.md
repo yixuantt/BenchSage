@@ -5,6 +5,8 @@ description: Design reproducible search benchmarks whose answers require joining
 
 # Corpus-Grounded Composition
 
+- **References**: [decision-patterns](../../references/decision-patterns.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Build structured-domain workflows, relational database harnesses, m
 
 This sub-skill implements relational database backends, multimodal document extractors, transactional business logic runners, and data integrity oracles for enterprise domain tool-use benchmarks.
 
+- **References**: [offline-protocol-runtime](../../references/offline-protocol-runtime.md), [resource-and-evidence](../../references/resource-and-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

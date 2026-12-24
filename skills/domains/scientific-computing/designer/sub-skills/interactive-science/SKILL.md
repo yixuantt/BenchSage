@@ -7,6 +7,8 @@ description: Design interactive scientific tasks with stateful simulators, measu
 
 This sub-skill specifies evaluations measuring an agent's capability to interact with physical or biological simulators, calibrate experimental parameters, optimize multi-step experimental protocols, and satisfy dynamical conservation laws.
 
+- **References**: [design-decisions](../../references/design-decisions.md), [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

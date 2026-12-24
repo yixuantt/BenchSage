@@ -7,6 +7,8 @@ description: Builds encounter benchmarks from case records into role-scoped pati
 
 This procedure specifies how builders implement multi-turn clinical encounter benchmarks conforming to `contracts/task_package.md`. Builders convert clinical cases into role-scoped interaction packets, construct deterministic patient and examiner simulation state machines, enforce turn budgets, and capture auditable multi-turn interaction traces.
 
+- **References**: [implementation-evidence](../../references/implementation-evidence.md), [offline-ehr-handoff](../../references/offline-ehr-handoff.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

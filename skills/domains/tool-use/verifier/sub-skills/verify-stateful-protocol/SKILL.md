@@ -7,6 +7,8 @@ description: Verify stateful tool protocol tasks using confirmation-bound writes
 
 This procedure verifies stateful tool protocol task packages by checking that irreversible write operations enforce confirmation barriers, inspecting persistent storage directly via database queries, and verifying atomic episode resets.
 
+- **References**: [offline-protocol-runtime](../../../builder/references/offline-protocol-runtime.md), [resource-and-evidence](../../../builder/references/resource-and-evidence.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

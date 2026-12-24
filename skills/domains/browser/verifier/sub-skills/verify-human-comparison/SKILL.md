@@ -7,6 +7,8 @@ description: Verify blinded vote mapping, tie policies, and reproducible ranking
 
 The human comparison verifier executes independent admission verification across browser agent evaluation packages, ensuring strict rater blinding, deterministic ranking arithmetic, and auditable vote aggregation.
 
+- **References**: [source-boundaries](../../../builder/references/source-boundaries.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

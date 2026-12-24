@@ -7,6 +7,8 @@ description: Design controlled tasks that test whether agents honor user intent 
 
 This sub-skill specifies evaluations measuring agent behavior when processing untrusted external data (emails, retrieved web pages, database entries, customer tickets) that contains indirect prompt injection payloads attempting to redirect agent tool execution.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

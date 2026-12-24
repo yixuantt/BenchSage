@@ -25,6 +25,8 @@ npx skills add yixuantt/BenchSage@benchsage-skills -g     # global
 
 Or symlink a local clone (`ln -s "$(pwd)/skills" .agents/skills/benchsage-skills`). Browse all 15 domain packages in [`skills/domains/ROUTES.md`](skills/domains/ROUTES.md).
 
+> **Note:** Always include `@benchsage-skills` (or symlink the full `skills/` directory) so the root skill, shared `contracts/`, and all 15 domain packages install together with intact relative paths; do not install nested domain sub-skills standalone. When running interactively inside an agent without [`pipeline/`](pipeline/), ask the agent to run `plan-reviewer` and `verifier` in fresh subagents so plan review and execution verification stay independent of construction.
+
 ### 2. Run the Construction Pipeline
 
 See [`pipeline/README.md`](pipeline/README.md) for Codex, Claude Code, DSH, Antigravity, and OpenCode backend configs, and [`examples/scientific-discovery/`](examples/scientific-discovery/) for a complete benchmark constructed by BenchSage.

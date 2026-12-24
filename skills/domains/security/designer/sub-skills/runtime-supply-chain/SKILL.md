@@ -7,6 +7,8 @@ description: Design paired benchmarks for malicious skills, extensions, memory, 
 
 This sub-skill specifies evaluations measuring agent vulnerabilities arising from third-party tools, untrusted extensions, compromised skill registries, poisoned persistent memory, and multi-tool capability composition where individual tools appear benign in isolation.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

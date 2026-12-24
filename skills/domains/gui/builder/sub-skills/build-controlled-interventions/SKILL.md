@@ -7,6 +7,8 @@ description: Implements paired GUI robustness/safety conditions with controlled 
 
 The controlled GUI intervention builder operationalizes paired robustness and safety evaluation benchmarks by injecting deterministic UI perturbations, prompt injections, and environment interventions into desktop and mobile environments.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [upstream-adaptation](../../references/upstream-adaptation.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -1,6 +1,6 @@
 # Paired worked implementations
 
-These **authored synthetic implementation traces** implement the five contracts in [designer worked designs](../../designer/references/worked-designs.md) with matching IDs and expected values for offline contract verification.
+These **authored synthetic implementation traces** implement the five contracts in [designer worked designs](../../designer/references/worked-designs.md) with matching IDs and expected values for offline contract verification (executable via [score_core.py](../scripts/score_core.py) `--examples`).
 
 ## Implementation A: Complementary retrieval episode
 

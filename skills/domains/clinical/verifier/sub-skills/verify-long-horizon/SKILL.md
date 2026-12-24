@@ -7,6 +7,8 @@ description: Verify temporal clinical windows and persistent policy workflows fo
 
 This procedure defines the admission verification protocol for long-horizon clinical trajectory and workflow benchmark task packages. Verifiers evaluate strict temporal cutoff censoring, audit stay-level split isolation, inspect cohort discrimination and calibration metrics, and confirm policy-compliant care pathway completions.
 
+- **References**: [implementation-evidence](../../../builder/references/implementation-evidence.md), [offline-ehr-handoff](../../../builder/references/offline-ehr-handoff.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

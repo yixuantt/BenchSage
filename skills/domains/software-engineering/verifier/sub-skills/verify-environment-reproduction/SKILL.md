@@ -7,6 +7,8 @@ description: Verify environment reproduction by replaying setup artifacts on cle
 
 This procedure verifies environment-reproduction task packages by executing setup scripts and Dockerfiles in fresh, unpolluted container sandboxes and inspecting each declared probe gate independently.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

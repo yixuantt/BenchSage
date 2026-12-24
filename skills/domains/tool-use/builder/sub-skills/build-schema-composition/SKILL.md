@@ -7,6 +7,8 @@ description: Build schema-composition tasks with formal OpenAPI/JSONSchema valid
 
 This sub-skill implements tool catalog registries, strict JSONSchema/OpenAPI parameter validators, mock response dispatchers, and dependency-graph execution oracles for multi-tool composition benchmarks.
 
+- **References**: [offline-protocol-runtime](../../references/offline-protocol-runtime.md), [resource-and-evidence](../../references/resource-and-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

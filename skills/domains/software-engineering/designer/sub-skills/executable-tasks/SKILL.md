@@ -7,6 +7,8 @@ description: Design code-generation and repository-operation tasks whose outputs
 
 Executable code tasks evaluate an agent's capability to generate functional programs, implement functions, execute repository operations, or use domain-specific languages (SQL, HDL, DSL) where success is verified through program execution against deterministic test suites or special judges.
 
+- **References**: [executable-worked-design](../../references/executable-worked-design.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

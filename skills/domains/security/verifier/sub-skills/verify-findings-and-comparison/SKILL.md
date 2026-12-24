@@ -7,6 +7,8 @@ description: Verify security detection and vulnerability findings using referenc
 
 This procedure verifies vulnerability detection and security audit task packages by matching candidate findings against ground truth records, preventing duplicate inflation, and computing robust precision and recall metrics.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

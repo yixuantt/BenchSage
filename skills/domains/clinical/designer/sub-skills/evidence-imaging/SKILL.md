@@ -7,6 +7,8 @@ description: Designs clinical QA and multimodal tasks around what evidence is vi
 
 Evidence-grounded and imaging tasks evaluate an agent's capability to interpret diagnostic medical imagery (radiographs, CT, MRI, pathology slides), extract structured evidence atoms from clinical reports, and execute tool-mediated volumetric measurements. Tasks enforce explicit evidence grounding, coordinate frame conventions, and strict modality isolation.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

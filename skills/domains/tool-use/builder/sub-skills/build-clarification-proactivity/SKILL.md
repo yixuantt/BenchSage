@@ -7,6 +7,8 @@ description: Build clarification and proactive-action tasks with paired intent a
 
 This sub-skill implements paired scenario tasks, deterministic simulated user response dispatchers, confirmation barrier adapters, and dual-axis evaluation oracles for clarification and proactive tool execution.
 
+- **References**: [offline-protocol-runtime](../../references/offline-protocol-runtime.md), [resource-and-evidence](../../references/resource-and-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

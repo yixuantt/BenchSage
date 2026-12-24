@@ -7,6 +7,8 @@ description: Design staged open-ended scientific research benchmarks with verifi
 
 This sub-skill specifies evaluations measuring an agent's capability to conduct multi-stage scientific research: generating novel testable hypotheses, designing computational experiments, executing simulations or statistical analyses, and producing structured scientific reports.
 
+- **References**: [design-decisions](../../references/design-decisions.md), [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

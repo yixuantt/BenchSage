@@ -7,6 +7,8 @@ description: Implements visual/embodied game evaluation with pinned resources, o
 
 The visual and real-time game suite builder operationalizes perception-grounded game evaluations into rendering engines, observation frame capturers, action timing controllers, and engine-backed milestone evaluators.
 
+- **References**: [repository-patterns](../../references/repository-patterns.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

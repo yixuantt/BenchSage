@@ -11,7 +11,7 @@ description: Build reproducible relation-chain and evidence-grounded web-search 
 - **Input Context**: Designer specifications for multi-hop web retrieval, frozen passage collections (e.g. MS MARCO, Wikipedia/KILT, Common Crawl), relation triple mappings, query generation templates, and gold proof annotations.
 
 ### Output Artifacts
-- **Output Artifacts**: Structured task datasets (`tasks.jsonl`), frozen passage indices, isolated qrels and proof ledgers (`qrels.jsonl`), sandboxed retrieval search endpoints, and compositional scoring engines (`score_compositional.py`).
+- **Output Artifacts**: Structured task datasets (`tasks.jsonl`), frozen passage indices, isolated qrels and proof ledgers (`qrels.jsonl`), sandboxed retrieval search endpoints, and compositional scoring engines ([score_compositional.py](../../scripts/score_compositional.py)).
 
 ### Role Boundary
 - **Role Boundary**: Builder constructs corpus indexing, entity graph extraction, backward-chained task materialization, and dual answer/evidence evaluators. Designer provides conceptual schemas; verifier conducts gate validation.

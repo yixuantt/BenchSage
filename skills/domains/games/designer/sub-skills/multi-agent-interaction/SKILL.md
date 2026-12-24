@@ -7,6 +7,8 @@ description: Designs controlled evaluations of coordination, partner generalizat
 
 The multi-agent interaction benchmark designer specifies multi-agent environments, partner population distributions, simultaneous turn protocols, and cross-play evaluation schemes to measure coordination, strategic response, and partner generalization.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

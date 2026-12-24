@@ -7,6 +7,8 @@ description: Design long-form research-report tasks with interpretable content, 
 
 Report-quality and citation-grounding tasks evaluate an agent's capability to synthesize complex, multi-source scientific literature into formal research reports. Tasks enforce fine-grained content coverage, methodological critique, structured document formatting, and atomic citation entailment verification.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [stress-test-extensions](../../references/stress-test-extensions.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

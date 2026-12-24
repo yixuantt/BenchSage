@@ -7,6 +7,8 @@ description: Design a reproducible retrieval or evidence-finding benchmark over 
 
 Fixed-corpus retrieval tasks evaluate an agent's capability to discover relevant, complementary scientific evidence across a frozen corpus of scholarly papers. Tasks evaluate ranked retrieval, multi-intent exploration, citation path reconstruction, and aspect coverage under fixed search budgets.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [stress-test-extensions](../../references/stress-test-extensions.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

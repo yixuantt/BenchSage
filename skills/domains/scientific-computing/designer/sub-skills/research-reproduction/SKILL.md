@@ -7,6 +7,8 @@ description: Design reproduction, replication, and scientific claim audit tasks 
 
 This sub-skill specifies evaluations measuring an agent's capability to take a published scientific paper, code repository, and dataset, execute computational reproduction pipelines, verify published quantitative claims, and audit scientific findings for discrepancy or error.
 
+- **References**: [design-decisions](../../references/design-decisions.md), [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Materialize stateful browser task handoffs into resettable site ins
 
 The stateful site task builder materializes accepted multi-step web designs into reproducible local containerized applications, implementing robust browser interaction adapters, deterministic database reset hooks, and verified postcondition evaluators.
 
+- **References**: [offline-grounding-runtime](../../references/offline-grounding-runtime.md), [source-boundaries](../../references/source-boundaries.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Build paired browser tasks for bug detection, diagnosis, interrupti
 
 The browser robustness builder materializes paired environments, dynamic event interceptors, and side-effect auditors evaluating autonomous agent resilience against software bugs, runtime interruptions, and privacy traps.
 
+- **References**: [offline-grounding-runtime](../../references/offline-grounding-runtime.md), [source-boundaries](../../references/source-boundaries.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Convert GUI capability questions into reproducible interactive task
 
 The state-changing GUI task designer specifies interactive desktop and mobile benchmarks requiring autonomous agents to execute multi-step application workflows, transfer data across windows, and enact durable system state mutations.
 
+- **References**: [method-comparisons](../../references/method-comparisons.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

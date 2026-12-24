@@ -9,6 +9,7 @@ The research benchmark builder materializes design specifications into reproduci
 
 - **Sub-skills**: [build-bounded-workspace-runtime](sub-skills/build-bounded-workspace-runtime/SKILL.md), [build-frozen-corpus-retrieval](sub-skills/build-frozen-corpus-retrieval/SKILL.md), [build-open-question-evaluation](sub-skills/build-open-question-evaluation/SKILL.md), [build-report-and-citation-scoring](sub-skills/build-report-and-citation-scoring/SKILL.md), [build-structured-artifact-grading](sub-skills/build-structured-artifact-grading/SKILL.md).
 - **References**: [source-workflows](references/source-workflows.md), [worked-implementations](references/worked-implementations.md).
+- **Scripts**: [score_core.py](scripts/score_core.py) (deterministic retrieval, aspect-recall, nDCG, weighted-checklist, and SQLite delta-F1 scoring primitives).
 
 ## 1. Scope & Contracts
 

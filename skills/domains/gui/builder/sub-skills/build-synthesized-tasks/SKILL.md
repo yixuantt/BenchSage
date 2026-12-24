@@ -7,6 +7,8 @@ description: Implements GUI task generation with constrained candidate records, 
 
 The synthesized GUI task builder transforms programmatic task grammars, composition graphs, and state-mutation specifications into executable sandbox environments, verified postconditions, and frozen benchmark manifests.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [upstream-adaptation](../../references/upstream-adaptation.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -5,6 +5,8 @@ description: Implements an explicit robotics benchmark handoff as task data, a r
 
 # Build robotics benchmarks
 
+- **Scripts & fixtures**: [validate_episode_manifest.py](scripts/validate_episode_manifest.py) ([manifest-valid.jsonl](assets/manifest-valid.jsonl), [manifest-invalid-leak.jsonl](assets/manifest-invalid-leak.jsonl)).
+
 ## 1. Scope & Contracts
 ### Input Context
 - **Input Context**: Designer handoff specifications, robot URDF/MJCF models, 3D simulation scene assets, and observation/action contracts.

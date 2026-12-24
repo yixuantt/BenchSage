@@ -7,6 +7,8 @@ description: Design recorded GUI action, grounding, or state-transition tasks wi
 
 The offline trajectory and grounding designer specifies benchmarks measuring an agent's capability to ground clicks, localize drag endpoints, classify action types, and predict state transitions from static GUI screenshots or recorded interaction traces.
 
+- **References**: [method-comparisons](../../references/method-comparisons.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

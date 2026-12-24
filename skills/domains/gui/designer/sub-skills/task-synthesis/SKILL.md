@@ -7,6 +7,8 @@ description: Design composed and synthesized GUI task suites with verifier-first
 
 The GUI task synthesis designer specifies methodologies for programmatically composing, generating, and scaling desktop and mobile benchmark suites using verifier-first principles, formal dependency grammars, and rigorous rejection filters.
 
+- **References**: [method-comparisons](../../references/method-comparisons.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

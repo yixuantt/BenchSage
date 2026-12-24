@@ -7,6 +7,8 @@ description: Verify enterprise domain workflows, multi-table database queries, m
 
 This procedure verifies enterprise domain tool packages by executing multi-table SQL queries, validating multimodal asset extractions, enforcing transactional business logic invariants, and checking relational integrity.
 
+- **References**: [offline-protocol-runtime](../../../builder/references/offline-protocol-runtime.md), [resource-and-evidence](../../../builder/references/resource-and-evidence.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Verify repository repair packages through base/gold differential te
 
 This procedure verifies repository issue-repair task packages by executing dual-gate tests (base falsification and gold resolution), ensuring trusted test restoration, and verifying regression suite integrity.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

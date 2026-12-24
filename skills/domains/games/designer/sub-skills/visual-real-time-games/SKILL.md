@@ -7,6 +7,8 @@ description: Designs visual, embodied, browser, or real-time game evaluations wi
 
 The visual and real-time game benchmark designer specifies perception-grounded game evaluations, defining visual observation cadences, action hold durations, world timing semantics, and spatial milestone evaluation oracles.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

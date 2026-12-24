@@ -7,6 +7,8 @@ description: Verify EHR and FHIR packages for actual resource mutations, patient
 
 This procedure defines the admission verification protocol for EHR and FHIR tool-use task packages. Verifiers evaluate physical database resource mutations, patient-scope boundaries, empty-query handling, and transactional database reset integrity across isolated test environments.
 
+- **References**: [implementation-evidence](../../../builder/references/implementation-evidence.md), [offline-ehr-handoff](../../../builder/references/offline-ehr-handoff.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

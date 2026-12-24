@@ -7,6 +7,8 @@ description: Design multi-turn tool interaction protocols requiring state tracki
 
 This sub-skill specifies evaluations measuring an agent's capability to operate across multi-turn stateful tool sessions where tool actions mutate underlying system state, confirmation gates protect high-risk operations, and terminal success depends on persistent storage verification.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

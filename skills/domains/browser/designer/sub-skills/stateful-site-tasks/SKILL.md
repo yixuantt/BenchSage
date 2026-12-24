@@ -7,6 +7,8 @@ description: Design multi-step browser tasks over resettable web applications wi
 
 The stateful site task designer specifies complex, multi-step browser benchmarks requiring autonomous agents to navigate real web applications, manage authentication, fill multi-page forms, and enact persistent database mutations.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

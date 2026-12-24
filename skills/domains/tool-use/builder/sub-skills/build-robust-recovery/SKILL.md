@@ -7,6 +7,8 @@ description: Build robustness and recovery tasks with deterministic fault-inject
 
 This sub-skill implements deterministic API fault injection schedules, structured error response generators, retry trackers, and recovery verification oracles for tool-use resilience benchmarks.
 
+- **References**: [offline-protocol-runtime](../../references/offline-protocol-runtime.md), [resource-and-evidence](../../references/resource-and-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

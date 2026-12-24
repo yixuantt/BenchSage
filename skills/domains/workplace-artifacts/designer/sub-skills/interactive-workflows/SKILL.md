@@ -7,6 +7,8 @@ description: Specifies reproducible benchmark episodes for agents that act throu
 
 Interactive-workflow tasks evaluate an agent's capability to operate complex workplace applications, navigate stateful user interfaces, orchestrate multi-tool workflows, recover from intermediate operational faults, and effect durable changes across business systems. Intermediate actions, safety adherence, and procedural fidelity matter alongside final outcomes.
 
+- **References**: [interactive-worked-design](../../references/interactive-worked-design.md), [evidence-boundaries](../../references/evidence-boundaries.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

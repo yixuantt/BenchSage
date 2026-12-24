@@ -7,6 +7,8 @@ description: Design human task-completion or pairwise preference evaluation prot
 
 The human browser comparison designer specifies evaluation methodologies measuring autonomous agent performance relative to human baselines and peer systems through rigorous pairwise preference battles and calibrated task completion studies.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

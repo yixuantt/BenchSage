@@ -7,6 +7,8 @@ description: Design scientific machine learning, optimization, and modeling benc
 
 This sub-skill specifies evaluations measuring an agent's capability to iteratively optimize predictive scientific models, tune hyperparameters, discover physical representations, and generalize to strictly protected, held-out scientific test datasets.
 
+- **References**: [design-decisions](../../references/design-decisions.md), [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

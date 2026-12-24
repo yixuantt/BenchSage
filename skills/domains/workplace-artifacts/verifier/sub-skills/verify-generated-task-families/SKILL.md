@@ -7,6 +7,8 @@ description: Verify generated workplace task families for independent solvabilit
 
 This procedure defines the admission verification protocol for workplace benchmark task families. Verifiers audit candidate generation pipelines, confirm lineage-disjoint train/test splits, verify independent solvability across reference solutions, and validate difficulty calibration against pre-registered solver bands.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

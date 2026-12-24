@@ -7,6 +7,8 @@ description: Implement the outcome ontology, estimator formulas, and cluster-lev
 
 This sub-skill implements the [outcomes-and-comparison design](../../../designer/sub-skills/outcomes-and-comparison/SKILL.md): turning the outcome ontology and estimator formulas into executable scoring, aggregation, and comparison artifacts. Verification gates live in [verify-findings-and-comparison](../../../verifier/sub-skills/verify-findings-and-comparison/SKILL.md).
 
+- **References**: [worked-builds](../../references/worked-builds.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

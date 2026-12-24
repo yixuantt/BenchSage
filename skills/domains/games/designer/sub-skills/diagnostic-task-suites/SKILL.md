@@ -7,6 +7,8 @@ description: Designs controlled, interpretable suites for specific learning capa
 
 The diagnostic game suite designer specifies controlled, factor-isolated game environments designed to evaluate isolated algorithmic learning mechanisms including memory retention across delays, exploration efficiency, and generalization.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

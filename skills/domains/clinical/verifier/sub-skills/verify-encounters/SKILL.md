@@ -7,6 +7,8 @@ description: Verify encounter packages for role-packet isolation, alias-matching
 
 This procedure defines the admission verification protocol for interactive clinical encounter task packages. Verifiers evaluate physical role-packet isolation, audit canonical test alias resolution, inspect append-only interaction traces, and confirm simulation state machine reset determinism across multi-turn clinical episodes.
 
+- **References**: [implementation-evidence](../../../builder/references/implementation-evidence.md), [offline-ehr-handoff](../../../builder/references/offline-ehr-handoff.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

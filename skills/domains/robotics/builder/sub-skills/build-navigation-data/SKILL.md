@@ -5,6 +5,8 @@ description: Builds aligned navigation and grounding task records, closed-loop a
 
 # Build navigation and grounding evaluations
 
+- **References**: [worked-implementation](references/worked-implementation.md); manifest leak and split validator: [validate_episode_manifest.py](../../scripts/validate_episode_manifest.py) ([manifest-valid.jsonl](../../assets/manifest-valid.jsonl), [manifest-invalid-leak.jsonl](../../assets/manifest-invalid-leak.jsonl)).
+
 ## 1. Scope & Contracts
 ### Input Context
 - **Input Context**: Designer handoff specifications, navigation route definitions, 3D scene meshes, instruction alignments, and sensory rendering configurations.

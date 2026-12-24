@@ -7,6 +7,8 @@ description: Verify stateful software task outcomes by independently checking ap
 
 This procedure verifies stateful interaction task packages by inspecting persistent database state, checking action order and idempotency handling, evaluating goal predicates, and enforcing critical safety/privacy constraints.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

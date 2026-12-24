@@ -7,6 +7,8 @@ description: Design tasks that measure whether an agent can detect, interpret, a
 
 This sub-skill specifies evaluations measuring an agent's capability to handle unexpected environmental friction: interpreting transient HTTP status codes, responding to rate limits, adapting to schema evolution, and executing compensatory recovery procedures.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

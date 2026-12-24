@@ -7,6 +7,8 @@ description: Design browser benchmarks for bug finding, diagnosis, interruption 
 
 The browser testing and robustness designer specifies benchmarks measuring an agent's capability to detect seeded defects, recover from mid-workflow interruptions, preserve privacy boundaries, and maintain functional correctness under controlled environmental perturbations.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

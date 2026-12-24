@@ -7,6 +7,8 @@ description: Converts screenshots, frames, and interaction recordings into align
 
 The offline GUI trajectory builder transforms multi-modal desktop and mobile interaction recordings into aligned prediction datasets, coordinate normalization pipelines, and deterministic offline evaluation oracles.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [upstream-adaptation](../../references/upstream-adaptation.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Specifies benchmark tasks where an agent retrieves or changes isola
 
 EHR tool tasks evaluate an agent's capability to navigate complex electronic health records, retrieve targeted clinical observations, synthesize patient histories, and execute persistent resource mutations (e.g., placing referrals, ordering medications) within isolated FHIR databases. Tasks enforce explicit action boundaries, state verification, and patient safety constraints.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

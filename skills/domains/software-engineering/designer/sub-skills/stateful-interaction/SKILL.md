@@ -7,6 +7,8 @@ description: Design multi-step agent tasks over persistent application or tool s
 
 Stateful software interaction tasks evaluate an agent's capability to execute multi-turn operational sequences over persistent application, database, and system state where each action alters environment preconditions and terminal success depends on cumulative state mutations.
 
+- **References**: [stateful-worked-design](../../references/stateful-worked-design.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

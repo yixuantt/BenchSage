@@ -7,6 +7,8 @@ description: Implements temporally censored clinical trajectories and persistent
 
 This procedure specifies how builders implement long-horizon clinical trajectory and workflow benchmark task packages conforming to `contracts/task_package.md`. Builders configure timestamped observation windows, enforce strict chronological data censoring, construct multi-step clinical pathway state machines, and implement discrimination, calibration, and safety evaluation oracles.
 
+- **References**: [implementation-evidence](../../references/implementation-evidence.md), [offline-ehr-handoff](../../references/offline-ehr-handoff.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

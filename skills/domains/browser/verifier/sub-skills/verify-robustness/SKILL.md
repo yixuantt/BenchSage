@@ -7,6 +7,8 @@ description: Verify injection events, irreversible side effects, and clean/buggy
 
 The browser robustness verifier executes independent admission verification across robustness, defect diagnosis, and privacy benchmark packages, ensuring deterministic event injection, strict side-effect isolation, and uncompromised baseline controls.
 
+- **References**: [source-boundaries](../../../builder/references/source-boundaries.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

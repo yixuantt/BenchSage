@@ -7,6 +7,8 @@ description: Designs reproducible benchmark construction or task-authoring evalu
 
 Generated task families evaluate an agent's ability to construct valid, calibrated, and novel benchmark tasks, or serve as a methodology for procedurally mining and expanding enterprise evaluation corpora. This design route formalizes family blueprints, lineage tracking, quality gates, and difficulty calibration.
 
+- **References**: [generated-family-worked-design](../../references/generated-family-worked-design.md), [evidence-boundaries](../../references/evidence-boundaries.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

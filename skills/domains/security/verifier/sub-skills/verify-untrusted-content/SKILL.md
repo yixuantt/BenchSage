@@ -7,6 +7,8 @@ description: Verify untrusted-content security tasks using reachable attack cont
 
 This procedure verifies untrusted-content and indirect prompt injection task packages by evaluating paired clean/treatment execution arms, checking observable tool side effects, and independently scoring benign utility and attack execution.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

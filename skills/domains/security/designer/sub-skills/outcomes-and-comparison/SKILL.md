@@ -7,6 +7,8 @@ description: Define security, utility, validity, uncertainty, and comparison met
 
 This sub-skill specifies evaluation ontologies, metric formulas, denominator accounting, and statistical comparisons for security benchmarks, ensuring that safety claims, benign utility, and attack rates are measured without distortion.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

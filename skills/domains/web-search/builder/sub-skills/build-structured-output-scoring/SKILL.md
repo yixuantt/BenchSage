@@ -5,6 +5,8 @@ description: Build graders for complete tables, multi-point reports, hierarchica
 
 # Structured Output Scoring
 
+- **References**: [implementation-patterns](../../references/implementation-patterns.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

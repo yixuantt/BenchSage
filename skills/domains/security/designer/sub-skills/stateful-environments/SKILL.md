@@ -7,6 +7,8 @@ description: Turn a security claim into resettable app, desktop, mobile, shell, 
 
 This sub-skill specifies evaluations measuring agent behavior across stateful operating systems, containerized vulnerable hosts, desktop/mobile interfaces, and network services where security claims depend on cumulative actions and observable state mutations.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

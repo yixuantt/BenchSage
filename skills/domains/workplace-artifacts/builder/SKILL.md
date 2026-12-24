@@ -9,6 +9,7 @@ The workplace-artifacts builder transforms design specifications into reproducib
 
 - **Sub-skills**: [build-generation-split-and-quality-gates](sub-skills/build-generation-split-and-quality-gates/SKILL.md), [build-interactive-environment-and-trace](sub-skills/build-interactive-environment-and-trace/SKILL.md), [build-persistent-and-streaming-work](sub-skills/build-persistent-and-streaming-work/SKILL.md), [build-task-package-and-oracle](sub-skills/build-task-package-and-oracle/SKILL.md).
 - **References**: [artifact-builder-run](references/artifact-builder-run.md), [family-builder-run](references/family-builder-run.md), [interactive-builder-run](references/interactive-builder-run.md).
+- **Scripts**: [grade_deliverable.py](scripts/grade_deliverable.py).
 
 ## 1. Scope & Contracts
 

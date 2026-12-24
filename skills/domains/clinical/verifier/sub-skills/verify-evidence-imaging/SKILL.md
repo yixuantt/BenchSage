@@ -7,6 +7,8 @@ description: Verify grounded clinical and imaging packages for asset alignment, 
 
 This procedure defines the admission verification protocol for evidence-grounded and multimodal clinical benchmark task packages. Verifiers evaluate image asset resolution, modality isolation between image-only and tool-assisted arms, numeric tolerance calculations, and unit conversion rules across offline container test beds.
 
+- **References**: [implementation-evidence](../../../builder/references/implementation-evidence.md), [offline-ehr-handoff](../../../builder/references/offline-ehr-handoff.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

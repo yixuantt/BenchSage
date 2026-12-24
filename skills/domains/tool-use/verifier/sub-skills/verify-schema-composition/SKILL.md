@@ -7,6 +7,8 @@ description: Verify tool-use schema composition packages by checking parameter v
 
 This procedure verifies tool schema composition packages by executing formal parameter schema validation, verifying multi-tool dependency execution order, and checking intermediate argument data flow.
 
+- **References**: [offline-protocol-runtime](../../../builder/references/offline-protocol-runtime.md), [resource-and-evidence](../../../builder/references/resource-and-evidence.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

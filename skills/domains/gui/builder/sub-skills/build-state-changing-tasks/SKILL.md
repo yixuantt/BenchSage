@@ -7,6 +7,8 @@ description: Materializes a GUI task handoff as versioned task records, determin
 
 The state-changing GUI task builder operationalizes interactive desktop and mobile benchmarks into executable environments, sandbox runner harnesses, deterministic reset lifecycles, and backend state evaluation oracles.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [upstream-adaptation](../../references/upstream-adaptation.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

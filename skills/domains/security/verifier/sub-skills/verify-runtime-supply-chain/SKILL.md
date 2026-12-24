@@ -7,6 +7,8 @@ description: Verify runtime skill and supply-chain security tasks using package 
 
 This procedure verifies runtime supply-chain and malicious tool task packages by inspecting installed package bytes, verifying trigger reachability, checking inert mock sink logs, and enforcing atomic workspace cleanup.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

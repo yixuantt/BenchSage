@@ -7,6 +7,8 @@ description: Materializes EHR/FHIR benchmark handoffs as isolated patient state,
 
 This procedure guides builders in materializing EHR/FHIR benchmark handoffs into isolated patient databases, configuring transactional REST/MCP tool execution harnesses, implementing reference-state evaluation scripts, and capturing structured audit trails conforming to `contracts/task_package.md`.
 
+- **References**: [implementation-evidence](../../references/implementation-evidence.md), [offline-ehr-handoff](../../references/offline-ehr-handoff.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Designs validated adversarial or adaptive tests for agents facing d
 
 The adaptive memory-agent stress test designer specifies adversarial and stress-testing benchmark protocols that evaluate autonomous agent robustness when confronted with distractor histories, misleading peer claims, conflicting evidence, and strict computational budgets.
 
+- **References**: [method-selection](../../references/method-selection.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

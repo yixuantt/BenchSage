@@ -7,6 +7,8 @@ description: Design offline web action-prediction, element grounding, or page-gr
 
 The trace and grounding designer specifies offline web benchmarks measuring an agent's capability to select target elements, predict operations, and navigate page graphs from captured browser states.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

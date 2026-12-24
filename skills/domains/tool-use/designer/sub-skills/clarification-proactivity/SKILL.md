@@ -7,6 +7,8 @@ description: Design tasks that evaluate when an agent should ask for missing int
 
 This sub-skill specifies evaluations measuring an agent's ability to distinguish between ambiguous instructions that require clarification and underspecified but actionable requests that demand proactive tool execution under user preferences.
 
+- **References**: [method-comparison](../../references/method-comparison.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

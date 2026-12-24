@@ -7,6 +7,8 @@ description: Verify executable program submissions using isolated runtime, decla
 
 This procedure verifies executable task packages by running candidate code through isolated worker processes, enforcing exact type signatures and exception specifications, and validating special judge checker logic.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

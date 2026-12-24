@@ -7,6 +7,8 @@ description: Designs multi-turn clinical dialogue and simulation benchmarks with
 
 Interactive encounter tasks evaluate an agent's capability to conduct clinical history-taking, elicit subjective symptoms from simulated patients, order diagnostic laboratory and imaging examinations, update differential diagnoses across turns, and formulate safe treatment plans. Evaluation decouples information gathering efficiency from final diagnostic accuracy.
 
+- **References**: [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Verify saved workplace artifacts for usability gates, substantive r
 
 This procedure executes independent multi-gate verification on artifact-producing workplace task packages. Verifiers validate format-aware usability gates, evaluate formula calculation graphs, verify substantive business rubric dimensions, and recompute scores independently across clean test environments.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

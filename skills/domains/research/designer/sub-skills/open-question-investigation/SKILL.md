@@ -7,6 +7,8 @@ description: Design benchmarks for unresolved or evolving research questions wit
 
 Open-question research tasks evaluate an agent's capability to investigate unresolved, evolving, or controversial scientific questions where the defensible conclusion may be "unknown," "partially answered," or "conflicting evidence." Tasks assess disciplined literature exploration, uncertainty calibration, and resistance to premature closure.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [stress-test-extensions](../../references/stress-test-extensions.md), [worked-designs](../../references/worked-designs.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

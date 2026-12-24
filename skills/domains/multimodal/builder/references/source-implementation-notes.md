@@ -2,7 +2,7 @@
 
 ## Scope
 
-This domain spans 78 multimodal agent benchmarks indexed in [source provenance](../../designer/references/source-provenance.md). Upstream multimodal repositories frequently split code and media assets across GitHub, Hugging Face, and external cloud buckets under distinct licenses; pin an exact commit and verify asset terms before adapting any workflow.
+This domain spans 78 multimodal agent benchmarks indexed in [source provenance](../../designer/references/source-provenance.md). Upstream multimodal repositories frequently split code and media assets across GitHub, Hugging Face, and external cloud buckets under distinct licenses; pin an exact commit and verify asset terms before adapting any workflow. For offline arithmetic and invariant verification across the authored multimodal fixtures, run [check_contract_examples.py](../scripts/check_contract_examples.py).
 
 ## Upstream documentation and version conflicts
 

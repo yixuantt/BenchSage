@@ -7,6 +7,8 @@ description: Verify recorded GUI predictions for frame alignment, coordinate tra
 
 The offline GUI trajectory verifier certifies offline grounding and action prediction benchmarks by validating image transformations, coordinate round-trips, strict prediction parsing, and structural shortcut resistances.
 
+- **References**: [source-evidence](../../references/source-evidence.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

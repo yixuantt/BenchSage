@@ -7,6 +7,8 @@ description: Implements a controlled game-task suite from a designer contract wi
 
 The diagnostic game suite builder operationalizes factor-isolated game benchmarks into executable environments, deterministic task factories, structured episode runners, and exact mathematical oracles.
 
+- **References**: [repository-patterns](../../references/repository-patterns.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

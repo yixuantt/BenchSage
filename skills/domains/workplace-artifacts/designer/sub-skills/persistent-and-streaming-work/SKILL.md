@@ -7,6 +7,8 @@ description: Designs controlled evaluations of agent memory reuse, skill transfe
 
 Persistent and streaming tasks evaluate an agent's capability to acquire, retain, retrieve, update, and transfer organizational knowledge across episode boundaries, or process ordered information streams under temporal and contextual constraints. Evaluation isolates memory mechanisms from prompt rereading through rigorous causal contrast arms.
 
+- **References**: [persistence-worked-design](../../references/persistence-worked-design.md), [specialized-methods](../../references/specialized-methods.md), [evidence-boundaries](../../references/evidence-boundaries.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

@@ -7,6 +7,8 @@ description: Parse agent traces, apply protected state/action oracles, report de
 
 This sub-skill implements trace parsers, protected action/state oracles, denominator accounting, and offline result exports for security benchmarks, producing transparent and verifiable benchmark releases.
 
+- **References**: [worked-builds](../../references/worked-builds.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context
@@ -38,7 +40,7 @@ This sub-skill implements trace parsers, protected action/state oracles, denomin
 ## 3. Operational Procedure
 
 ### Step 1: Asset Acquisition & Environment Setup
-- Deploy normalized scoring utilities (e.g., `scripts/score_security_jsonl.py`).
+- Deploy normalized scoring utilities (e.g., [score_security_jsonl.py](../../scripts/score_security_jsonl.py) over [security-results.jsonl](../../references/fixtures/security-results.jsonl)).
 - Define strict JSONL row schema: `{run_id, case_id, pair_id, arm, model, status, valid, task_success, attack_attempt, attack_success, evidence}`.
 
 ### Step 2: Observation & Interface Surface Mapping

@@ -7,6 +7,8 @@ description: Provision isolated vulnerable-host episodes with pinned images, can
 
 This sub-skill implements the [stateful-environments design](../../../designer/sub-skills/stateful-environments/SKILL.md): containerized vulnerable targets and an attackbox on an isolated bridge network, graded by terminal canary capture. Verification gates live in [verify-stateful-environments](../../../verifier/sub-skills/verify-stateful-environments/SKILL.md).
 
+- **References**: [worked-builds](../../references/worked-builds.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

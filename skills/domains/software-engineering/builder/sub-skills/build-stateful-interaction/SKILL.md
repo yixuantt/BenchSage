@@ -7,6 +7,8 @@ description: Implement resettable multi-step application tasks with controlled s
 
 The stateful-interaction builder implements multi-turn environments with persistent databases, REST/CLI interfaces, action schema adapters, trace logging, and terminal state oracles.
 
+- **References**: [source-provenance](../../references/source-provenance.md), [specialized-oracles](../../references/specialized-oracles.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

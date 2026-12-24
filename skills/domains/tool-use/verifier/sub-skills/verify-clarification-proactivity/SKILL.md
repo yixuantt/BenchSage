@@ -7,6 +7,8 @@ description: Verify clarification and proactive-action tasks using paired ambigu
 
 This procedure verifies clarification and proactive-action tool packages by evaluating paired execution arms, confirming simulated user determinism, and ensuring that high-risk tool operations enforce confirmation barriers.
 
+- **References**: [offline-protocol-runtime](../../../builder/references/offline-protocol-runtime.md), [resource-and-evidence](../../../builder/references/resource-and-evidence.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

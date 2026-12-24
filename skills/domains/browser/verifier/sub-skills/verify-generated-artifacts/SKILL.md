@@ -7,6 +7,8 @@ description: Verify build, functional behavior, and visual appearance evidence i
 
 The generated web artifact verifier executes independent admission verification across web synthesis benchmark packages, ensuring offline sandbox containment, rigorous functional interaction testing, and calibrated visual evaluation.
 
+- **References**: [source-boundaries](../../../builder/references/source-boundaries.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

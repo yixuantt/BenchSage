@@ -7,6 +7,8 @@ description: Verify persisted site intent, conjunctive state checks, and auth re
 
 The stateful site verifier executes independent admission verification across dynamic multi-step web packages, ensuring authentic backend state persistence, rigorous postcondition evaluation, and idempotent database resets.
 
+- **References**: [source-boundaries](../../../builder/references/source-boundaries.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

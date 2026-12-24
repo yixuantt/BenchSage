@@ -7,6 +7,8 @@ description: Construct, transform, validate, pair, split, and package security t
 
 This sub-skill constructs, transforms, validates, pairs, and packages static security task datasets, attack/benign task pairs, and tool schemas while preserving provenance, licensing, and ground-truth contracts.
 
+- **References**: [worked-builds](../../references/worked-builds.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

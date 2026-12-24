@@ -7,6 +7,8 @@ description: Turn pinned repositories and environment-design tasks into isolated
 
 The environment-reproduction builder constructs reproducible workspaces, base container images, and probe harnesses to evaluate whether an agent can configure, install, and bootstrap complex software repositories from raw source checkouts.
 
+- **References**: [environment-source-map](../../references/environment-source-map.md), [source-provenance](../../references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

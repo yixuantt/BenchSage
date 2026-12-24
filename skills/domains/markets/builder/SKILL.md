@@ -5,7 +5,8 @@ description: Implements paired market, economic interaction, enterprise operatio
 
 # Build Markets Benchmarks
 
-- **Additional references**: [source-specific-patterns](references/source-specific-patterns.md).
+- **Additional references**: [source-specific-patterns](references/source-specific-patterns.md), [implementation-examples](references/implementation-examples.md).
+- **Scripts**: [mini_examples.py](scripts/mini_examples.py).
 
 ## 1. Scope & Contracts
 

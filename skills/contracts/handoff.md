@@ -62,3 +62,4 @@ candidate's identity (the reference pipeline binds candidates by SHA-256).
   same command when `dependencies.json` sits next to the plan).
 - Task package shape: `contracts/task_package.md` and
   `contracts/validate_task_package.py`.
+- Skill library contract linter: `contracts/lint_skills.py`.

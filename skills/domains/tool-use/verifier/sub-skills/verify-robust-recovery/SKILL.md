@@ -7,6 +7,8 @@ description: Verify tool-use robustness and recovery tasks using deterministic f
 
 This procedure verifies tool-use robustness and fault recovery task packages by confirming that error schedules fire deterministically, verifying diagnostic error payloads, and ensuring that agent strategy adaptation leads to valid task completion.
 
+- **References**: [offline-protocol-runtime](../../../builder/references/offline-protocol-runtime.md), [resource-and-evidence](../../../builder/references/resource-and-evidence.md), [source-provenance](../../../designer/references/source-provenance.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context

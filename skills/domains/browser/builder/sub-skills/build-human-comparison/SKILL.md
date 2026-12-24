@@ -7,6 +7,8 @@ description: Implement randomized human browser task studies and blinded pairwis
 
 The human comparison builder packages browser agent trajectory pairs, implements strict double-blind presentation wrappers, and computes auditable ranking aggregations using deterministic Elo and Bradley-Terry algorithms.
 
+- **References**: [offline-grounding-runtime](../../references/offline-grounding-runtime.md), [source-boundaries](../../references/source-boundaries.md).
+
 ## 1. Scope & Contracts
 
 ### Input Context
