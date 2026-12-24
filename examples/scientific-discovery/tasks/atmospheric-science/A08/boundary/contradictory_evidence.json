@@ -1,0 +1,91 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 131.22301635291626,
+      "evidence": "primary",
+      "id": "primary",
+      "interpretation": "observational",
+      "interval": [
+        131.20883346803728,
+        131.23671538795722
+      ],
+      "null": 0,
+      "population": "observed station-local hourly calendar, 2010\u20132014",
+      "uncertainty": "seasonal_independent_null_range",
+      "units": "hours per run above independent null"
+    },
+    {
+      "category": "supported",
+      "estimate": 7.445687662658388,
+      "evidence": "sensitivity",
+      "id": "sensitivity",
+      "interpretation": "observational",
+      "interval": [
+        7.431239319810847,
+        7.460086703376318
+      ],
+      "null": 0,
+      "population": "observed station-local hourly calendar, 2010\u20132014",
+      "uncertainty": "seasonal_independent_null_range",
+      "units": "hours per run above independent null"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "year",
+          "month"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "method": "permutation",
+        "replicates": 199,
+        "statistic": "mean_run",
+        "strata": [
+          "year",
+          "month"
+        ],
+        "table": "data",
+        "threshold": 150,
+        "timestamp": "timestamp",
+        "value": "pm"
+      },
+      "id": "primary",
+      "op": "run_test"
+    },
+    {
+      "args": {
+        "method": "permutation",
+        "replicates": 199,
+        "statistic": "mean_run",
+        "strata": [
+          "year",
+          "month"
+        ],
+        "table": "data",
+        "threshold": 200,
+        "timestamp": "timestamp",
+        "value": "pm"
+      },
+      "id": "sensitivity",
+      "op": "run_test"
+    }
+  ],
+  "task_id": "A08",
+  "version": "1.0"
+}

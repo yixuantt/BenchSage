@@ -1,0 +1,37 @@
+{
+  "claim_contract": {
+    "high_slope": {
+      "description": "Conditional secant over 12\u201318 degrees C",
+      "interpretation": "observational",
+      "population": "qualifying local days, 2010\u20132014",
+      "units": "ug/m3 per degree C"
+    },
+    "low_slope": {
+      "description": "Conditional pollution\u2013dew-point-depression secant over 2\u20138 degrees C",
+      "interpretation": "observational",
+      "population": "qualifying local days, 2010\u20132014",
+      "units": "ug/m3 per degree C"
+    },
+    "shape": {
+      "description": "Lower minus higher-range conditional secant",
+      "interpretation": "observational",
+      "population": "qualifying local days, 2010\u20132014",
+      "units": "ug/m3 per degree C"
+    },
+    "weather_sensitivity": {
+      "description": "Lower-range secant after additional pressure/direction adjustment",
+      "interpretation": "observational",
+      "population": "qualifying local days, 2010\u20132014",
+      "units": "ug/m3 per degree C"
+    }
+  },
+  "data_sha256": "346d4ff2a8065ddc37316ff3919818853eab28028b711349d41b958dd7c14f5f",
+  "observation_unit": "one local-time observational period",
+  "predictor_allowlist": [],
+  "seed": 258646419,
+  "source_group": "beijing",
+  "source_sha256": [
+    "4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c"
+  ],
+  "task_id": "A05"
+}

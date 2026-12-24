@@ -1,0 +1,143 @@
+{
+  "claims": [
+    {
+      "category": "inconclusive",
+      "estimate": -0.005600227243803041,
+      "evidence": "weather_missing",
+      "id": "weather_missing",
+      "interpretation": "observational",
+      "interval": [
+        -0.019365511118123114,
+        0.004628638909770824
+      ],
+      "null": 0,
+      "population": "full local hourly calendar, 2010\u20132014",
+      "uncertainty": "cluster_standardized_mean",
+      "units": "missing fraction"
+    },
+    {
+      "category": "opposed",
+      "estimate": -23.03559195723385,
+      "evidence": "seasonal_observed",
+      "id": "seasonal_observed",
+      "interpretation": "observational",
+      "interval": [
+        -33.561235301651124,
+        -13.68523129685717
+      ],
+      "null": 0,
+      "population": "full local hourly calendar, 2010\u20132014",
+      "uncertainty": "cluster_standardized_mean",
+      "units": "ug/m3"
+    },
+    {
+      "category": "inconclusive",
+      "estimate": -23.03559195723385,
+      "evidence": "bounded_seasonal",
+      "id": "bounded_seasonal",
+      "interpretation": "observational",
+      "interval": [
+        -62.79933020076462,
+        31.477226575792155
+      ],
+      "null": 0,
+      "population": "full local hourly calendar, 2010\u20132014",
+      "uncertainty": "assumption_identification_bounds",
+      "units": "ug/m3"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "year",
+          "month"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "columns": [
+          {
+            "columns": [
+              "pm"
+            ],
+            "kind": "missing",
+            "name": "unobserved"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "missing",
+      "op": "derive"
+    },
+    {
+      "args": {
+        "cluster": "week",
+        "factor": "temperature_regime",
+        "levels": [
+          "low",
+          "high"
+        ],
+        "outcome": "unobserved",
+        "replicates": 99,
+        "strata": [
+          "year",
+          "month"
+        ],
+        "table": "missing"
+      },
+      "id": "weather_missing",
+      "op": "cluster_contrast"
+    },
+    {
+      "args": {
+        "cluster": "week",
+        "factor": "season",
+        "levels": [
+          "cold",
+          "warm"
+        ],
+        "outcome": "pm",
+        "replicates": 99,
+        "strata": [
+          "year"
+        ],
+        "table": "data"
+      },
+      "id": "seasonal_observed",
+      "op": "cluster_contrast"
+    },
+    {
+      "args": {
+        "factor": "season",
+        "levels": [
+          "cold",
+          "warm"
+        ],
+        "lower": 0,
+        "strata": [
+          "year"
+        ],
+        "table": "data",
+        "upper": 1000,
+        "value": "pm"
+      },
+      "id": "bounded_seasonal",
+      "op": "bounded_contrast"
+    }
+  ],
+  "task_id": "A10",
+  "version": "1.0"
+}

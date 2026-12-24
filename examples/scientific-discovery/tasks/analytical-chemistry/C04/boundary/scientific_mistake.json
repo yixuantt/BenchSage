@@ -1,0 +1,106 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.00034823161113538634,
+      "evidence": "sugar",
+      "id": "sugar",
+      "interpretation": "observational",
+      "interval": [
+        0.0003266069388464739,
+        0.0003698562834242988
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "HC3",
+      "units": "g/cm3 / g/L sugar"
+    },
+    {
+      "category": "opposed",
+      "estimate": -0.0017265906522469772,
+      "evidence": "alcohol",
+      "id": "alcohol",
+      "interpretation": "observational",
+      "interval": [
+        -0.0017720486269684086,
+        -0.0016811326775255458
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "HC3",
+      "units": "g/cm3 / alcohol percent"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [
+          "residual_sugar"
+        ],
+        "outcome": "density",
+        "table": "data"
+      },
+      "id": "sugar_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "sugar_fit",
+        "null": 0,
+        "weights": {
+          "residual_sugar": 1
+        }
+      },
+      "id": "sugar",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [
+          "alcohol"
+        ],
+        "outcome": "density",
+        "table": "data"
+      },
+      "id": "alcohol_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "alcohol_fit",
+        "null": 0,
+        "weights": {
+          "alcohol": 1
+        }
+      },
+      "id": "alcohol",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "C04",
+  "version": "1.0"
+}

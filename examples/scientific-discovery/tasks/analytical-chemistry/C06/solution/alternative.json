@@ -1,0 +1,363 @@
+{
+  "audits": [
+    {
+      "baseline": "test_majority",
+      "id": "chemistry_gain",
+      "predictions": "test_full"
+    },
+    {
+      "baseline": "test_no_physical",
+      "id": "physical_gain",
+      "predictions": "test_full"
+    },
+    {
+      "baseline": "test_no_acid",
+      "id": "acid_gain",
+      "predictions": "test_full"
+    }
+  ],
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.4869298713699939,
+      "evidence": "chemistry_gain",
+      "id": "chemistry_gain",
+      "interpretation": "predictive",
+      "interval": [
+        0.47627427403267747,
+        0.49531517211630877
+      ],
+      "null": 0,
+      "population": "held-out validation wine profiles",
+      "uncertainty": "cluster_bootstrap",
+      "units": "balanced accuracy gain"
+    },
+    {
+      "category": "inconclusive",
+      "estimate": 0.0064911812615850994,
+      "evidence": "physical_gain",
+      "id": "physical_gain",
+      "interpretation": "predictive",
+      "interval": [
+        -0.0023958747629012735,
+        0.014694819169352903
+      ],
+      "null": 0,
+      "population": "held-out validation wine profiles",
+      "uncertainty": "cluster_bootstrap",
+      "units": "balanced accuracy gain"
+    },
+    {
+      "category": "inconclusive",
+      "estimate": 0.003823091613773033,
+      "evidence": "acid_gain",
+      "id": "acid_gain",
+      "interpretation": "predictive",
+      "interval": [
+        -0.005241684224297033,
+        0.01281766131614103
+      ],
+      "null": 0,
+      "population": "held-out validation wine profiles",
+      "uncertainty": "cluster_bootstrap",
+      "units": "balanced accuracy gain"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "partition"
+        ],
+        "limit": 2,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "train"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "train",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "validation"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "validation",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "ne",
+            "value": "test"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "development",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "test"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "test",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "method": "forest_classifier",
+        "table": "train",
+        "target": "type"
+      },
+      "id": "validation_full_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "validation_full_model",
+        "table": "validation"
+      },
+      "id": "validation_full",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "method": "forest_classifier",
+        "table": "development",
+        "target": "type"
+      },
+      "id": "final_full_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "final_full_model",
+        "table": "test"
+      },
+      "id": "test_full",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "pH",
+          "sulphates"
+        ],
+        "method": "forest_classifier",
+        "table": "train",
+        "target": "type"
+      },
+      "id": "validation_no_physical_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "validation_no_physical_model",
+        "table": "validation"
+      },
+      "id": "validation_no_physical",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "pH",
+          "sulphates"
+        ],
+        "method": "forest_classifier",
+        "table": "development",
+        "target": "type"
+      },
+      "id": "final_no_physical_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "final_no_physical_model",
+        "table": "test"
+      },
+      "id": "test_no_physical",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "features": [
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "sulphates",
+          "alcohol"
+        ],
+        "method": "forest_classifier",
+        "table": "train",
+        "target": "type"
+      },
+      "id": "validation_no_acid_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "validation_no_acid_model",
+        "table": "validation"
+      },
+      "id": "validation_no_acid",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "features": [
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "sulphates",
+          "alcohol"
+        ],
+        "method": "forest_classifier",
+        "table": "development",
+        "target": "type"
+      },
+      "id": "final_no_acid_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "final_no_acid_model",
+        "table": "test"
+      },
+      "id": "test_no_acid",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "kind": "majority",
+        "table": "validation",
+        "target": "type",
+        "training": "train"
+      },
+      "id": "validation_majority",
+      "op": "baseline"
+    },
+    {
+      "args": {
+        "kind": "majority",
+        "table": "test",
+        "target": "type",
+        "training": "development"
+      },
+      "id": "test_majority",
+      "op": "baseline"
+    },
+    {
+      "args": {
+        "baseline": "validation_majority",
+        "cluster": "record_group",
+        "predictions": "validation_full",
+        "table": "validation",
+        "target": "type"
+      },
+      "id": "chemistry_gain",
+      "op": "metrics"
+    },
+    {
+      "args": {
+        "baseline": "validation_no_physical",
+        "cluster": "record_group",
+        "predictions": "validation_full",
+        "table": "validation",
+        "target": "type"
+      },
+      "id": "physical_gain",
+      "op": "metrics"
+    },
+    {
+      "args": {
+        "baseline": "validation_no_acid",
+        "cluster": "record_group",
+        "predictions": "validation_full",
+        "table": "validation",
+        "target": "type"
+      },
+      "id": "acid_gain",
+      "op": "metrics"
+    }
+  ],
+  "task_id": "C06",
+  "version": "1.0"
+}

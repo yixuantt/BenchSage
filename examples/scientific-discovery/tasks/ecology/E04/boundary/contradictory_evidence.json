@@ -1,0 +1,111 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 11.27848701971456,
+      "evidence": "dream",
+      "id": "dream",
+      "interpretation": "observational",
+      "interval": [
+        -121.99583822427633,
+        144.55281226370545
+      ],
+      "null": 0,
+      "population": "sampled Adelie penguins on supported islands",
+      "uncertainty": "HC3",
+      "units": "g"
+    },
+    {
+      "category": "inconclusive",
+      "estimate": 6.711508897679508,
+      "evidence": "torgersen",
+      "id": "torgersen",
+      "interpretation": "observational",
+      "interval": [
+        -134.33233501969102,
+        147.75535281505006
+      ],
+      "null": 0,
+      "population": "sampled Adelie penguins on supported islands",
+      "uncertainty": "HC3",
+      "units": "g"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "species",
+          "island"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "species",
+            "comparison": "eq",
+            "value": "Adelie"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "adelie",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "categorical": [
+          "island",
+          "sex",
+          "year"
+        ],
+        "covariance": "HC3",
+        "outcome": "body_mass_g",
+        "table": "adelie"
+      },
+      "id": "islands",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "factor": "island",
+        "levels": [
+          "Biscoe",
+          "Dream"
+        ],
+        "model": "islands",
+        "table": "adelie"
+      },
+      "id": "dream",
+      "op": "standardize"
+    },
+    {
+      "args": {
+        "factor": "island",
+        "levels": [
+          "Biscoe",
+          "Torgersen"
+        ],
+        "model": "islands",
+        "table": "adelie"
+      },
+      "id": "torgersen",
+      "op": "standardize"
+    }
+  ],
+  "task_id": "E04",
+  "version": "1.0"
+}

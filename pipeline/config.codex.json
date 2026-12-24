@@ -1,0 +1,21 @@
+{
+  "backend": "codex",
+  "command": [
+    "codex"
+  ],
+  "model": "gpt-6.1-sol",
+  "reasoning_effort": "high",
+  "roles": {},
+  "sandbox": "workspace-write",
+  "codex_config": [],
+  "turn_timeout_seconds": 7200,
+  "max_turns_per_stage": 6,
+  "max_refinements": 12,
+  "codex_isolation": true,
+  "agent_network": true,
+  "max_plan_refinements": 12,
+  "preflight_command": null,
+  "docker_broker": true,
+  "allow_in_repo_run_dir": false,
+  "advance_on_turn_limit": false
+}

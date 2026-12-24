@@ -1,0 +1,109 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.30508327341574704,
+      "evidence": "comparable_type",
+      "id": "comparable_type",
+      "interpretation": "observational",
+      "interval": [
+        0.0022552893164762833,
+        0.6079112575150178
+      ],
+      "null": 0,
+      "population": "chemically overlapping recorded wines",
+      "uncertainty": "HC3",
+      "units": "quality score"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "group": "type",
+        "table": "data",
+        "trim": 0.02,
+        "variables": [
+          "alcohol",
+          "volatile_acidity",
+          "residual_sugar",
+          "density",
+          "pH",
+          "sulphates"
+        ]
+      },
+      "id": "support",
+      "op": "overlap"
+    },
+    {
+      "args": {
+        "features": [
+          "alcohol",
+          "volatile_acidity",
+          "residual_sugar",
+          "density",
+          "pH",
+          "sulphates"
+        ],
+        "group": "type",
+        "name": "ps",
+        "table": "support"
+      },
+      "id": "overlap_weights",
+      "op": "propensity"
+    },
+    {
+      "args": {
+        "categorical": [
+          "type"
+        ],
+        "covariance": "HC3",
+        "numeric": [
+          "alcohol",
+          "volatile_acidity",
+          "residual_sugar",
+          "density",
+          "pH",
+          "sulphates"
+        ],
+        "outcome": "quality",
+        "table": "overlap_weights",
+        "weight": "ps__weight"
+      },
+      "id": "support_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "factor": "type",
+        "levels": [
+          "red",
+          "white"
+        ],
+        "model": "support_fit",
+        "table": "support"
+      },
+      "id": "comparable_type",
+      "op": "standardize"
+    }
+  ],
+  "task_id": "C08",
+  "version": "1.0"
+}

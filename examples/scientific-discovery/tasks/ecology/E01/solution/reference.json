@@ -1,0 +1,189 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 674.657534246576,
+      "evidence": "adelie",
+      "id": "adelie",
+      "interpretation": "observational",
+      "interval": [
+        573.223245678489,
+        776.091822814663
+      ],
+      "null": 0,
+      "population": "sampled penguins within named species",
+      "uncertainty": "HC3",
+      "units": "g"
+    },
+    {
+      "category": "supported",
+      "estimate": 411.7647058823545,
+      "evidence": "chinstrap",
+      "id": "chinstrap",
+      "interpretation": "observational",
+      "interval": [
+        254.46391088701736,
+        569.0655008776916
+      ],
+      "null": 0,
+      "population": "sampled penguins within named species",
+      "uncertainty": "HC3",
+      "units": "g"
+    },
+    {
+      "category": "supported",
+      "estimate": 805.0946862634249,
+      "evidence": "gentoo",
+      "id": "gentoo",
+      "interpretation": "observational",
+      "interval": [
+        697.2884692864943,
+        912.9009032403555
+      ],
+      "null": 0,
+      "population": "sampled penguins within named species",
+      "uncertainty": "HC3",
+      "units": "g"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "species",
+          "sex"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "species",
+            "comparison": "eq",
+            "value": "Adelie"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "adelie_data",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "categorical": [
+          "sex"
+        ],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [],
+        "outcome": "body_mass_g",
+        "table": "adelie_data"
+      },
+      "id": "adelie_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "adelie_fit",
+        "null": 0,
+        "weights": {
+          "sex__male": 1
+        }
+      },
+      "id": "adelie",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "species",
+            "comparison": "eq",
+            "value": "Chinstrap"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "chinstrap_data",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "categorical": [
+          "sex"
+        ],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [],
+        "outcome": "body_mass_g",
+        "table": "chinstrap_data"
+      },
+      "id": "chinstrap_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "chinstrap_fit",
+        "null": 0,
+        "weights": {
+          "sex__male": 1
+        }
+      },
+      "id": "chinstrap",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "species",
+            "comparison": "eq",
+            "value": "Gentoo"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "gentoo_data",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "categorical": [
+          "sex"
+        ],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [],
+        "outcome": "body_mass_g",
+        "table": "gentoo_data"
+      },
+      "id": "gentoo_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "gentoo_fit",
+        "null": 0,
+        "weights": {
+          "sex__male": 1
+        }
+      },
+      "id": "gentoo",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "E01",
+  "version": "1.0"
+}

@@ -1,0 +1,6 @@
+#!/bin/sh
+set -eu
+TASK_DIR=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)
+BENCHMARK=$(CDPATH= cd -- "$TASK_DIR/../../.." && pwd)
+cd "$BENCHMARK"
+exec "${PYTHON:-python3}" -m discoverybench run E04 --analysis "$TASK_DIR/solution/reference.json" --output "${1:?new output directory required}"

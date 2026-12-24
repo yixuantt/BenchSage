@@ -1,0 +1,93 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.00035574273687682403,
+      "evidence": "sugar",
+      "id": "sugar",
+      "interpretation": "observational",
+      "interval": [
+        0.00035034203595455353,
+        0.0003611434377990945
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "Huber_H1",
+      "units": "g/cm3 / g/L sugar"
+    },
+    {
+      "category": "opposed",
+      "estimate": -0.0011919719728893656,
+      "evidence": "alcohol",
+      "id": "alcohol",
+      "interpretation": "observational",
+      "interval": [
+        -0.0012121735218775485,
+        -0.0011717704239011827
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "Huber_H1",
+      "units": "g/cm3 / alcohol percent"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [
+          "type"
+        ],
+        "covariance": "HC3",
+        "method": "huber",
+        "numeric": [
+          "residual_sugar",
+          "alcohol"
+        ],
+        "outcome": "density",
+        "table": "data"
+      },
+      "id": "joint",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "joint",
+        "weights": {
+          "residual_sugar": 1
+        }
+      },
+      "id": "sugar",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "model": "joint",
+        "weights": {
+          "alcohol": 1
+        }
+      },
+      "id": "alcohol",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "C04",
+  "version": "1.0"
+}

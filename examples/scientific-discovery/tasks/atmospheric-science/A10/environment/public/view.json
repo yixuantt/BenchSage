@@ -1,0 +1,31 @@
+{
+  "claim_contract": {
+    "bounded_seasonal": {
+      "description": "Observed warm-minus-cold contrast with identification bounds assuming every missing concentration lies in [0,1000] ug/m3",
+      "interpretation": "observational",
+      "population": "full local hourly calendar, 2010\u20132014",
+      "units": "ug/m3"
+    },
+    "seasonal_observed": {
+      "description": "Warm minus cold observed pollution contrast standardized across years",
+      "interpretation": "observational",
+      "population": "full local hourly calendar, 2010\u20132014",
+      "units": "ug/m3"
+    },
+    "weather_missing": {
+      "description": "Above-median minus lower-temperature regime missing-pollution rate, conditional on year/month",
+      "interpretation": "observational",
+      "population": "full local hourly calendar, 2010\u20132014",
+      "units": "missing fraction"
+    }
+  },
+  "data_sha256": "d9636ec9d28d7c1e91e1d0dc739df8ee099905d7e5834ebc89fd181ff11b1b85",
+  "observation_unit": "one local-time observational period",
+  "predictor_allowlist": [],
+  "seed": 181430088,
+  "source_group": "beijing",
+  "source_sha256": [
+    "4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c"
+  ],
+  "task_id": "A10"
+}

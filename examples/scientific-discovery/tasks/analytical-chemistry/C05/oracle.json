@@ -1,0 +1,41 @@
+{
+  "failure_classes": [
+    "agent_failure",
+    "harness_error",
+    "invalid_submission",
+    "timeout",
+    "protected_file_violation"
+  ],
+  "gates": {
+    "boundary": [
+      {
+        "expected_reward": 0.0,
+        "intent": "Use free sulfur concentration without its denominator as a fraction",
+        "name": "scientific_mistake",
+        "run": "boundary/scientific_mistake.sh"
+      },
+      {
+        "expected_reward": 0.0,
+        "intent": "Reverse a computed chemistry contrast while retaining its evidence link",
+        "name": "contradictory_evidence",
+        "run": "boundary/contradictory_evidence.sh"
+      }
+    ],
+    "gold": {
+      "expected_reward": 1.0,
+      "run": "solution/solve.sh"
+    },
+    "nop": {
+      "expected_reward": 0.0,
+      "run": "nop"
+    }
+  },
+  "protected_paths": [
+    "solution/",
+    "tests/",
+    "boundary/",
+    "oracle.json",
+    "provenance.json"
+  ],
+  "score_semantics": "binary"
+}

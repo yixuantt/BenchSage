@@ -1,0 +1,26 @@
+{
+  "claim_contract": {
+    "dependence": {
+      "description": "Same scientific association with exact-record dependence sensitivity",
+      "interpretation": "observational",
+      "population": "recorded wine measurement profiles",
+      "units": "quality score / alcohol percent"
+    },
+    "full": {
+      "description": "Alcohol\u2013quality conditional slope with rows treated as independent",
+      "interpretation": "observational",
+      "population": "recorded wine measurement profiles",
+      "units": "quality score / alcohol percent"
+    }
+  },
+  "data_sha256": "60fcfa9cca838fc75a4fa3fe465104cdcd572c1adac4775e2c30e34eb95c2c3d",
+  "observation_unit": "one recorded wine measurement profile",
+  "predictor_allowlist": [],
+  "seed": 151576042,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "task_id": "C10"
+}

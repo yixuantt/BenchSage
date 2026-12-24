@@ -1,0 +1,26 @@
+{
+  "claim_contract": {
+    "ph_share": {
+      "description": "pH association with free fraction conditional on alcohol and wine type",
+      "interpretation": "observational",
+      "population": "recorded wines with physically bounded sulfur ratios",
+      "units": "fraction / pH"
+    },
+    "type_share": {
+      "description": "White minus red free-fraction contrast conditional on pH and alcohol",
+      "interpretation": "observational",
+      "population": "recorded wines with physically bounded sulfur ratios",
+      "units": "fraction"
+    }
+  },
+  "data_sha256": "052025c3bc98ba82d7eab6cc6c440b76104c07f6d435176629686ac882a506d3",
+  "observation_unit": "one recorded wine measurement profile",
+  "predictor_allowlist": [],
+  "seed": 19356408,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "task_id": "C05"
+}

@@ -1,0 +1,97 @@
+{
+  "claims": [
+    {
+      "category": "opposed",
+      "estimate": -999.8874046588148,
+      "evidence": "dream",
+      "id": "dream",
+      "interpretation": "observational",
+      "interval": [
+        -1121.8759875722294,
+        -877.8988217454004
+      ],
+      "null": 0,
+      "population": "sampled Adelie penguins on supported islands",
+      "uncertainty": "HC3",
+      "units": "g"
+    },
+    {
+      "category": "opposed",
+      "estimate": -998.8550666333833,
+      "evidence": "torgersen",
+      "id": "torgersen",
+      "interpretation": "observational",
+      "interval": [
+        -1140.1188114977333,
+        -857.5913217690334
+      ],
+      "null": 0,
+      "population": "sampled Adelie penguins on supported islands",
+      "uncertainty": "HC3",
+      "units": "g"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "species",
+          "island"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [
+          "island",
+          "sex",
+          "year"
+        ],
+        "covariance": "HC3",
+        "outcome": "body_mass_g",
+        "table": "data"
+      },
+      "id": "islands",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "factor": "island",
+        "levels": [
+          "Biscoe",
+          "Dream"
+        ],
+        "model": "islands",
+        "table": "data"
+      },
+      "id": "dream",
+      "op": "standardize"
+    },
+    {
+      "args": {
+        "factor": "island",
+        "levels": [
+          "Biscoe",
+          "Torgersen"
+        ],
+        "model": "islands",
+        "table": "data"
+      },
+      "id": "torgersen",
+      "op": "standardize"
+    }
+  ],
+  "task_id": "E04",
+  "version": "1.0"
+}

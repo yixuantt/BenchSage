@@ -1,0 +1,31 @@
+task_id = "skeleton-package"
+
+[statement]
+file = "instruction.md"
+
+[metadata]
+category = "software-engineering"
+method = "issue-to-patch"
+difficulty = "medium"
+stratum = ["mined-repo"]
+
+# [limits] is optional (see contracts/task_package.md). Declare it only when a
+# time/action budget is part of the measured construct; omit the section for
+# untimed tasks. The values here are illustrative, not defaults.
+[limits]
+agent_timeout_sec = 1800
+verifier_timeout_sec = 900
+max_actions = 30
+
+[sandbox]
+network = "none"
+cpus = 2
+memory_mb = 2048
+
+[verifier]
+entry = "tests/test.sh"
+score_semantics = "binary"
+judge = { model = "", protocol = "" }
+
+[agent_visible]
+paths = ["instruction.md", "environment/"]

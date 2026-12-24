@@ -1,0 +1,76 @@
+{
+  "claims": [
+    {
+      "category": "opposed",
+      "estimate": -39.47223274909208,
+      "evidence": "sector_change",
+      "id": "sector_change",
+      "interpretation": "observational",
+      "interval": [
+        -52.10023322852414,
+        -27.677188043271972
+      ],
+      "null": 0,
+      "population": "eligible SE/NW local days in supported year-month cells, 2010-2014",
+      "uncertainty": "cluster_standardized_mean",
+      "units": "ug/m3"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "year",
+          "month",
+          "direction"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "eligible",
+            "comparison": "eq",
+            "value": 1
+          }
+        ],
+        "table": "data"
+      },
+      "id": "selected",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "cluster": "week",
+        "factor": "direction",
+        "levels": [
+          "SE",
+          "NW"
+        ],
+        "outcome": "change",
+        "replicates": 299,
+        "strata": [
+          "year",
+          "month"
+        ],
+        "table": "selected"
+      },
+      "id": "sector_change",
+      "op": "cluster_contrast"
+    }
+  ],
+  "task_id": "A11",
+  "version": "1.0"
+}

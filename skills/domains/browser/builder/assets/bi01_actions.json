@@ -1,0 +1,5 @@
+[
+  {"tool": "click", "x": 200, "y": 160},
+  {"tool": "click", "x": 1000, "y": 560},
+  {"tool": "submit"}
+]

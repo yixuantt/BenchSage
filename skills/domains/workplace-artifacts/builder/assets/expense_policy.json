@@ -1,0 +1,1 @@
+{"meal_limit_usd":40.0,"precedence":["duplicate_receipt","missing_receipt_image","amount_greater_than_limit","approve"],"money_precision":2}

@@ -1,0 +1,25 @@
+{
+  "claim_contract": {
+    "dream": {
+      "description": "Supported sex/year-adjusted Dream minus Biscoe body-mass contrast among Adelie",
+      "interpretation": "observational",
+      "population": "sampled Adelie penguins on supported islands",
+      "units": "g"
+    },
+    "torgersen": {
+      "description": "Supported sex/year-adjusted Torgersen minus Biscoe body-mass contrast among Adelie",
+      "interpretation": "observational",
+      "population": "sampled Adelie penguins on supported islands",
+      "units": "g"
+    }
+  },
+  "data_sha256": "834f6a6ad3c5b61c58db55e2112c560b355f810a527d5e37cbf809494ca6aae7",
+  "observation_unit": "one sampled penguin",
+  "predictor_allowlist": [],
+  "seed": 200530138,
+  "source_group": "penguins",
+  "source_sha256": [
+    "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+  ],
+  "task_id": "E04"
+}

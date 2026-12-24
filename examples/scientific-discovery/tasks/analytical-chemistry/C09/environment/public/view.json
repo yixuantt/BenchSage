@@ -1,0 +1,43 @@
+{
+  "audit_contract": {
+    "dispersion_gain": {
+      "cluster": "record_group",
+      "metric": "dispersion_mae_gain"
+    }
+  },
+  "claim_contract": {
+    "dispersion_gain": {
+      "description": "Validation MAE improvement in predicting absolute sensory-rating error beyond a constant OOF-error baseline",
+      "interpretation": "predictive",
+      "population": "held-out validation wine profiles",
+      "units": "quality-score absolute-error MAE gain"
+    }
+  },
+  "data_sha256": "defe49b9cc919fadcbb835e90225861f3712d8b781116e06f2eafa1167322bee",
+  "dispersion_target": "absolute mean-model prediction error",
+  "observation_unit": "one recorded wine measurement profile",
+  "prediction_protocol": "Public claims concern training-only validation. Final fitted models predict blind test covariates; private grading adds heldout paired-loss/confusion audits.",
+  "predictor_allowlist": [
+    "fixed_acidity",
+    "volatile_acidity",
+    "citric_acid",
+    "residual_sugar",
+    "chlorides",
+    "free_sulfur_dioxide",
+    "total_sulfur_dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol",
+    "type"
+  ],
+  "seed": 10047111,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "split_rule": "75/25 exact-record-group development/test; grouped development cross-fitting and separate validation/test",
+  "target": "quality",
+  "task_id": "C09"
+}

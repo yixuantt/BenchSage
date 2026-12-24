@@ -1,0 +1,125 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 1.3732755716919343,
+      "evidence": "red",
+      "id": "red",
+      "interpretation": "observational",
+      "interval": [
+        1.162606342249258,
+        1.5839448011346104
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "HC3",
+      "units": "quality score / g/L acetic acid"
+    },
+    {
+      "category": "opposed",
+      "estimate": -1.9775166781091118,
+      "evidence": "white",
+      "id": "white",
+      "interpretation": "observational",
+      "interval": [
+        -2.202181249256034,
+        -1.7528521069621898
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "HC3",
+      "units": "quality score / g/L acetic acid"
+    },
+    {
+      "category": "opposed",
+      "estimate": -0.6042411064171775,
+      "evidence": "interaction",
+      "id": "interaction",
+      "interpretation": "observational",
+      "interval": [
+        -0.91089440487063,
+        -0.29758780796372514
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "HC3",
+      "units": "quality score / g/L acetic acid"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [
+          "type"
+        ],
+        "covariance": "HC3",
+        "interactions": [
+          [
+            "volatile_acidity",
+            "type"
+          ]
+        ],
+        "method": "ols",
+        "numeric": [
+          "volatile_acidity",
+          "alcohol"
+        ],
+        "outcome": "quality",
+        "table": "data"
+      },
+      "id": "acidity_model",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "acidity_model",
+        "weights": {
+          "volatile_acidity": 1
+        }
+      },
+      "id": "red",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "model": "acidity_model",
+        "weights": {
+          "volatile_acidity": 1,
+          "volatile_acidity__X__type__white": 1
+        }
+      },
+      "id": "white",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "model": "acidity_model",
+        "weights": {
+          "volatile_acidity__X__type__white": 1
+        }
+      },
+      "id": "interaction",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "C02",
+  "version": "1.0"
+}

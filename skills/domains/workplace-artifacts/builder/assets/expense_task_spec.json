@@ -1,0 +1,64 @@
+{
+  "task_id": "expense-audit-syn-001",
+  "artifact": "review.json",
+  "required_top_level_keys": [
+    "decisions",
+    "totals"
+  ],
+  "checks": [
+    {
+      "id": "classify_E01",
+      "pointer": "/decisions/0/reason_code",
+      "equals": "WITHIN_LIMIT",
+      "points": 1
+    },
+    {
+      "id": "classify_E02",
+      "pointer": "/decisions/1/reason_code",
+      "equals": "WITHIN_LIMIT",
+      "points": 1
+    },
+    {
+      "id": "classify_E03",
+      "pointer": "/decisions/2/reason_code",
+      "equals": "OVER_LIMIT",
+      "points": 1
+    },
+    {
+      "id": "classify_E04",
+      "pointer": "/decisions/3/reason_code",
+      "equals": "MISSING_RECEIPT",
+      "points": 1
+    },
+    {
+      "id": "duplicate_precedence",
+      "pointer": "/decisions/4/reason_code",
+      "equals": "DUPLICATE",
+      "points": 2
+    },
+    {
+      "id": "aggregate_totals",
+      "pointer": "/totals",
+      "equals": {
+        "approved_usd": 74.0,
+        "rejected_usd": 52.01,
+        "needs_receipt_count": 1
+      },
+      "points": 2
+    },
+    {
+      "id": "ids_and_order",
+      "pointer": "/decisions",
+      "map_field": "expense_id",
+      "equals": [
+        "E01",
+        "E02",
+        "E03",
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "points": 2
+    }
+  ]
+}

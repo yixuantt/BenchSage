@@ -1,0 +1,46 @@
+{
+  "acceptance_interval": [
+    25.83073619687676,
+    52.3654923878544
+  ],
+  "acceptance_rule": "Estimate inside the unrounded hull of the three 95% intervals, plus independent numerical, evidence, population, weighting, direction and dependence checks. This hull is a construction acceptance envelope, not a confidence interval.",
+  "clock_weeks": 191,
+  "direct_cell_estimate": 39.47223274909208,
+  "eligible_days": 1008,
+  "estimand": "sector_change",
+  "estimators": [
+    {
+      "estimate": 39.47223274909208,
+      "interval": [
+        27.677188043271975,
+        52.10023322852414
+      ],
+      "name": "equal_cell_week_cluster_bootstrap"
+    },
+    {
+      "estimate": 39.472232749092115,
+      "interval": [
+        28.05102909615739,
+        50.893436402026836
+      ],
+      "name": "inverse_cell_size_wls_week_sandwich"
+    },
+    {
+      "estimate": 39.09811429236558,
+      "interval": [
+        25.83073619687676,
+        52.3654923878544
+      ],
+      "name": "delete_week_bias_corrected_cell_mean"
+    }
+  ],
+  "privacy_numeric_fields": [
+    "direct_cell_estimate",
+    "estimators.*.estimate",
+    "estimators.*.interval",
+    "acceptance_interval"
+  ],
+  "supported_year_months": 42,
+  "task_id": "A11",
+  "third_estimator_scope": "Delete-week bias correction is an independent construction sensitivity; participant branches are the cluster contrast and equivalent WLS estimators."
+}

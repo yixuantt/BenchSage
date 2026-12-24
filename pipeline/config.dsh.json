@@ -1,0 +1,26 @@
+{
+  "backend": "command",
+  "command": [
+    "python3",
+    "scripts/dsh_adapter.py"
+  ],
+  "model": null,
+  "reasoning_effort": null,
+  "roles": {},
+  "sandbox": "workspace-write",
+  "codex_config": [],
+  "turn_timeout_seconds": 3600,
+  "max_turns_per_stage": 6,
+  "max_refinements": 12,
+  "codex_isolation": false,
+  "agent_network": false,
+  "max_plan_refinements": 12,
+  "preflight_command": [
+    "python3",
+    "scripts/dsh_adapter.py",
+    "--preflight"
+  ],
+  "docker_broker": false,
+  "allow_in_repo_run_dir": false,
+  "advance_on_turn_limit": false
+}

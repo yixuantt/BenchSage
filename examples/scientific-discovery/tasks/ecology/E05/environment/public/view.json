@@ -1,0 +1,25 @@
+{
+  "claim_contract": {
+    "standardized": {
+      "description": "2009 minus 2007 contrast adjusted for species/sex composition",
+      "interpretation": "observational",
+      "population": "sampled penguins in 2007 and 2009",
+      "units": "g"
+    },
+    "unadjusted": {
+      "description": "Unadjusted 2009 minus 2007 body-mass contrast",
+      "interpretation": "observational",
+      "population": "sampled penguins in 2007 and 2009",
+      "units": "g"
+    }
+  },
+  "data_sha256": "c9b7d083a7a6530545efe8b36f8b79640da633b4ba89f373a12d1d2fded60852",
+  "observation_unit": "one sampled penguin",
+  "predictor_allowlist": [],
+  "seed": 40776231,
+  "source_group": "penguins",
+  "source_sha256": [
+    "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+  ],
+  "task_id": "E05"
+}

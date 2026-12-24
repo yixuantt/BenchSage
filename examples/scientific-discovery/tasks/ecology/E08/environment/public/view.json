@@ -1,0 +1,31 @@
+{
+  "claim_contract": {
+    "female_allocation": {
+      "description": "Adult F versus infant allocation contrast conditional on overall size",
+      "interpretation": "observational",
+      "population": "recorded abalone maturity categories",
+      "units": "log mass ratio"
+    },
+    "male_allocation": {
+      "description": "Adult M versus infant allocation contrast conditional on overall size",
+      "interpretation": "observational",
+      "population": "recorded abalone maturity categories",
+      "units": "log mass ratio"
+    },
+    "overlap_sensitivity": {
+      "description": "Adult F versus infant contrast restricted to common size support",
+      "interpretation": "observational",
+      "population": "recorded abalone maturity categories",
+      "units": "log mass ratio"
+    }
+  },
+  "data_sha256": "5df58da7dc788a0107e1008fea8462bd3459a71cc0fc0c07f53dbcaa5c335387",
+  "observation_unit": "one recorded shell",
+  "predictor_allowlist": [],
+  "seed": 225405357,
+  "source_group": "abalone",
+  "source_sha256": [
+    "de37cdcdcaaa50c309d514f248f7c2302a5f1f88c168905eba23fe2fbc78449f"
+  ],
+  "task_id": "E08"
+}

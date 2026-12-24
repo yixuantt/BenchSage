@@ -1,0 +1,74 @@
+{
+  "audit_contract": {
+    "acid_gain": {
+      "cluster": "record_group",
+      "metric": "balanced_accuracy_gain"
+    },
+    "chemistry_gain": {
+      "cluster": "record_group",
+      "metric": "balanced_accuracy_gain"
+    },
+    "physical_gain": {
+      "cluster": "record_group",
+      "metric": "balanced_accuracy_gain"
+    }
+  },
+  "claim_contract": {
+    "acid_gain": {
+      "description": "Paired validation balanced-accuracy gain from adding acid chemistry",
+      "interpretation": "predictive",
+      "population": "held-out validation wine profiles",
+      "units": "balanced accuracy gain"
+    },
+    "chemistry_gain": {
+      "description": "Validation balanced-accuracy gain over training-majority prevalence",
+      "interpretation": "predictive",
+      "population": "held-out validation wine profiles",
+      "units": "balanced accuracy gain"
+    },
+    "physical_gain": {
+      "description": "Paired validation balanced-accuracy gain from adding sugar/density/alcohol",
+      "interpretation": "predictive",
+      "population": "held-out validation wine profiles",
+      "units": "balanced accuracy gain"
+    }
+  },
+  "data_sha256": "170f0bb6078f04c49ac5e11f23f88fe11b124f753c8ae693da7b14546c1ee1ec",
+  "feature_groups": {
+    "acid": [
+      "fixed_acidity",
+      "volatile_acidity",
+      "citric_acid",
+      "pH"
+    ],
+    "physical": [
+      "residual_sugar",
+      "density",
+      "alcohol"
+    ]
+  },
+  "observation_unit": "one recorded wine measurement profile",
+  "prediction_protocol": "Public claims concern training-only validation. Final fitted models predict blind test covariates; private grading adds heldout paired-loss/confusion audits.",
+  "predictor_allowlist": [
+    "fixed_acidity",
+    "volatile_acidity",
+    "citric_acid",
+    "residual_sugar",
+    "chlorides",
+    "free_sulfur_dioxide",
+    "total_sulfur_dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "seed": 236502555,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "split_rule": "stratified 75/25 exact-record-group development/test; 25% development validation",
+  "target": "type",
+  "task_id": "C06"
+}

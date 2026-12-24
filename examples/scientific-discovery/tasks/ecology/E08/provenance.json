@@ -1,0 +1,32 @@
+{
+  "dedup_key": "92e09fc29c7edaa53bd43dc612e9b1557fa6dd243199347cb3c72060bc0bd7da",
+  "generation": {
+    "artifact_note": "Real data with authored question; graphs constructed via public typed operations. No external model used.",
+    "pipeline": "authored"
+  },
+  "local_artifacts": [
+    {
+      "path": "../../../design/sources.json",
+      "sha256": "33eec9d1981da0ad6c911df2714105769696ae84956a94c735ab5c5cb74fec30"
+    }
+  ],
+  "pins": {
+    "environment_lock_sha256": "c13e80a01d5eef77129b7db9360385138502c91ceec9936f51d8645820a4fdd2",
+    "seeds": {
+      "master": 1729,
+      "task": 225405357
+    },
+    "source_sha256": [
+      "de37cdcdcaaa50c309d514f248f7c2302a5f1f88c168905eba23fe2fbc78449f"
+    ]
+  },
+  "source_material": [
+    {
+      "doi": "10.24432/C55C7W",
+      "kind": "real-dataset",
+      "license": "CC-BY-4.0",
+      "pointer": "https://archive.ics.uci.edu/dataset/1/abalone"
+    }
+  ],
+  "split_group": "abalone"
+}

@@ -1,0 +1,201 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 110.95425210614069,
+      "evidence": "low_slope",
+      "id": "low_slope",
+      "interpretation": "observational",
+      "interval": [
+        108.52346225061925,
+        113.38504196166213
+      ],
+      "null": 0,
+      "population": "qualifying local days, 2010\u20132014",
+      "uncertainty": "cluster",
+      "units": "ug/m3 per degree C"
+    },
+    {
+      "category": "opposed",
+      "estimate": -8.502251848912403,
+      "evidence": "high_slope",
+      "id": "high_slope",
+      "interpretation": "observational",
+      "interval": [
+        -9.744130559649445,
+        -7.260373138175361
+      ],
+      "null": 0,
+      "population": "qualifying local days, 2010\u20132014",
+      "uncertainty": "cluster",
+      "units": "ug/m3 per degree C"
+    },
+    {
+      "category": "opposed",
+      "estimate": -3.543496044946917,
+      "evidence": "shape",
+      "id": "shape",
+      "interpretation": "observational",
+      "interval": [
+        -6.661104557712189,
+        -0.4258875321816453
+      ],
+      "null": 0,
+      "population": "qualifying local days, 2010\u20132014",
+      "uncertainty": "cluster",
+      "units": "ug/m3 per degree C"
+    },
+    {
+      "category": "opposed",
+      "estimate": -10.578930859794648,
+      "evidence": "weather_sensitivity",
+      "id": "weather_sensitivity",
+      "interpretation": "observational",
+      "interval": [
+        -12.941913607319943,
+        -8.215948112269352
+      ],
+      "null": 0,
+      "population": "qualifying local days, 2010\u20132014",
+      "uncertainty": "cluster",
+      "units": "ug/m3 per degree C"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "year",
+          "month"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [
+          "year",
+          "month"
+        ],
+        "cluster": "week",
+        "covariance": "cluster",
+        "numeric": [
+          "temperature",
+          "depression"
+        ],
+        "outcome": "pm",
+        "powers": [
+          {
+            "column": "depression",
+            "degree": 3
+          }
+        ],
+        "table": "data"
+      },
+      "id": "moisture",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "moisture",
+        "ranges": [
+          [
+            2,
+            8
+          ]
+        ],
+        "table": "data",
+        "variable": "depression"
+      },
+      "id": "low_slope",
+      "op": "curve"
+    },
+    {
+      "args": {
+        "model": "moisture",
+        "ranges": [
+          [
+            12,
+            18
+          ]
+        ],
+        "table": "data",
+        "variable": "depression"
+      },
+      "id": "high_slope",
+      "op": "curve"
+    },
+    {
+      "args": {
+        "model": "moisture",
+        "ranges": [
+          [
+            2,
+            8
+          ],
+          [
+            12,
+            18
+          ]
+        ],
+        "table": "data",
+        "variable": "depression"
+      },
+      "id": "shape",
+      "op": "curve"
+    },
+    {
+      "args": {
+        "categorical": [
+          "year",
+          "month",
+          "direction"
+        ],
+        "cluster": "week",
+        "covariance": "cluster",
+        "numeric": [
+          "temperature",
+          "depression",
+          "pressure"
+        ],
+        "outcome": "pm",
+        "powers": [
+          {
+            "column": "depression",
+            "degree": 3
+          }
+        ],
+        "table": "data"
+      },
+      "id": "weather",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "weather",
+        "ranges": [
+          [
+            2,
+            8
+          ]
+        ],
+        "table": "data",
+        "variable": "depression"
+      },
+      "id": "weather_sensitivity",
+      "op": "curve"
+    }
+  ],
+  "task_id": "A05",
+  "version": "1.0"
+}

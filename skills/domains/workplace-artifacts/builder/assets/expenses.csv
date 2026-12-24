@@ -1,0 +1,7 @@
+expense_id,employee,amount_usd,receipt_id,receipt_image_present
+E01,Ana,24.00,R100,true
+E02,Ana,40.00,R101,true
+E03,Bo,40.01,R102,true
+E04,Bo,18.00,R103,false
+E05,Chen,12.00,R100,true
+E06,Chen,10.00,R104,true

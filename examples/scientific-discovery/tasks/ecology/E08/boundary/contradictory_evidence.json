@@ -1,0 +1,197 @@
+{
+  "claims": [
+    {
+      "category": "opposed",
+      "estimate": -0.045926157542423525,
+      "evidence": "female_allocation",
+      "id": "female_allocation",
+      "interpretation": "observational",
+      "interval": [
+        -0.06381470508769196,
+        -0.028037609997155086
+      ],
+      "null": 0,
+      "population": "recorded abalone maturity categories",
+      "uncertainty": "HC3",
+      "units": "log mass ratio"
+    },
+    {
+      "category": "supported",
+      "estimate": 0.026495948115933858,
+      "evidence": "male_allocation",
+      "id": "male_allocation",
+      "interpretation": "observational",
+      "interval": [
+        0.009375320052122244,
+        0.04361657617974547
+      ],
+      "null": 0,
+      "population": "recorded abalone maturity categories",
+      "uncertainty": "HC3",
+      "units": "log mass ratio"
+    },
+    {
+      "category": "supported",
+      "estimate": 0.05141040669950271,
+      "evidence": "overlap_sensitivity",
+      "id": "overlap_sensitivity",
+      "interpretation": "observational",
+      "interval": [
+        0.028351330560123594,
+        0.07446948283888183
+      ],
+      "null": 0,
+      "population": "recorded abalone maturity categories",
+      "uncertainty": "HC3",
+      "units": "log mass ratio"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "sex"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "columns": [
+          {
+            "columns": [
+              "shucked_weight",
+              "viscera_weight"
+            ],
+            "kind": "sum",
+            "name": "soft_mass"
+          },
+          {
+            "columns": [
+              "shell_weight",
+              "soft_mass"
+            ],
+            "kind": "ratio",
+            "name": "allocation_ratio"
+          },
+          {
+            "columns": [
+              "allocation_ratio"
+            ],
+            "kind": "log",
+            "name": "log_ratio"
+          },
+          {
+            "columns": [
+              "shell_weight"
+            ],
+            "kind": "log",
+            "name": "log_shell"
+          },
+          {
+            "columns": [
+              "soft_mass"
+            ],
+            "kind": "log",
+            "name": "log_soft"
+          },
+          {
+            "columns": [
+              "length"
+            ],
+            "kind": "log",
+            "name": "log_length"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "allocation",
+      "op": "derive"
+    },
+    {
+      "args": {
+        "group": "sex",
+        "table": "allocation",
+        "trim": 0.05,
+        "variables": [
+          "length"
+        ]
+      },
+      "id": "size_overlap",
+      "op": "overlap"
+    },
+    {
+      "args": {
+        "categorical": [
+          "sex"
+        ],
+        "covariance": "HC3",
+        "numeric": [
+          "log_length"
+        ],
+        "outcome": "log_ratio",
+        "table": "allocation"
+      },
+      "id": "allocation_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "allocation_fit",
+        "weights": {
+          "sex__I": -1
+        }
+      },
+      "id": "female_allocation",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "model": "allocation_fit",
+        "weights": {
+          "sex__I": -1,
+          "sex__M": 1
+        }
+      },
+      "id": "male_allocation",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [
+          "sex"
+        ],
+        "covariance": "HC3",
+        "numeric": [
+          "log_length"
+        ],
+        "outcome": "log_ratio",
+        "table": "size_overlap"
+      },
+      "id": "overlap_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "overlap_fit",
+        "weights": {
+          "sex__I": -1
+        }
+      },
+      "id": "overlap_sensitivity",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "E08",
+  "version": "1.0"
+}

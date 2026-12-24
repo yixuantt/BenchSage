@@ -1,0 +1,110 @@
+{
+  "claims": [
+    {
+      "category": "inconclusive",
+      "estimate": 85.75283324339162,
+      "evidence": "unadjusted",
+      "id": "unadjusted",
+      "interpretation": "observational",
+      "interval": [
+        -124.9266865095669,
+        296.4323529963501
+      ],
+      "null": 0,
+      "population": "sampled penguins in 2007 and 2009",
+      "uncertainty": "HC3",
+      "units": "g"
+    },
+    {
+      "category": "inconclusive",
+      "estimate": 7.35577291450109,
+      "evidence": "standardized",
+      "id": "standardized",
+      "interpretation": "observational",
+      "interval": [
+        -76.78895446818146,
+        91.50050029718363
+      ],
+      "null": 0,
+      "population": "sampled penguins in 2007 and 2009",
+      "uncertainty": "HC3",
+      "units": "g"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "year",
+          "species",
+          "sex"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [
+          "year"
+        ],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [],
+        "outcome": "body_mass_g",
+        "table": "data"
+      },
+      "id": "unadjusted_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "unadjusted_fit",
+        "null": 0,
+        "weights": {
+          "year__2009": 1
+        }
+      },
+      "id": "unadjusted",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [
+          "year",
+          "species",
+          "sex"
+        ],
+        "covariance": "HC3",
+        "outcome": "body_mass_g",
+        "table": "data"
+      },
+      "id": "adjusted_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "factor": "year",
+        "levels": [
+          "2007",
+          "2009"
+        ],
+        "model": "adjusted_fit",
+        "table": "data"
+      },
+      "id": "standardized",
+      "op": "standardize"
+    }
+  ],
+  "task_id": "E05",
+  "version": "1.0"
+}

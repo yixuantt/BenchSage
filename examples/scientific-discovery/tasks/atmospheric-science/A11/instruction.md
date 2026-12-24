@@ -1,0 +1,13 @@
+# A11
+
+Does the evening-minus-morning PM2.5 change differ between SE and NW daily wind sectors after equal year-month standardization?
+
+The observation unit is one local calendar day, including days lacking either qualifying pollution period. Station local time. Daily wind sector is the mode of all 24 hourly cbwd values, with lexical tie breaking. Each six-hour pollution mean requires at least four observed hours; both means are needed for change. Keep the full daily calendar for coverage diagnostics. A supported year-month has at least four complete days and at least two distinct clock weeks in EACH of NW and SE; eligible=1 selects complete days in these cells. The estimand equally weights supported year-month SE-minus-NW mean changes. cell_weight is the reciprocal eligible sector-cell count. change_centered subtracts the midpoint of the two sector-cell means; sector_centered is +0.5 for SE and -0.5 for NW. A weighted regression of change_centered on sector_centered with cell_weight is algebraically equivalent to equal-cell fixed effects. Use whole clock-week or year-month cluster uncertainty and inspect full-calendar year/month and sector coverage. Missing pollution is unobserved. Airport wind and station pollution are spatially separated; this is not a causal wind effect. Unlike daily-level direction contrasts or seasonal diurnal profiles, this question concerns their sector-specific within-day change. Public observations permit independent calculation; evaluator answers are withheld. Choose and justify an analysis, account for missing observations, quantify uncertainty, and state a bounded conclusion.
+
+Use the typed JSON analysis interface documented in SPEC.md. Read view.json for the public claim contract and dictionary.json for variables. Submit one analysis.json conforming to the graph schema from `python -m discoverybench tools`. The graph must contain computed evidence for every required estimand and structured claims that cite it. Optional prose in `note` is displayed but is not scored. All inference is confined to these sampled populations.
+
+Public estimands:
+
+- `sector_change`: SE minus NW contrast in same-day evening (18-23) minus morning (00-05) mean PM2.5, equally standardized over supported year-month cells; units `ug/m3`; population `eligible SE/NW local days in supported year-month cells, 2010-2014`; interpretation `observational`.
+
+Select methods and diagnostics yourself. A credible inconclusive finding is allowed; an interval including zero does not demonstrate absence or equivalence. Use an immutable fresh session for this episode. Operational limits and the scoring policy are defined in SPEC.md.

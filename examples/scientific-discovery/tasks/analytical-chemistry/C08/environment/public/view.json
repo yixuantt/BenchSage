@@ -1,0 +1,27 @@
+{
+  "claim_contract": {
+    "comparable_type": {
+      "description": "White minus red quality contrast on common measured-chemistry support",
+      "interpretation": "observational",
+      "population": "chemically overlapping recorded wines",
+      "units": "quality score"
+    }
+  },
+  "data_sha256": "499b307ba7df0c43487c1f502ead304d455e7301324edfdbc2c297bffea68d1a",
+  "observation_unit": "one recorded wine measurement profile",
+  "predictor_allowlist": [
+    "alcohol",
+    "volatile_acidity",
+    "residual_sugar",
+    "density",
+    "pH",
+    "sulphates"
+  ],
+  "seed": 181069092,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "task_id": "C08"
+}

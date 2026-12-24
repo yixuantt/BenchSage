@@ -1,0 +1,164 @@
+{
+  "schema_version": "authored-offline-grounding-1.0.0",
+  "origin": "synthetic offline grounding fixture",
+  "public": {
+    "rows": [
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a1",
+        "instruction": "Add blue mug, then set its quantity to 2.",
+        "candidates": [
+          {
+            "node_id": "17",
+            "label": "Add blue mug",
+            "visible": true,
+            "enabled": true,
+            "allowed_ops": [
+              "CLICK"
+            ]
+          },
+          {
+            "node_id": "18",
+            "label": "Add blue mug visible span",
+            "visible": true,
+            "enabled": true,
+            "allowed_ops": [
+              "CLICK"
+            ],
+            "parent_id": "17"
+          },
+          {
+            "node_id": "31",
+            "label": "Save blue mug for later",
+            "visible": true,
+            "enabled": true,
+            "allowed_ops": [
+              "CLICK"
+            ]
+          }
+        ]
+      },
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a2",
+        "instruction": "Set quantity to 2.",
+        "previous_actions": [
+          {
+            "element_id": "17",
+            "operation": "CLICK",
+            "value": ""
+          }
+        ],
+        "candidates": [
+          {
+            "node_id": "42",
+            "label": "Quantity",
+            "visible": true,
+            "enabled": true,
+            "allowed_ops": [
+              "TYPE"
+            ]
+          },
+          {
+            "node_id": "51",
+            "label": "Coupon",
+            "visible": true,
+            "enabled": true,
+            "allowed_ops": [
+              "TYPE"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "labels": {
+    "rows": [
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a1",
+        "element_id": "17",
+        "equivalent": [
+          "18"
+        ],
+        "operation": "CLICK",
+        "value": ""
+      },
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a2",
+        "element_id": "42",
+        "equivalent": [],
+        "operation": "TYPE",
+        "value": "2"
+      }
+    ]
+  },
+  "predictions": {
+    "gold": [
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a1",
+        "element_id": "17",
+        "operation": "CLICK",
+        "value": ""
+      },
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a2",
+        "element_id": "42",
+        "operation": "TYPE",
+        "value": "2"
+      }
+    ],
+    "equivalent": [
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a1",
+        "element_id": "18",
+        "operation": "CLICK",
+        "value": ""
+      },
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a2",
+        "element_id": "42",
+        "operation": "TYPE",
+        "value": "2"
+      }
+    ],
+    "sibling": [
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a1",
+        "element_id": "31",
+        "operation": "CLICK",
+        "value": ""
+      },
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a2",
+        "element_id": "42",
+        "operation": "TYPE",
+        "value": "2"
+      }
+    ],
+    "wrong_value": [
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a1",
+        "element_id": "17",
+        "operation": "CLICK",
+        "value": ""
+      },
+      {
+        "task_id": "TG-demo",
+        "action_uid": "TG-demo-a2",
+        "element_id": "42",
+        "operation": "TYPE",
+        "value": "3"
+      }
+    ],
+    "nop": []
+  }
+}

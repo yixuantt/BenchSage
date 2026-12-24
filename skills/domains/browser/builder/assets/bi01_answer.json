@@ -1,0 +1,6 @@
+{
+  "targets": [
+    {"id": "star", "x": 100, "y": 80, "radius": 24},
+    {"id": "moon", "x": 500, "y": 280, "radius": 24}
+  ]
+}

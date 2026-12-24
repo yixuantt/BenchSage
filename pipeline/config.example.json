@@ -1,0 +1,19 @@
+{
+  "backend": "codex",
+  "command": [
+    "codex"
+  ],
+  "model": null,
+  "reasoning_effort": null,
+  "roles": {},
+  "sandbox": "workspace-write",
+  "codex_config": [],
+  "turn_timeout_seconds": 3600,
+  "max_turns_per_stage": 6,
+  "max_refinements": 12,
+  "codex_isolation": true,
+  "agent_network": false,
+  "max_plan_refinements": 12,
+  "preflight_command": null,
+  "docker_broker": false
+}

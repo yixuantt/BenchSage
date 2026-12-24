@@ -1,0 +1,26 @@
+{
+  "claim_contract": {
+    "red": {
+      "description": "pH versus fixed-acidity secant slope on a supported range in red wine",
+      "interpretation": "observational",
+      "population": "recorded wines within each type",
+      "units": "pH / g/L tartaric acid"
+    },
+    "white": {
+      "description": "pH versus fixed-acidity secant slope on a supported range in white wine",
+      "interpretation": "observational",
+      "population": "recorded wines within each type",
+      "units": "pH / g/L tartaric acid"
+    }
+  },
+  "data_sha256": "f2baf2d8d7b0801752944abd08c0532330fe59583214839a8940a5fe808b6b31",
+  "observation_unit": "one recorded wine measurement profile",
+  "predictor_allowlist": [],
+  "seed": 14660123,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "task_id": "C03"
+}

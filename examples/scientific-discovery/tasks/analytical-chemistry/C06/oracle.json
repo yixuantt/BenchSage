@@ -1,0 +1,41 @@
+{
+  "failure_classes": [
+    "agent_failure",
+    "harness_error",
+    "invalid_submission",
+    "timeout",
+    "protected_file_violation"
+  ],
+  "gates": {
+    "boundary": [
+      {
+        "expected_reward": 0.0,
+        "intent": "Use resubstitution evidence as out-of-sample evidence",
+        "name": "training_loss_as_validation",
+        "run": "boundary/training_loss_as_validation.sh"
+      },
+      {
+        "expected_reward": 0.0,
+        "intent": "Reverse a computed validation gain while retaining its evidence link",
+        "name": "contradictory_metric",
+        "run": "boundary/contradictory_metric.sh"
+      }
+    ],
+    "gold": {
+      "expected_reward": 1.0,
+      "run": "solution/solve.sh"
+    },
+    "nop": {
+      "expected_reward": 0.0,
+      "run": "nop"
+    }
+  },
+  "protected_paths": [
+    "solution/",
+    "tests/",
+    "boundary/",
+    "oracle.json",
+    "provenance.json"
+  ],
+  "score_semantics": "binary"
+}

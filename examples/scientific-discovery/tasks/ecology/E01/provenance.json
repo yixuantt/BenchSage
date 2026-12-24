@@ -1,0 +1,32 @@
+{
+  "dedup_key": "874ab913f1af4816e704c411bbfe2552670581eb0a8460f4a3d1fb5267b2870b",
+  "generation": {
+    "artifact_note": "Real data with authored question; graphs constructed via public typed operations. No external model used.",
+    "pipeline": "authored"
+  },
+  "local_artifacts": [
+    {
+      "path": "../../../design/sources.json",
+      "sha256": "33eec9d1981da0ad6c911df2714105769696ae84956a94c735ab5c5cb74fec30"
+    }
+  ],
+  "pins": {
+    "environment_lock_sha256": "c13e80a01d5eef77129b7db9360385138502c91ceec9936f51d8645820a4fdd2",
+    "seeds": {
+      "master": 1729,
+      "task": 243172499
+    },
+    "source_sha256": [
+      "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+    ]
+  },
+  "source_material": [
+    {
+      "doi": "10.5281/zenodo.3960218",
+      "kind": "real-dataset",
+      "license": "CC0-1.0",
+      "pointer": "https://allisonhorst.github.io/palmerpenguins/"
+    }
+  ],
+  "split_group": "penguins"
+}

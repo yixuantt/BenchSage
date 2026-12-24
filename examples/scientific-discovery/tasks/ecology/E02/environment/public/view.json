@@ -1,0 +1,31 @@
+{
+  "claim_contract": {
+    "pooled": {
+      "description": "Pooled flipper\u2013mass association",
+      "interpretation": "observational",
+      "population": "sampled penguins",
+      "units": "g/mm"
+    },
+    "sex_conditioned": {
+      "description": "Within-species flipper\u2013mass association conditional on sex",
+      "interpretation": "observational",
+      "population": "sampled penguins",
+      "units": "g/mm"
+    },
+    "within": {
+      "description": "Within-species flipper\u2013mass association",
+      "interpretation": "observational",
+      "population": "sampled penguins",
+      "units": "g/mm"
+    }
+  },
+  "data_sha256": "58a8a8e647d3a6c21a79d17e80e2d4016d76a9e78c5b9545231831f11a382128",
+  "observation_unit": "one source record",
+  "predictor_allowlist": [],
+  "seed": 219368906,
+  "source_group": "penguins",
+  "source_sha256": [
+    "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+  ],
+  "task_id": "E02"
+}

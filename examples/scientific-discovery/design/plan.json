@@ -1,0 +1,95 @@
+{
+  "baselines": [
+    "Floor: empty/no-op through the healthy production grader; expected zero for each task.",
+    "Reference: locally executed scientific reference analysis graph per task plus a genuinely different independently validated strategy through the same typed API, both expected one. No external model panel or staffed human baseline.",
+    "Diagnostic controls: two plausible task-specific wrong analyses per task, plus simple majority/persistence or null predictors where scientifically appropriate; wrong numerical outputs must reach healthy grading rather than crash.",
+    "Oracle check: independent numerical reconstruction or separately calculated predictive losses against immutable real data; gold is a construction solvability baseline, not a measured human ceiling."
+  ],
+  "claim": "Measure agents exploring real scientific data and choosing/executing composable typed numerical analyses with reproducible evidence and bounded conclusions across ecology, analytical chemistry and atmospheric science. Distinguish valid adjusted, predictive and inconclusive findings from answer-only, confounded, leaky or unsupported analyses. Finite generic method coverage; no unrestricted programming, novel-science or model-panel ranking claim.",
+  "contamination_policy": {
+    "notes": "Assign all raw sources to evaluation before authoring/slicing tasks. All 30 tasks are evaluation; no training set. No per-task random benchmark train/test split. Group exact records before within-task predictive splitting; use held-out year/time for E03/A09. Reference analyses, outcomes, controls and private oracle assets are excluded from public exports and typed-session loaders; the participant API offers no filesystem, network, code execution or grading capabilities. Raw scientific observations are public and familiar: no pretraining decontamination claim or truly secret dataset holdout. No canary because free text is not graded.",
+    "private_holdout": false,
+    "split_unit": "raw source collection and question lineage; both wine tables remain one source group"
+  },
+  "current_release_amendment": {
+    "added_task_ids": [
+      "A11"
+    ],
+    "current_roster": "../roster.json",
+    "note": "A09 remains retired. A11 adds a distinct wind-sector contrast in paired diurnal change using the same bundled source; current roster is 30 tasks, ten per discipline.",
+    "original_target_scale": 30,
+    "release": "1.0.5",
+    "retired_task_ids": [
+      "A09"
+    ],
+    "scored_task_count": 30
+  },
+  "notes": "plan.md is authoritative for design and all 30 question/tier rows; sources.json owns unchanged scientific acquisition pins and dependencies.json declares role/setup requirements. Scientific-computing/data-discovery routes apply to all disciplines, with tool-use schema-composition guidance for strict argument binding, computed dependencies and reset. All 30 tasks use real/derived-real observations, synthetic diagnostics only. Builder completes E02 before autonomous expansion. Revision 2 addresses round-001 F01: replace Docker, whose registered role probes fail in check-0003, with a fixed Python engine accepting only typed JSON analysis graphs. Python passes every declared role. No submitted native code or undeclared container dependency remains. F02: first historical Docker argv is unavailable as an exact receipt and explicitly reconstructed; original output retained. API implementation/privacy, offline setup and scientific validation remain Builder/Verifier work. No task/source scope changed; no mid-build review/approval is assumed.",
+  "plan_id": "local-scientific-discovery-30",
+  "sub_directions": [
+    {
+      "difficulty_knobs": "Per discipline: T1=3 episodes with one principal relationship, uncertainty and one diagnostic; T2=4 with two or three drivers, composition/interaction and sensitivity; T3=3 with held-out/common-support/dependence or informative-observation reasoning and two validation checks. Fixed question roster and assignments in plan.md; no model-derived difficulty labels.",
+      "difficulty_tiers": [
+        "T1-principal-relationship",
+        "T2-composition-and-adjustment",
+        "T3-validation-and-dependence"
+      ],
+      "domain": "scientific-computing",
+      "id": "ecology",
+      "method": "data-discovery",
+      "quota": 10,
+      "source_material": [
+        {
+          "kind": "hybrid",
+          "license": "CC0-1.0",
+          "pointer": "https://allisonhorst.github.io/palmerpenguins/"
+        },
+        {
+          "kind": "hybrid",
+          "license": "CC-BY-4.0",
+          "pointer": "https://archive.ics.uci.edu/dataset/1/abalone"
+        }
+      ]
+    },
+    {
+      "difficulty_knobs": "Per discipline: T1=3 episodes with one principal relationship, uncertainty and one diagnostic; T2=4 with two or three drivers, composition/interaction and sensitivity; T3=3 with held-out/common-support/dependence or informative-observation reasoning and two validation checks. Fixed question roster and assignments in plan.md; no model-derived difficulty labels.",
+      "difficulty_tiers": [
+        "T1-principal-relationship",
+        "T2-composition-and-adjustment",
+        "T3-validation-and-dependence"
+      ],
+      "domain": "scientific-computing",
+      "id": "analytical-chemistry",
+      "method": "data-discovery",
+      "quota": 10,
+      "source_material": [
+        {
+          "kind": "hybrid",
+          "license": "CC-BY-4.0",
+          "pointer": "https://archive.ics.uci.edu/dataset/186/wine+quality"
+        }
+      ]
+    },
+    {
+      "difficulty_knobs": "Per discipline: T1=3 episodes with one principal relationship, uncertainty and one diagnostic; T2=4 with two or three drivers, composition/interaction and sensitivity; T3=3 with held-out/common-support/dependence or informative-observation reasoning and two validation checks. Fixed question roster and assignments in plan.md; no model-derived difficulty labels.",
+      "difficulty_tiers": [
+        "T1-principal-relationship",
+        "T2-composition-and-adjustment",
+        "T3-validation-and-dependence"
+      ],
+      "domain": "scientific-computing",
+      "id": "atmospheric-science",
+      "method": "data-discovery",
+      "quota": 10,
+      "source_material": [
+        {
+          "kind": "hybrid",
+          "license": "CC-BY-4.0",
+          "pointer": "https://archive.ics.uci.edu/dataset/381/beijing%252Bpm2%252B5%252Bdata"
+        }
+      ]
+    }
+  ],
+  "target_scale": 30,
+  "unit": "One independently reset research episode; 30 episode results are correlated within four source collections and must also be reported by discipline/source group."
+}

@@ -1,0 +1,77 @@
+{
+  "_row_id": {
+    "description": "Opaque within-task record identity; exclude from features",
+    "dtype": "object",
+    "units": "identifier"
+  },
+  "coverage": {
+    "description": "Observed pollution hours in the local day; daily pm requires at least 18",
+    "dtype": "int64",
+    "units": "hours"
+  },
+  "date": {
+    "description": "date",
+    "dtype": "object",
+    "units": "category"
+  },
+  "depression": {
+    "description": "depression",
+    "dtype": "float64",
+    "units": "degrees Celsius"
+  },
+  "dewpoint": {
+    "description": "dewpoint",
+    "dtype": "float64",
+    "units": "degrees Celsius"
+  },
+  "direction": {
+    "description": "direction",
+    "dtype": "object",
+    "units": "category"
+  },
+  "month": {
+    "description": "month",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "pm": {
+    "description": "pm",
+    "dtype": "float64",
+    "units": "ug/m3"
+  },
+  "pressure": {
+    "description": "pressure",
+    "dtype": "float64",
+    "units": "hPa"
+  },
+  "season": {
+    "description": "season",
+    "dtype": "object",
+    "units": "category"
+  },
+  "temperature": {
+    "description": "temperature",
+    "dtype": "float64",
+    "units": "degrees Celsius"
+  },
+  "temperature_regime": {
+    "description": "Above versus at/below the year-month temperature median; descriptive weather regime",
+    "dtype": "object",
+    "units": "category"
+  },
+  "week": {
+    "description": "week",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "year": {
+    "description": "year",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "year_month": {
+    "description": "year_month",
+    "dtype": "object",
+    "units": "category"
+  }
+}

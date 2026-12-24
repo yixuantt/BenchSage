@@ -1,0 +1,31 @@
+{
+  "claim_contract": {
+    "adelie": {
+      "description": "Male minus female body-mass contrast in Adelie",
+      "interpretation": "observational",
+      "population": "sampled penguins within named species",
+      "units": "g"
+    },
+    "chinstrap": {
+      "description": "Male minus female body-mass contrast in Chinstrap",
+      "interpretation": "observational",
+      "population": "sampled penguins within named species",
+      "units": "g"
+    },
+    "gentoo": {
+      "description": "Male minus female body-mass contrast in Gentoo",
+      "interpretation": "observational",
+      "population": "sampled penguins within named species",
+      "units": "g"
+    }
+  },
+  "data_sha256": "17b2276a27b02acb7f0623ccea8cde7a69f0b348721693f4c7796ae0179f16aa",
+  "observation_unit": "one sampled penguin",
+  "predictor_allowlist": [],
+  "seed": 243172499,
+  "source_group": "penguins",
+  "source_sha256": [
+    "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93"
+  ],
+  "task_id": "E01"
+}

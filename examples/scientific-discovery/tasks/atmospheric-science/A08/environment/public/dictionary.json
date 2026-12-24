@@ -1,0 +1,27 @@
+{
+  "_row_id": {
+    "description": "Opaque within-task record identity; exclude from features",
+    "dtype": "object",
+    "units": "identifier"
+  },
+  "month": {
+    "description": "month",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "pm": {
+    "description": "pm",
+    "dtype": "float64",
+    "units": "ug/m3"
+  },
+  "timestamp": {
+    "description": "timestamp",
+    "dtype": "object",
+    "units": "category"
+  },
+  "year": {
+    "description": "year",
+    "dtype": "int64",
+    "units": "recorded scale"
+  }
+}

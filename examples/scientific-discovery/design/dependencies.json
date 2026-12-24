@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "required_tools": [
+    {
+      "name": "python",
+      "roles": [
+        "planner",
+        "plan_reviewer",
+        "builder",
+        "verifier"
+      ],
+      "reason": "Validate planning/dependency schemas; construct, run and verify the fixed CPU scientific engine, typed JSON protocol, private evaluator and all-task validation. Python startup passes in all named roles in check-0003; no submitted native code or Docker is used."
+    }
+  ],
+  "run_local_setup": [
+    {
+      "name": "Shared Python 3.11 environment and offline wheelhouse",
+      "strategy": "Resolve Python 3.11.x from the role-passed interpreter, recording exact interpreter/platform metadata; check-0003 observes 3.11.15 while default python here is 3.10. Acquire matching CPU wheels from public PyPI into the workspace, pin all transitive versions and SHA-256 hashes, and bundle a wheelhouse plus virtual-environment setup instructions. Validate clean offline installation and relocated execution separately in Builder and Verifier. Package downloads are setup only; no unprobed service, container engine, OS sandbox or custom native compilation is required."
+    },
+    {
+      "name": "Scientific Python libraries",
+      "strategy": "Pin NumPy 2.1.3, SciPy 1.14.1, pandas 2.2.3, statsmodels 0.14.4 and scikit-learn 1.5.2 as Python 3.11 CPU wheels with all transitive hashes in the release lock. Validate imports, independent numerical smoke computations, typed-API capability-denial/reset tests, the complete E02 episode and both accepted analyses plus meaningful controls for all 30 tasks. Use standard-library validation tooling; no plotting library, browser, paid endpoint or additional test framework is required."
+    }
+  ],
+  "external_requirements": [
+    {
+      "name": "Public scientific data acquisition and redistribution rights",
+      "strategy": "Planner downloaded and parsed Palmer Penguins, UCI Abalone, Wine Quality red/white and Beijing PM2.5; exact source records and hashes are in sources.json. Public acquisition requires no credentials; recorded CC0 and CC BY 4.0 permit bundling with attribution. Builder must bundle verified bytes, dictionaries, rights and citations and repeat hash checks. Network is needed only for acquisition/setup; all execution/validation is local and offline. No known rights/availability blocker; inaccessible or changed bytes must be resolved before construction completion."
+    }
+  ]
+}

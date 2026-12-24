@@ -1,0 +1,82 @@
+{
+  "_row_id": {
+    "description": "Opaque within-task record identity; exclude from features",
+    "dtype": "object",
+    "units": "identifier"
+  },
+  "cell_weight": {
+    "description": "Reciprocal eligible year-month/sector day count; missing for ineligible days",
+    "dtype": "float64",
+    "units": "recorded scale"
+  },
+  "change": {
+    "description": "Evening minus morning PM2.5; missing if either mean is missing",
+    "dtype": "float64",
+    "units": "ug/m3"
+  },
+  "change_centered": {
+    "description": "Eligible change minus midpoint of eligible NW and SE means within the same year-month; outcome for equivalent weighted within-cell regression",
+    "dtype": "float64",
+    "units": "ug/m3"
+  },
+  "date": {
+    "description": "date",
+    "dtype": "object",
+    "units": "category"
+  },
+  "direction": {
+    "description": "Mode of all daily hourly cbwd values; lexical tie breaking; cv remains a distinct category",
+    "dtype": "object",
+    "units": "category"
+  },
+  "eligible": {
+    "description": "One for complete SE/NW days in year-months with >=4 complete days and >=2 weeks in each sector; zero otherwise",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "evening": {
+    "description": "Mean PM2.5 at local hours 18-23, missing unless at least four are observed",
+    "dtype": "float64",
+    "units": "ug/m3"
+  },
+  "evening_hours": {
+    "description": "Observed PM2.5 hours at local hours 18-23",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "month": {
+    "description": "month",
+    "dtype": "int32",
+    "units": "recorded scale"
+  },
+  "morning": {
+    "description": "Mean PM2.5 at local hours 00-05, missing unless at least four are observed",
+    "dtype": "float64",
+    "units": "ug/m3"
+  },
+  "morning_hours": {
+    "description": "Observed PM2.5 hours at local hours 00-05",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "sector_centered": {
+    "description": "Eligible sector indicator minus one half: SE=+0.5, NW=-0.5; missing for ineligible days",
+    "dtype": "float64",
+    "units": "recorded scale"
+  },
+  "week": {
+    "description": "Fixed clock week: floor(local date Unix nanoseconds / 604800000000000)",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "year": {
+    "description": "year",
+    "dtype": "int32",
+    "units": "recorded scale"
+  },
+  "year_month": {
+    "description": "year_month",
+    "dtype": "object",
+    "units": "category"
+  }
+}

@@ -1,0 +1,147 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.027397902941971593,
+      "evidence": "ph_share",
+      "id": "ph_share",
+      "interpretation": "observational",
+      "interval": [
+        0.00974119269008369,
+        0.04505461319385949
+      ],
+      "null": 0,
+      "population": "recorded wines with physically bounded sulfur ratios",
+      "uncertainty": "Huber_H1",
+      "units": "fraction / pH"
+    },
+    {
+      "category": "opposed",
+      "estimate": -0.11649965860204028,
+      "evidence": "type_share",
+      "id": "type_share",
+      "interpretation": "observational",
+      "interval": [
+        -0.12304492356227888,
+        -0.10995439364180169
+      ],
+      "null": 0,
+      "population": "recorded wines with physically bounded sulfur ratios",
+      "uncertainty": "Huber_H1",
+      "units": "fraction"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "columns": [
+          {
+            "columns": [
+              "free_sulfur_dioxide",
+              "total_sulfur_dioxide"
+            ],
+            "kind": "ratio",
+            "name": "free_share"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "ratio",
+      "op": "derive"
+    },
+    {
+      "args": {
+        "columns": [
+          "free_share",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide"
+        ],
+        "limit": 3,
+        "table": "ratio"
+      },
+      "id": "bounds",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "total_sulfur_dioxide",
+            "comparison": "gt",
+            "value": 0
+          },
+          {
+            "column": "free_share",
+            "comparison": "ge",
+            "value": 0
+          },
+          {
+            "column": "free_share",
+            "comparison": "le",
+            "value": 1
+          }
+        ],
+        "table": "ratio"
+      },
+      "id": "bounded",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "categorical": [
+          "type"
+        ],
+        "covariance": "HC3",
+        "method": "huber",
+        "numeric": [
+          "pH",
+          "alcohol"
+        ],
+        "outcome": "free_share",
+        "table": "bounded"
+      },
+      "id": "share_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "share_fit",
+        "weights": {
+          "pH": 1
+        }
+      },
+      "id": "ph_share",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "model": "share_fit",
+        "weights": {
+          "type__white": 1
+        }
+      },
+      "id": "type_share",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "C05",
+  "version": "1.0"
+}

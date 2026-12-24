@@ -1,0 +1,32 @@
+{
+  "claim_contract": {
+    "interaction": {
+      "description": "White minus red volatile-acidity slope, with joint uncertainty",
+      "interpretation": "observational",
+      "population": "recorded red and white wines",
+      "units": "quality score / g/L acetic acid"
+    },
+    "red": {
+      "description": "Volatile-acidity association with quality in red wine",
+      "interpretation": "observational",
+      "population": "recorded red and white wines",
+      "units": "quality score / g/L acetic acid"
+    },
+    "white": {
+      "description": "Volatile-acidity association with quality in white wine",
+      "interpretation": "observational",
+      "population": "recorded red and white wines",
+      "units": "quality score / g/L acetic acid"
+    }
+  },
+  "data_sha256": "12142cfde02b33751551a6103622758c0cef59c0f60ca03925a5606b307470cb",
+  "observation_unit": "one recorded wine measurement profile",
+  "predictor_allowlist": [],
+  "seed": 57796471,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "task_id": "C02"
+}

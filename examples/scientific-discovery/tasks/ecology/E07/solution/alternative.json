@@ -1,0 +1,135 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.06718916230056032,
+      "evidence": "young_slope",
+      "id": "young_slope",
+      "interpretation": "observational",
+      "interval": [
+        0.06433281473032093,
+        0.07004550987079972
+      ],
+      "null": 0,
+      "population": "recorded abalone shells",
+      "uncertainty": "HC3",
+      "units": "recorded length/ring"
+    },
+    {
+      "category": "opposed",
+      "estimate": -0.0028124110087582683,
+      "evidence": "older_slope",
+      "id": "older_slope",
+      "interpretation": "observational",
+      "interval": [
+        -0.004967357549301261,
+        -0.0006574644682152755
+      ],
+      "null": 0,
+      "population": "recorded abalone shells",
+      "uncertainty": "HC3",
+      "units": "recorded length/ring"
+    },
+    {
+      "category": "supported",
+      "estimate": 0.0700015733093186,
+      "evidence": "slope_difference",
+      "id": "slope_difference",
+      "interpretation": "observational",
+      "interval": [
+        0.06637074922997906,
+        0.07363239738865814
+      ],
+      "null": 0,
+      "population": "recorded abalone shells",
+      "uncertainty": "HC3",
+      "units": "recorded length/ring"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "sex"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "covariance": "HC3",
+        "outcome": "length",
+        "spline": [
+          {
+            "column": "rings",
+            "df": 4
+          }
+        ],
+        "table": "data"
+      },
+      "id": "curve_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "curve_fit",
+        "ranges": [
+          [
+            4,
+            8
+          ]
+        ],
+        "table": "data",
+        "variable": "rings"
+      },
+      "id": "young_slope",
+      "op": "curve"
+    },
+    {
+      "args": {
+        "model": "curve_fit",
+        "ranges": [
+          [
+            12,
+            16
+          ]
+        ],
+        "table": "data",
+        "variable": "rings"
+      },
+      "id": "older_slope",
+      "op": "curve"
+    },
+    {
+      "args": {
+        "model": "curve_fit",
+        "ranges": [
+          [
+            4,
+            8
+          ],
+          [
+            12,
+            16
+          ]
+        ],
+        "table": "data",
+        "variable": "rings"
+      },
+      "id": "slope_difference",
+      "op": "curve"
+    }
+  ],
+  "task_id": "E07",
+  "version": "1.0"
+}

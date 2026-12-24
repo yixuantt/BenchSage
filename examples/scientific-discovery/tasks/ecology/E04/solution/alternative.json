@@ -1,0 +1,105 @@
+{
+  "claims": [
+    {
+      "category": "inconclusive",
+      "estimate": -8.974466891133593,
+      "evidence": "dream",
+      "id": "dream",
+      "interpretation": "observational",
+      "interval": [
+        -121.38909932659934,
+        108.51283670033668
+      ],
+      "null": 0,
+      "population": "sampled Adelie penguins on supported islands",
+      "uncertainty": "stratified_bootstrap",
+      "units": "g"
+    },
+    {
+      "category": "inconclusive",
+      "estimate": 5.10422117564978,
+      "evidence": "torgersen",
+      "id": "torgersen",
+      "interpretation": "observational",
+      "interval": [
+        -108.82239883132742,
+        128.73157596371883
+      ],
+      "null": 0,
+      "population": "sampled Adelie penguins on supported islands",
+      "uncertainty": "stratified_bootstrap",
+      "units": "g"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "species",
+          "island"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "species",
+            "comparison": "eq",
+            "value": "Adelie"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "adelie",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "factor": "island",
+        "levels": [
+          "Biscoe",
+          "Dream"
+        ],
+        "outcome": "body_mass_g",
+        "strata": [
+          "sex",
+          "year"
+        ],
+        "table": "adelie"
+      },
+      "id": "dream",
+      "op": "stratified_contrast"
+    },
+    {
+      "args": {
+        "factor": "island",
+        "levels": [
+          "Biscoe",
+          "Torgersen"
+        ],
+        "outcome": "body_mass_g",
+        "strata": [
+          "sex",
+          "year"
+        ],
+        "table": "adelie"
+      },
+      "id": "torgersen",
+      "op": "stratified_contrast"
+    }
+  ],
+  "task_id": "E04",
+  "version": "1.0"
+}

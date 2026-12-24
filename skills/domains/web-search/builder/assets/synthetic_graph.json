@@ -1,0 +1,22 @@
+{
+  "task": {
+    "task_id": "syn-bio-001",
+    "question": "Which region contains the birthplace of the fictional researcher Mira Sol?",
+    "gold_answer": "Delta",
+    "gold_evidence_ids": ["d01#p1", "d02#p1"],
+    "corpus_snapshot": "synthetic-fixture-v1"
+  },
+  "passages": [
+    {"evidence_id": "d01#p1", "text": "Mira Sol was born in Cedar."},
+    {"evidence_id": "d02#p1", "text": "Cedar is located in the Delta region."},
+    {"evidence_id": "d03#p1", "text": "Mira Sol studies optics."}
+  ],
+  "submission": {
+    "final_answer": "Delta",
+    "cited_evidence": ["d01#p1", "d02#p1"]
+  },
+  "boundary_submission": {
+    "final_answer": "Delta",
+    "cited_evidence": ["d01#p1"]
+  }
+}

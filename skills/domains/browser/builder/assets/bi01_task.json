@@ -1,0 +1,12 @@
+{
+  "task_id": "BI-01",
+  "canvas": {
+    "natural_width": 640,
+    "natural_height": 360,
+    "display_width": 1280,
+    "display_height": 720
+  },
+  "prompt": "Click the star, then the moon, then submit.",
+  "max_clicks": 5,
+  "timeout_s": 20
+}

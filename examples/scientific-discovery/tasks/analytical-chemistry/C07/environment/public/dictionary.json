@@ -1,0 +1,82 @@
+{
+  "_row_id": {
+    "description": "Opaque within-task record identity; exclude from features",
+    "dtype": "object",
+    "units": "identifier"
+  },
+  "alcohol": {
+    "description": "alcohol",
+    "dtype": "float64",
+    "units": "percent by volume"
+  },
+  "chlorides": {
+    "description": "chlorides",
+    "dtype": "float64",
+    "units": "g/L sodium chloride"
+  },
+  "citric_acid": {
+    "description": "citric_acid",
+    "dtype": "float64",
+    "units": "g/L"
+  },
+  "density": {
+    "description": "density",
+    "dtype": "float64",
+    "units": "g/cm3"
+  },
+  "fixed_acidity": {
+    "description": "fixed_acidity",
+    "dtype": "float64",
+    "units": "g/L tartaric acid"
+  },
+  "free_sulfur_dioxide": {
+    "description": "free_sulfur_dioxide",
+    "dtype": "float64",
+    "units": "mg/L"
+  },
+  "pH": {
+    "description": "pH",
+    "dtype": "float64",
+    "units": "dimensionless"
+  },
+  "partition": {
+    "description": "Fixed train/validation/test membership; validation belongs to development, and blind test outcomes are withheld",
+    "dtype": "object",
+    "units": "split metadata"
+  },
+  "quality": {
+    "description": "quality",
+    "dtype": "float64",
+    "units": "ordinal sensory score, recorded 0\u201310 scale"
+  },
+  "record_group": {
+    "description": "Exact original measurement-profile group; same-group observations share a split/fold; identity does not establish a physical bottle",
+    "dtype": "object",
+    "units": "identifier"
+  },
+  "residual_sugar": {
+    "description": "residual_sugar",
+    "dtype": "float64",
+    "units": "g/L"
+  },
+  "sulphates": {
+    "description": "sulphates",
+    "dtype": "float64",
+    "units": "g/L potassium sulphate"
+  },
+  "total_sulfur_dioxide": {
+    "description": "total_sulfur_dioxide",
+    "dtype": "float64",
+    "units": "mg/L"
+  },
+  "type": {
+    "description": "type",
+    "dtype": "object",
+    "units": "category"
+  },
+  "volatile_acidity": {
+    "description": "volatile_acidity",
+    "dtype": "float64",
+    "units": "g/L acetic acid"
+  }
+}

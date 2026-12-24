@@ -1,0 +1,47 @@
+{
+  "_row_id": {
+    "description": "Opaque within-task record identity; exclude from features",
+    "dtype": "object",
+    "units": "identifier"
+  },
+  "bill_depth_mm": {
+    "description": "bill_depth_mm",
+    "dtype": "float64",
+    "units": "mm"
+  },
+  "bill_length_mm": {
+    "description": "bill_length_mm",
+    "dtype": "float64",
+    "units": "mm"
+  },
+  "body_mass_g": {
+    "description": "body_mass_g",
+    "dtype": "float64",
+    "units": "g"
+  },
+  "flipper_length_mm": {
+    "description": "flipper_length_mm",
+    "dtype": "float64",
+    "units": "mm"
+  },
+  "island": {
+    "description": "island",
+    "dtype": "object",
+    "units": "category"
+  },
+  "sex": {
+    "description": "sex",
+    "dtype": "object",
+    "units": "category"
+  },
+  "species": {
+    "description": "species",
+    "dtype": "object",
+    "units": "category"
+  },
+  "year": {
+    "description": "year",
+    "dtype": "int64",
+    "units": "recorded scale"
+  }
+}

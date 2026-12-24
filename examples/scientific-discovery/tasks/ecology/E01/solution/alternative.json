@@ -1,0 +1,159 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 600.0,
+      "evidence": "adelie",
+      "id": "adelie",
+      "interpretation": "observational",
+      "interval": [
+        500.0,
+        750.0
+      ],
+      "null": 0,
+      "population": "sampled penguins within named species",
+      "uncertainty": "stratified_bootstrap",
+      "units": "g"
+    },
+    {
+      "category": "supported",
+      "estimate": 400.0,
+      "evidence": "chinstrap",
+      "id": "chinstrap",
+      "interpretation": "observational",
+      "interval": [
+        180.625,
+        544.3750000000001
+      ],
+      "null": 0,
+      "population": "sampled penguins within named species",
+      "uncertainty": "stratified_bootstrap",
+      "units": "g"
+    },
+    {
+      "category": "supported",
+      "estimate": 800.0,
+      "evidence": "gentoo",
+      "id": "gentoo",
+      "interpretation": "observational",
+      "interval": [
+        655.625,
+        900.0
+      ],
+      "null": 0,
+      "population": "sampled penguins within named species",
+      "uncertainty": "stratified_bootstrap",
+      "units": "g"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "species",
+          "sex"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "species",
+            "comparison": "eq",
+            "value": "Adelie"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "adelie_data",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "factor": "sex",
+        "levels": [
+          "female",
+          "male"
+        ],
+        "outcome": "body_mass_g",
+        "statistic": "median",
+        "strata": [],
+        "table": "adelie_data"
+      },
+      "id": "adelie",
+      "op": "stratified_contrast"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "species",
+            "comparison": "eq",
+            "value": "Chinstrap"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "chinstrap_data",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "factor": "sex",
+        "levels": [
+          "female",
+          "male"
+        ],
+        "outcome": "body_mass_g",
+        "statistic": "median",
+        "strata": [],
+        "table": "chinstrap_data"
+      },
+      "id": "chinstrap",
+      "op": "stratified_contrast"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "species",
+            "comparison": "eq",
+            "value": "Gentoo"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "gentoo_data",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "factor": "sex",
+        "levels": [
+          "female",
+          "male"
+        ],
+        "outcome": "body_mass_g",
+        "statistic": "median",
+        "strata": [],
+        "table": "gentoo_data"
+      },
+      "id": "gentoo",
+      "op": "stratified_contrast"
+    }
+  ],
+  "task_id": "E01",
+  "version": "1.0"
+}

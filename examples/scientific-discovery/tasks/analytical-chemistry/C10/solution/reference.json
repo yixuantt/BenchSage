@@ -1,0 +1,141 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.31906118449687026,
+      "evidence": "full",
+      "id": "full",
+      "interpretation": "observational",
+      "interval": [
+        0.30290453534938244,
+        0.3352178336443581
+      ],
+      "null": 0,
+      "population": "recorded wine measurement profiles",
+      "uncertainty": "HC3",
+      "units": "quality score / alcohol percent"
+    },
+    {
+      "category": "supported",
+      "estimate": 0.31906118449687026,
+      "evidence": "dependence",
+      "id": "dependence",
+      "interpretation": "observational",
+      "interval": [
+        0.2973104750394819,
+        0.34081189395425865
+      ],
+      "null": 0,
+      "population": "recorded wine measurement profiles",
+      "uncertainty": "cluster",
+      "units": "quality score / alcohol percent"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "columns": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol",
+          "quality",
+          "type"
+        ],
+        "table": "data"
+      },
+      "id": "unique_records",
+      "op": "deduplicate"
+    },
+    {
+      "args": {
+        "limit": 2,
+        "table": "unique_records"
+      },
+      "id": "unique_count",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [
+          "type"
+        ],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [
+          "alcohol",
+          "volatile_acidity"
+        ],
+        "outcome": "quality",
+        "table": "data"
+      },
+      "id": "full_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "full_fit",
+        "null": 0,
+        "weights": {
+          "alcohol": 1
+        }
+      },
+      "id": "full",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [
+          "type"
+        ],
+        "cluster": "record_group",
+        "covariance": "cluster",
+        "numeric": [
+          "alcohol",
+          "volatile_acidity"
+        ],
+        "outcome": "quality",
+        "table": "data"
+      },
+      "id": "group_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "group_fit",
+        "weights": {
+          "alcohol": 1
+        }
+      },
+      "id": "dependence",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "C10",
+  "version": "1.0"
+}

@@ -1,0 +1,32 @@
+{
+  "dedup_key": "2ad699e92d4291460dc1902d5ce705bae2e253073e8d0a7c884c6b2d0a224bd5",
+  "generation": {
+    "artifact_note": "Real data with authored question; graphs constructed via public typed operations. No external model used.",
+    "pipeline": "authored"
+  },
+  "local_artifacts": [
+    {
+      "path": "../../../design/sources.json",
+      "sha256": "33eec9d1981da0ad6c911df2714105769696ae84956a94c735ab5c5cb74fec30"
+    }
+  ],
+  "pins": {
+    "environment_lock_sha256": "c13e80a01d5eef77129b7db9360385138502c91ceec9936f51d8645820a4fdd2",
+    "seeds": {
+      "master": 1729,
+      "task": 58417831
+    },
+    "source_sha256": [
+      "4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c"
+    ]
+  },
+  "source_material": [
+    {
+      "doi": "10.24432/C5JS49",
+      "kind": "real-dataset",
+      "license": "CC-BY-4.0",
+      "pointer": "https://archive.ics.uci.edu/dataset/381/beijing%252Bpm2%252B5%252Bdata"
+    }
+  ],
+  "split_group": "beijing"
+}

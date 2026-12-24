@@ -1,0 +1,24 @@
+task_id = "E08"
+[statement]
+file = "instruction.md"
+[metadata]
+category = "scientific-computing"
+method = "data-discovery"
+difficulty = "T3"
+stratum = ["real-dataset", "abalone"]
+[limits]
+agent_timeout_sec = 120
+verifier_timeout_sec = 60
+max_actions = 256
+[sandbox]
+network = "none"
+cpus = 1
+memory_mb = 0
+boundary = "typed JSON capabilities; no submitted native code; no OS memory-isolation claim"
+[verifier]
+entry = "tests/test.sh"
+score_semantics = "binary"
+uses_judge = false
+result_convention = "result.json plus single-number reward.txt under operator-selected output"
+[agent_visible]
+paths = ["instruction.md", "environment/public/"]

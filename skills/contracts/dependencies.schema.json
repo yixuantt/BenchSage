@@ -1,0 +1,66 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Tool and environment dependencies declared by a benchmark plan (schema_version 1; enforced by the pipeline preflight)",
+  "type": "object",
+  "required": ["schema_version", "required_tools"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "integer",
+      "enum": [1],
+      "description": "Declaration format version; must be 1."
+    },
+    "required_tools": {
+      "type": "array",
+      "minItems": 0,
+      "description": "Tools the pipeline must probe in the named roles. Names are restricted to registered operator-owned probes; a plan can never supply its own probe commands.",
+      "items": {
+        "type": "object",
+        "required": ["name", "roles", "reason"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {
+            "type": "string",
+            "enum": ["python", "git", "node", "npm", "uv", "docker", "docker-compose", "java", "rustc", "cargo", "go", "cmake", "make"],
+            "description": "Registered probe name; docker-compose implies a working docker engine."
+          },
+          "roles": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string", "enum": ["planner", "plan_reviewer", "builder", "verifier"]},
+            "description": "Pipeline roles that must pass the probe; unique entries, and only roles that actually need the tool."
+          },
+          "reason": {"type": "string", "description": "Nonempty justification for why the named roles need this tool."}
+        }
+      }
+    },
+    "run_local_setup": {
+      "type": "array",
+      "minItems": 0,
+      "description": "Run-local packages, browsers, images or other setup as name/strategy objects with acquisition, pinning and validation plans. Never executable commands.",
+      "items": {
+        "type": "object",
+        "required": ["name", "strategy"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "strategy": {"type": "string", "description": "Acquisition, pinning and validation plan for this setup item."}
+        }
+      }
+    },
+    "external_requirements": {
+      "type": "array",
+      "minItems": 0,
+      "description": "Credentials, services, data rights, human raters and other unprobed resources as name/strategy objects describing availability, effect on execution or validation, and unresolved blockers.",
+      "items": {
+        "type": "object",
+        "required": ["name", "strategy"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "strategy": {"type": "string", "description": "Availability, impact on execution/validation, and unresolved blockers."}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "_row_id": {
+    "description": "Opaque within-task record identity; exclude from features",
+    "dtype": "object",
+    "units": "identifier"
+  },
+  "diameter": {
+    "description": "diameter",
+    "dtype": "float64",
+    "units": "distributed normalized scale; no physical-unit restoration"
+  },
+  "height": {
+    "description": "height",
+    "dtype": "float64",
+    "units": "distributed normalized scale; no physical-unit restoration"
+  },
+  "length": {
+    "description": "length",
+    "dtype": "float64",
+    "units": "distributed normalized scale; no physical-unit restoration"
+  },
+  "rings": {
+    "description": "rings",
+    "dtype": "int64",
+    "units": "recorded scale"
+  },
+  "sex": {
+    "description": "M/F adult categories; I infant/maturity, not a third biological sex",
+    "dtype": "object",
+    "units": "category"
+  },
+  "shell_weight": {
+    "description": "shell_weight",
+    "dtype": "float64",
+    "units": "distributed normalized scale; no physical-unit restoration"
+  },
+  "shucked_weight": {
+    "description": "shucked_weight",
+    "dtype": "float64",
+    "units": "distributed normalized scale; no physical-unit restoration"
+  },
+  "viscera_weight": {
+    "description": "viscera_weight",
+    "dtype": "float64",
+    "units": "distributed normalized scale; no physical-unit restoration"
+  },
+  "whole_weight": {
+    "description": "whole_weight",
+    "dtype": "float64",
+    "units": "distributed normalized scale; no physical-unit restoration"
+  }
+}

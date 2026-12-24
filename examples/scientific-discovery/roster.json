@@ -1,0 +1,32 @@
+{
+  "discipline_counts": {
+    "analytical-chemistry": 10,
+    "atmospheric-science": 4,
+    "ecology": 6
+  },
+  "release": "1.0",
+  "retired_tasks": {},
+  "scored_task_count": 20,
+  "scored_task_ids": [
+    "A05",
+    "A08",
+    "A10",
+    "A11",
+    "C01",
+    "C02",
+    "C03",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "C09",
+    "C10",
+    "E01",
+    "E02",
+    "E04",
+    "E05",
+    "E07",
+    "E08"
+  ]
+}

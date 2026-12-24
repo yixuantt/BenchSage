@@ -1,0 +1,316 @@
+{
+  "audits": [
+    {
+      "baseline": "test_constant",
+      "center": "test_center",
+      "id": "dispersion_gain",
+      "predictions": "test_dispersion"
+    }
+  ],
+  "claims": [
+    {
+      "category": "inconclusive",
+      "estimate": 0.003629058062857543,
+      "evidence": "dispersion_gain",
+      "id": "dispersion_gain",
+      "interpretation": "predictive",
+      "interval": [
+        -0.0009648979981050224,
+        0.008934571661357965
+      ],
+      "null": 0,
+      "population": "held-out validation wine profiles",
+      "uncertainty": "cluster_bootstrap",
+      "units": "quality-score absolute-error MAE gain"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "partition"
+        ],
+        "limit": 2,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "train"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "train",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "validation"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "validation",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "ne",
+            "value": "test"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "development",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "test"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "test",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol",
+          "type"
+        ],
+        "method": "ridge",
+        "table": "train",
+        "target": "quality"
+      },
+      "id": "validation_mean_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "validation_mean_model",
+        "table": "train"
+      },
+      "id": "validation_in_sample",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "name": "oof",
+        "predictions": "validation_in_sample",
+        "table": "train",
+        "target": "quality"
+      },
+      "id": "validation_crossfit",
+      "op": "attach_predictions"
+    },
+    {
+      "args": {
+        "model": "validation_mean_model",
+        "table": "validation"
+      },
+      "id": "validation_center",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "name": "center",
+        "predictions": "validation_center",
+        "table": "validation",
+        "target": "quality"
+      },
+      "id": "validation_errors",
+      "op": "attach_predictions"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol",
+          "type"
+        ],
+        "method": "forest_regressor",
+        "table": "validation_crossfit",
+        "target": "oof__abs_error"
+      },
+      "id": "validation_error_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "validation_error_model",
+        "table": "validation"
+      },
+      "id": "validation_dispersion",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "kind": "mean",
+        "table": "validation",
+        "target": "oof__abs_error",
+        "training": "validation_crossfit"
+      },
+      "id": "validation_constant",
+      "op": "baseline"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol",
+          "type"
+        ],
+        "method": "ridge",
+        "table": "development",
+        "target": "quality"
+      },
+      "id": "test_mean_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "test_mean_model",
+        "table": "development"
+      },
+      "id": "test_in_sample",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "name": "oof",
+        "predictions": "test_in_sample",
+        "table": "development",
+        "target": "quality"
+      },
+      "id": "test_crossfit",
+      "op": "attach_predictions"
+    },
+    {
+      "args": {
+        "model": "test_mean_model",
+        "table": "test"
+      },
+      "id": "test_center",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "name": "center",
+        "predictions": "test_center",
+        "table": "test",
+        "target": "quality"
+      },
+      "id": "test_errors",
+      "op": "attach_predictions"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol",
+          "type"
+        ],
+        "method": "forest_regressor",
+        "table": "test_crossfit",
+        "target": "oof__abs_error"
+      },
+      "id": "test_error_model",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "test_error_model",
+        "table": "test"
+      },
+      "id": "test_dispersion",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "kind": "mean",
+        "table": "test",
+        "target": "oof__abs_error",
+        "training": "test_crossfit"
+      },
+      "id": "test_constant",
+      "op": "baseline"
+    },
+    {
+      "args": {
+        "baseline": "validation_constant",
+        "cluster": "record_group",
+        "predictions": "validation_dispersion",
+        "table": "validation_errors",
+        "target": "center__abs_error"
+      },
+      "id": "dispersion_gain",
+      "op": "metrics"
+    }
+  ],
+  "task_id": "C09",
+  "version": "1.0"
+}

@@ -1,0 +1,51 @@
+{
+  "audit_contract": {
+    "red": {
+      "cluster": "record_group",
+      "metric": "mae_gain"
+    },
+    "white": {
+      "cluster": "record_group",
+      "metric": "mae_gain"
+    }
+  },
+  "claim_contract": {
+    "red": {
+      "description": "Validation within-target MAE minus source-trained MAE for transfer to red",
+      "interpretation": "predictive",
+      "population": "target-type held-out validation wines",
+      "units": "quality-score MAE gain"
+    },
+    "white": {
+      "description": "Validation within-target MAE minus source-trained MAE for transfer to white",
+      "interpretation": "predictive",
+      "population": "target-type held-out validation wines",
+      "units": "quality-score MAE gain"
+    }
+  },
+  "data_sha256": "cfa7bf389c249b1fe67e34d205894c4fbeaf726326bc57a9a39bf6f1467ac744",
+  "observation_unit": "one recorded wine measurement profile",
+  "prediction_protocol": "Public claims concern training-only validation. Final fitted models predict blind test covariates; private grading adds heldout paired-loss/confusion audits.",
+  "predictor_allowlist": [
+    "fixed_acidity",
+    "volatile_acidity",
+    "citric_acid",
+    "residual_sugar",
+    "chlorides",
+    "free_sulfur_dioxide",
+    "total_sulfur_dioxide",
+    "density",
+    "pH",
+    "sulphates",
+    "alcohol"
+  ],
+  "seed": 179490669,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "split_rule": "stratified 75/25 exact-record-group development/test; same target holdouts in each transfer comparison",
+  "target": "quality",
+  "task_id": "C07"
+}

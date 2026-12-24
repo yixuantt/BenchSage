@@ -1,0 +1,33 @@
+{
+  "dedup_key": "b2a7442fe38279c3336176036638966110ee3e5192fd3e9334ba7a0f8dbbcb4a",
+  "generation": {
+    "artifact_note": "Real data with authored question; graphs constructed via public typed operations. No external model used.",
+    "pipeline": "authored"
+  },
+  "local_artifacts": [
+    {
+      "path": "../../../design/sources.json",
+      "sha256": "33eec9d1981da0ad6c911df2714105769696ae84956a94c735ab5c5cb74fec30"
+    }
+  ],
+  "pins": {
+    "environment_lock_sha256": "c13e80a01d5eef77129b7db9360385138502c91ceec9936f51d8645820a4fdd2",
+    "seeds": {
+      "master": 1729,
+      "task": 55200503
+    },
+    "source_sha256": [
+      "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+      "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+    ]
+  },
+  "source_material": [
+    {
+      "doi": "10.24432/C56S3T",
+      "kind": "real-dataset",
+      "license": "CC-BY-4.0",
+      "pointer": "https://archive.ics.uci.edu/dataset/186/wine+quality"
+    }
+  ],
+  "split_group": "wine"
+}

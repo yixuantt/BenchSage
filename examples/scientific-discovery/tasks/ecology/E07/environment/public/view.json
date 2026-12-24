@@ -1,0 +1,31 @@
+{
+  "claim_contract": {
+    "older_slope": {
+      "description": "Length\u2013ring secant slope over a supported older interval",
+      "interpretation": "observational",
+      "population": "recorded abalone shells",
+      "units": "recorded length/ring"
+    },
+    "slope_difference": {
+      "description": "Younger minus older secant slope, with joint uncertainty",
+      "interpretation": "observational",
+      "population": "recorded abalone shells",
+      "units": "recorded length/ring"
+    },
+    "young_slope": {
+      "description": "Length\u2013ring secant slope over a supported younger interval",
+      "interpretation": "observational",
+      "population": "recorded abalone shells",
+      "units": "recorded length/ring"
+    }
+  },
+  "data_sha256": "25aa115f16666d43b4715ae22076899c7c07fef11805d8a7fa55568f13c4f187",
+  "observation_unit": "one recorded shell",
+  "predictor_allowlist": [],
+  "seed": 161366017,
+  "source_group": "abalone",
+  "source_sha256": [
+    "de37cdcdcaaa50c309d514f248f7c2302a5f1f88c168905eba23fe2fbc78449f"
+  ],
+  "task_id": "E07"
+}

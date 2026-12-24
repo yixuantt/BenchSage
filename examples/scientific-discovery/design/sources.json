@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "observed_at_utc": "2026-10-24T14:33:26.466141+00:00",
+  "source_collections": 4,
+  "conservative_dataset_count": 5,
+  "counting_rule": "Penguins simplified table, Abalone table, red wine table, white wine table, Beijing table; no additional raw-species/isotope dataset.",
+  "sources": [
+    {
+      "id": "penguins",
+      "name": "Palmer Penguins simplified table",
+      "download_url": "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv",
+      "source_page": "https://allisonhorst.github.io/palmerpenguins/",
+      "doi": "10.5281/zenodo.3960218",
+      "license": "CC0-1.0",
+      "pin_policy": "URL names a moving branch; exact bytes are pinned by SHA-256, not branch name. Fail on mismatch; use source archive or explicitly record revised acquisition before constructing tasks.",
+      "files": [
+        {
+          "name": "penguins.csv",
+          "bytes": 15241,
+          "sha256": "f204db2c753b0937caac3cb35258562c14f073e4bbc76be24b4c51ce22767a93",
+          "data_rows": 344,
+          "columns": 8,
+          "header": true,
+          "delimiter": ","
+        }
+      ]
+    },
+    {
+      "id": "abalone",
+      "name": "UCI Abalone",
+      "download_url": "https://archive.ics.uci.edu/static/public/1/abalone.zip",
+      "source_page": "https://archive.ics.uci.edu/dataset/1/abalone",
+      "doi": "10.24432/C55C7W",
+      "license": "CC-BY-4.0",
+      "archive_sha256": "755a6a67c5b266961a3f149ea13be2cfb6e6c727e48cee3c83bc0b4526210ee4",
+      "archive_bytes": 55357,
+      "files": [
+        {
+          "name": "abalone.data",
+          "bytes": 191873,
+          "sha256": "de37cdcdcaaa50c309d514f248f7c2302a5f1f88c168905eba23fe2fbc78449f",
+          "data_rows": 4177,
+          "columns": 9,
+          "header": false,
+          "delimiter": ","
+        }
+      ]
+    },
+    {
+      "id": "wine",
+      "name": "UCI Wine Quality",
+      "download_url": "https://archive.ics.uci.edu/static/public/186/wine+quality.zip",
+      "source_page": "https://archive.ics.uci.edu/dataset/186/wine+quality",
+      "doi": "10.24432/C56S3T",
+      "license": "CC-BY-4.0",
+      "archive_sha256": "3ed56667f4b828242bd732d7d1dd7f2861e54432239d7fa63877014cbb0304d4",
+      "archive_bytes": 91353,
+      "files": [
+        {
+          "name": "winequality-red.csv",
+          "bytes": 84199,
+          "sha256": "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+          "data_rows": 1599,
+          "columns": 12,
+          "header": true,
+          "delimiter": ";"
+        },
+        {
+          "name": "winequality-white.csv",
+          "bytes": 264426,
+          "sha256": "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836",
+          "data_rows": 4898,
+          "columns": 12,
+          "header": true,
+          "delimiter": ";"
+        }
+      ]
+    },
+    {
+      "id": "beijing",
+      "name": "UCI Beijing PM2.5",
+      "download_url": "https://archive.ics.uci.edu/static/public/381/beijing+pm2+5+data.zip",
+      "source_page": "https://archive.ics.uci.edu/dataset/381/beijing%252Bpm2%252B5%252Bdata",
+      "doi": "10.24432/C5JS49",
+      "license": "CC-BY-4.0",
+      "archive_sha256": "40cdd29c24918e855133dce280ff59779bb0b5852898e05bafcf422a4cc0a175",
+      "archive_bytes": 2010658,
+      "files": [
+        {
+          "name": "PRSA_data_2010.1.1-2014.12.31.csv",
+          "bytes": 2010494,
+          "sha256": "4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c",
+          "data_rows": 43824,
+          "columns": 13,
+          "header": true,
+          "delimiter": ","
+        }
+      ]
+    }
+  ],
+  "acquisition_status": "All listed data downloaded successfully and parsed in Planner scratch. No task materials or analysis solutions generated. Builder must bundle verified bytes; scratch locations are not dependencies.",
+  "notes": [
+    "Palmer tag v0.1.1 raw URL returned 404; listed main CSV URL succeeded and is hash-pinned.",
+    "Abalone license confirmed from downloaded official dataset page; metadata inspected from https://archive.ics.uci.edu/api/dataset?id=1. Metadata mentions continuous values divided by 200; preserve recorded scale, avoid unsupported unit restoration.",
+    "The UCI source page summary count for Wine Quality describes the white subset; actual file counts verified separately.",
+    "autobench-fetch shebang points to a missing interpreter in this session. Invoking the supplied helper through the detected Python 3.11 interpreter succeeded for all downloads. Do not make this helper a runtime requirement.",
+    "Recorded preflight Python 3.11.15 exists in the local uv installation while default python/python3 resolved to 3.10.12. Resolve portable Python 3.11+ at setup rather than hardcoding a host diagnostic path.",
+    "Planner bwrap startup failed with NETLINK_ROUTE socket permission denial. Linux 6.8.0-138-generic reported Landlock ABI4 and libseccomp.so.2 API6. Detection alone is not enforced isolation or evidence of access in another role.",
+    "Planner disposable-child Landlock/libseccomp capability check passed: /usr/bin/python3 read allowed, protected planner handoff read denied, socket creation denied. This tests narrow OS capabilities only; production launcher, write controls, subprocess containment, numerical libraries and other roles are not verified.",
+    "Revision 1 replaces the historical Landlock/libseccomp backend with registered Docker. Historical OS observations above are retained for provenance, not selected dependencies or Builder/Verifier role evidence. See backend-observations.json for the new image pin and narrow Planner capability receipts. Scientific source pins are unchanged.",
+    "Revision 2 supersedes the revision-1 Docker route after actual registered check-0003 role failures. The selected fixed Python numerical engine accepts typed JSON graphs only, with no candidate code execution or OS sandbox requirement. Historical OS/Docker observations remain provenance only; all scientific source records/pins are unchanged."
+  ]
+}

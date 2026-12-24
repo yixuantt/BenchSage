@@ -1,0 +1,118 @@
+{
+  "claims": [
+    {
+      "category": "opposed",
+      "estimate": -0.32531203805351094,
+      "evidence": "marginal",
+      "id": "marginal",
+      "interpretation": "observational",
+      "interval": [
+        -0.3417748190279511,
+        -0.3088492570790708
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "HC3",
+      "units": "quality score / alcohol percent"
+    },
+    {
+      "category": "supported",
+      "estimate": 0.22266974172038131,
+      "evidence": "conditional",
+      "id": "conditional",
+      "interpretation": "observational",
+      "interval": [
+        0.1695523757075556,
+        0.275787107733207
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "HC3",
+      "units": "quality score / alcohol percent"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [
+          "alcohol"
+        ],
+        "outcome": "quality",
+        "table": "data"
+      },
+      "id": "marginal_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "marginal_fit",
+        "null": 0,
+        "weights": {
+          "alcohol": 1
+        }
+      },
+      "id": "marginal",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [
+          "type"
+        ],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "outcome": "quality",
+        "table": "data"
+      },
+      "id": "conditional_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "conditional_fit",
+        "null": 0,
+        "weights": {
+          "alcohol": 1
+        }
+      },
+      "id": "conditional",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "C01",
+  "version": "1.0"
+}

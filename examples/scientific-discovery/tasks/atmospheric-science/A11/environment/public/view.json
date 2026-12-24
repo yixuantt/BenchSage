@@ -1,0 +1,19 @@
+{
+  "claim_contract": {
+    "sector_change": {
+      "description": "SE minus NW contrast in same-day evening (18-23) minus morning (00-05) mean PM2.5, equally standardized over supported year-month cells",
+      "interpretation": "observational",
+      "population": "eligible SE/NW local days in supported year-month cells, 2010-2014",
+      "units": "ug/m3"
+    }
+  },
+  "data_sha256": "d692229791f56ffdc95bb0741856a7f183dee5a5575cb605666e652843758c18",
+  "observation_unit": "one local calendar day, including days lacking either qualifying pollution period",
+  "predictor_allowlist": [],
+  "seed": 58417831,
+  "source_group": "beijing",
+  "source_sha256": [
+    "4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c"
+  ],
+  "task_id": "A11"
+}

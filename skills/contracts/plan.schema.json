@@ -1,0 +1,155 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "benchsage plan",
+  "description": "Output of the Planner skill: what to build, how much of it, at what difficulty, from what material, under which leakage boundaries. Each sub-direction becomes one or more task packages built by the Builder skill.",
+  "type": "object",
+  "required": [
+    "plan_id",
+    "claim",
+    "unit",
+    "sub_directions",
+    "contamination_policy",
+    "baselines",
+    "target_scale"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "plan_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "claim": {
+      "type": "string",
+      "description": "The measurement claim as a contrast: named agent capability, population, and comparison basis."
+    },
+    "unit": {
+      "type": "string",
+      "description": "Independent sampling unit for reporting (task, repository, session, episode)."
+    },
+    "target_scale": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Proposed total task count, justified by capability coverage, independent units, construction and verification budgets. No universal minimum; preserve explicit user scope and version/review any later change."
+    },
+    "sub_directions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "domain",
+          "method",
+          "quota",
+          "difficulty_tiers",
+          "source_material"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "domain": {
+            "type": "string",
+            "enum": [
+              "workplace-artifacts",
+              "gui",
+              "software-engineering",
+              "security",
+              "robotics",
+              "scientific-computing",
+              "memory-dialogue",
+              "multimodal",
+              "web-search",
+              "clinical",
+              "research",
+              "games",
+              "tool-use",
+              "browser",
+              "markets"
+            ]
+          },
+          "method": {
+            "type": "string",
+            "description": "Method-family tag naming the domain method; canonical form is the designer sub-skill directory name, e.g. domains/software-engineering/designer/sub-skills/issue-to-patch. Free-form, but must resolve to one designer sub-skill."
+          },
+          "quota": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "difficulty_tiers": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string"
+            },
+            "description": "Construction-side strata defined by generation parameters or source-selection criteria. One stratum is sufficient when a difficulty range is not required. Distinguish proposed task demands from empirical solver calibration; do not silently relabel tiers after evaluation."
+          },
+          "source_material": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "kind",
+                "pointer"
+              ],
+              "properties": {
+                "kind": {
+                  "type": "string",
+                  "description": "mined-issue | mined-pr | crawled-web | synthetic-program | synthetic-llm | handwritten | hybrid | dynamic"
+                },
+                "pointer": {
+                  "type": "string"
+                },
+                "license": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "difficulty_knobs": {
+            "type": "string",
+            "description": "Per-tier generation parameters or source-selection criteria and the reasoning demand they are expected to change. File/document counts alone are descriptive covariates; empirical difficulty requires solver trials."
+          }
+        }
+      }
+    },
+    "contamination_policy": {
+      "type": "object",
+      "required": [
+        "split_unit"
+      ],
+      "properties": {
+        "split_unit": {
+          "type": "string",
+          "description": "When splits apply, the grouping boundary that must not straddle them: repository, website, scene, time, entity, session or question lineage. Use not_applicable with a rationale in notes when no split is needed for the stated claim."
+        },
+        "time_cutoff": {
+          "type": "string",
+          "description": "ISO date; source material after this date only, when the claim is future issue-solving."
+        },
+        "private_holdout": {
+          "type": "boolean"
+        },
+        "canary": {
+          "type": "string",
+          "description": "Optional canary token for a justified exposure check; output grading alone does not require one."
+        },
+        "notes": {
+          "type": "string"
+        }
+      }
+    },
+    "baselines": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "string",
+        "description": "At minimum a floor control and an executable reference control; model baselines, human anchors and proven oracle ceilings when relevant to the requested claim."
+      }
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "claims": [
+    {
+      "category": "opposed",
+      "estimate": -0.30022671265596046,
+      "evidence": "comparable_type",
+      "id": "comparable_type",
+      "interpretation": "observational",
+      "interval": [
+        -0.6146566645257482,
+        -0.02140117603894244
+      ],
+      "null": 0,
+      "population": "chemically overlapping recorded wines",
+      "uncertainty": "stratified_bootstrap",
+      "units": "quality score"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "group": "type",
+        "table": "data",
+        "trim": 0.02,
+        "variables": [
+          "alcohol",
+          "volatile_acidity",
+          "residual_sugar",
+          "density",
+          "pH",
+          "sulphates"
+        ]
+      },
+      "id": "support",
+      "op": "overlap"
+    },
+    {
+      "args": {
+        "columns": [
+          {
+            "breaks": [
+              10.3
+            ],
+            "columns": [
+              "alcohol"
+            ],
+            "kind": "bin",
+            "name": "s0"
+          },
+          {
+            "breaks": [
+              0.29
+            ],
+            "columns": [
+              "volatile_acidity"
+            ],
+            "kind": "bin",
+            "name": "s1"
+          },
+          {
+            "breaks": [
+              3.0
+            ],
+            "columns": [
+              "residual_sugar"
+            ],
+            "kind": "bin",
+            "name": "s2"
+          },
+          {
+            "breaks": [
+              0.99489
+            ],
+            "columns": [
+              "density"
+            ],
+            "kind": "bin",
+            "name": "s3"
+          },
+          {
+            "breaks": [
+              3.21
+            ],
+            "columns": [
+              "pH"
+            ],
+            "kind": "bin",
+            "name": "s4"
+          },
+          {
+            "breaks": [
+              0.51
+            ],
+            "columns": [
+              "sulphates"
+            ],
+            "kind": "bin",
+            "name": "s5"
+          }
+        ],
+        "table": "support"
+      },
+      "id": "strata",
+      "op": "derive"
+    },
+    {
+      "args": {
+        "factor": "type",
+        "levels": [
+          "red",
+          "white"
+        ],
+        "outcome": "quality",
+        "strata": [
+          "s0",
+          "s1",
+          "s2",
+          "s3",
+          "s4",
+          "s5"
+        ],
+        "table": "strata"
+      },
+      "id": "comparable_type",
+      "op": "stratified_contrast"
+    }
+  ],
+  "task_id": "C08",
+  "version": "1.0"
+}

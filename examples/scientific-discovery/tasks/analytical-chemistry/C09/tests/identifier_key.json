@@ -1,0 +1,4 @@
+{
+  "key": "fcfa7a2a602b5847a1fc1a8addde8de7a14e174e0e9582ab655afc8c2c0feaec",
+  "purpose": "Private HMAC row/group identifiers; public rows shuffled to avoid source-order labels"
+}

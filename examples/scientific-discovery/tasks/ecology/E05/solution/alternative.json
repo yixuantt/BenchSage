@@ -1,0 +1,89 @@
+{
+  "claims": [
+    {
+      "category": "inconclusive",
+      "estimate": 85.75283324338852,
+      "evidence": "unadjusted",
+      "id": "unadjusted",
+      "interpretation": "observational",
+      "interval": [
+        -118.22671729242116,
+        309.0820869632257
+      ],
+      "null": 0,
+      "population": "sampled penguins in 2007 and 2009",
+      "uncertainty": "stratified_bootstrap",
+      "units": "g"
+    },
+    {
+      "category": "inconclusive",
+      "estimate": 5.595329803885914,
+      "evidence": "standardized",
+      "id": "standardized",
+      "interpretation": "observational",
+      "interval": [
+        -64.38198722511903,
+        75.69861114821013
+      ],
+      "null": 0,
+      "population": "sampled penguins in 2007 and 2009",
+      "uncertainty": "stratified_bootstrap",
+      "units": "g"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "year",
+          "species",
+          "sex"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "factor": "year",
+        "levels": [
+          "2007",
+          "2009"
+        ],
+        "outcome": "body_mass_g",
+        "strata": [],
+        "table": "data"
+      },
+      "id": "unadjusted",
+      "op": "stratified_contrast"
+    },
+    {
+      "args": {
+        "factor": "year",
+        "levels": [
+          "2007",
+          "2009"
+        ],
+        "outcome": "body_mass_g",
+        "strata": [
+          "species",
+          "sex"
+        ],
+        "table": "data"
+      },
+      "id": "standardized",
+      "op": "stratified_contrast"
+    }
+  ],
+  "task_id": "E05",
+  "version": "1.0"
+}

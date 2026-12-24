@@ -1,0 +1,25 @@
+{
+  "claim_contract": {
+    "primary": {
+      "description": "Mean exceedance-run length minus a year/month-preserving independent null at the fixed 150 ug/m3 definition",
+      "interpretation": "observational",
+      "population": "observed station-local hourly calendar, 2010\u20132014",
+      "units": "hours per run above independent null"
+    },
+    "sensitivity": {
+      "description": "Same episode-persistence contrast at the fixed 200 ug/m3 sensitivity definition",
+      "interpretation": "observational",
+      "population": "observed station-local hourly calendar, 2010\u20132014",
+      "units": "hours per run above independent null"
+    }
+  },
+  "data_sha256": "6a7ed3e61f8b4795f0d338d6c21cd8af5e1dc018788c54673365ed7a8fdfaa85",
+  "observation_unit": "one local-time observational period",
+  "predictor_allowlist": [],
+  "seed": 235262638,
+  "source_group": "beijing",
+  "source_sha256": [
+    "4127f868775e31b3956522adc0ec75af8937dde6a3896e8beed3a376c6d27f1c"
+  ],
+  "task_id": "A08"
+}

@@ -1,0 +1,23 @@
+{
+  "source_material": [
+    {
+      "kind": "mined-repo",
+      "url": "https://github.com/example/repo",
+      "commit": "0123456789abcdef0123456789abcdef01234567",
+      "license": "MIT"
+    }
+  ],
+  "pins": {
+    "base_image": "python:3.11-slim",
+    "upstream_commit": "0123456789abcdef0123456789abcdef01234567",
+    "seeds": {
+      "master": 42
+    }
+  },
+  "generation": {
+    "pipeline": "mined",
+    "artifact_note": "canonical template skeleton"
+  },
+  "dedup_key": "example/skeleton-task-001",
+  "split_group": "example"
+}

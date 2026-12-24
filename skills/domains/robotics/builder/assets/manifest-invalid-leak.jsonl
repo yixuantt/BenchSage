@@ -1,0 +1,2 @@
+{"episode_id":"e-train-1","split":"train","seed":1,"scene_id":"scene-a","task":"put mug in tray"}
+{"episode_id":"e-test-1","split":"test","seed":2,"scene_id":"scene-a","task":"put mug in tray","target_pose":[1,2,3]}

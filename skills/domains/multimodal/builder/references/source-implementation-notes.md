@@ -1,0 +1,25 @@
+# Source implementation notes and verification boundary
+
+## Scope
+
+This domain spans 78 multimodal agent benchmarks indexed in [source provenance](../../designer/references/source-provenance.md). Upstream multimodal repositories frequently split code and media assets across GitHub, Hugging Face, and external cloud buckets under distinct licenses; pin an exact commit and verify asset terms before adapting any workflow.
+
+## Upstream documentation and version conflicts
+
+- **PPTC** ([GitHub](https://github.com/gydpku/PPTC)): covers creation/editing turns, gold label generation, `PPTX-Match` attribute/spatial-relation checks, FastChat/API setup, and `main.py --prepare --dataset long|short` (generated PPT files are absent from the repository and must be prepared first). Note an upstream CLI discrepancy: the README's evaluation snippet leaves `--evaluation_name` without a value, whereas the argument parser uses mutually exclusive `--tf`/`--sess` flags; check the parser on your pinned checkout.
+- **AgentVidBench** ([GitHub](https://github.com/krafton-ai/agentvidbench)): ships 100 multiple-choice video questions requiring `ffmpeg` and `hf download agentvidbench/agentvidbench --repo-type dataset --local-dir dataset` (`questions.jsonl`, `videos.jsonl`, 71 MP4s, and SRT transcripts), with `inference.py` and `evaluate.py` entrypoints. Check `vllm` version alignment on checkout (`requirements.txt` and README list `0.20.1`, while an inference docstring references `0.19.1`).
+- **OmniGAIA** ([GitHub](https://github.com/RUC-NLPIR/OmniGAIA)): documents source collection, signal/event-graph construction, multi-stage QA verification, and media storage under `data/{videos,audios,images}`, with configurable action limits and active-perception tools.
+- **IBCBench** ([Hugging Face dataset card](https://huggingface.co/datasets/CyberDancer/IBCBench)): distributes a 667-query JSONL (`query_id`, `query`, `image_ids`), user-partitioned photo metadata/ID mappings, and an optional image fetcher via `hf download CyberDancer/IBCBench --repo-type dataset --local-dir IBCBench`. Project annotations are Apache-2.0 while individual YFCC images retain their own Creative Commons licenses.
+
+## Consequential source-specific implementation facts
+
+- **PPTC (2311.01767):** `prepare → infer → evaluate` sequence; FastChat ports 21007/21008/8000; `PPTX-Match` evaluates output state with attribute equality and labeled spatial relations. Watch for untracked generated PPT files, undeclared `tiktoken`/`tqdm` dependencies, hardcoded `PPT_code` paths, session file naming assumptions, and the `--evaluation_name` vs `--tf`/`--sess` flag mismatch. Do not conflate API-sequence exactness with artifact completion.
+- **VIoT-Tool (2312.00401):** 11 tools over a city/video tag knowledge base; records span multiple schemas without a bundled grading script, several tool names differ between gold labels and registered tools, and media/checkpoint assets are incomplete. Treat it as a reference for decomposed decision/tool/input/trajectory metrics rather than a drop-in runnable oracle.
+- **Dyn-VQA (2411.02937):** bilingual answers, date snapshots, and token F1-recall; older snapshots misspell `gloden_query`, repeat IDs across snapshots, and omit `requirements.txt` and committed reference predictions. Dynamic claims require explicit snapshot cutoffs and a refresh policy.
+- **Unshipped task-construction pipelines:** several repositories release evaluation data or runners without task-generation code, including OST-Bench (construction not included), VISTA-Gym (conversion/registry only), UniVA-Bench (task-set construction and grading omitted), WidgetVABench (no standalone benchmark grader), LME-Bench (generation scripts omitted), and FSTR (README plan only). Do not infer a construction pipeline from an evaluator or paper summary alone.
+- **Artifact evaluators vary by format:** PPTC uses a structured PPTX state oracle; TSBench runs desktop COM with planner/parser/processor/applier stages and a VLM judge; MMArt-Bench uses Lightroom/A2L plus semantic and pixel losses; Figma Edit Replay evaluates both visual reconstruction and atomic editability; and LME-Bench judges per-turn deltas and degradation. Keep these integration contracts distinct.
+- **Scorer diversity:** exact answer plus process milestones (AgentVidBench), token F1-recall (Dyn-VQA), checklist rubrics (Mind-Bench), entity-diff plus LLM judge (MM-ToolSandBox), pairwise/reference-free judges (ATP-Bench), state predicates plus LCS trace similarity (WidgetVABench), and set-level bundle scores (IBCBench) measure distinct constructs and should not be flattened into one generic LLM judge.
+
+## Resource policy for a new benchmark
+
+An upstream `hf download` command or public repository URL does not grant permission to redistribute underlying images, video, or audio. Inspect the dataset card and per-asset terms before reuse; for non-redistributable media, store stable IDs, SHA-256 checksums, and license records with an authorized fetcher, or supply a self-contained synthetic offline fixture. Never write API keys into manifests or run logs.

@@ -1,0 +1,108 @@
+{
+  "claims": [
+    {
+      "category": "inconclusive",
+      "estimate": 82.84709024581275,
+      "evidence": "unadjusted",
+      "id": "unadjusted",
+      "interpretation": "observational",
+      "interval": [
+        -127.74516400254848,
+        293.43934449417395
+      ],
+      "null": 0,
+      "population": "sampled penguins in 2007 and 2009",
+      "uncertainty": "HC3",
+      "units": "g"
+    },
+    {
+      "category": "inconclusive",
+      "estimate": 82.84709024581275,
+      "evidence": "standardized",
+      "id": "standardized",
+      "interpretation": "observational",
+      "interval": [
+        -127.74516400254848,
+        293.43934449417395
+      ],
+      "null": 0,
+      "population": "sampled penguins in 2007 and 2009",
+      "uncertainty": "HC3",
+      "units": "g"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "year",
+          "species",
+          "sex"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [
+          "year"
+        ],
+        "outcome": "body_mass_g",
+        "table": "data"
+      },
+      "id": "unadjusted_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "unadjusted_fit",
+        "null": 0,
+        "weights": {
+          "year": 2
+        }
+      },
+      "id": "unadjusted",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [],
+        "covariance": "HC3",
+        "method": "ols",
+        "numeric": [
+          "year"
+        ],
+        "outcome": "body_mass_g",
+        "table": "data"
+      },
+      "id": "standardized_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "standardized_fit",
+        "null": 0,
+        "weights": {
+          "year": 2
+        }
+      },
+      "id": "standardized",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "E05",
+  "version": "1.0"
+}

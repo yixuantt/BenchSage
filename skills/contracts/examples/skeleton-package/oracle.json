@@ -1,0 +1,34 @@
+{
+  "gates": {
+    "gold": {
+      "run": "solution/solve.sh",
+      "expected_reward": 1.0
+    },
+    "nop": {
+      "run": "nop",
+      "expected_reward": 0.0
+    },
+    "boundary": [
+      {
+        "name": "incorrect-fix",
+        "run": "boundary/wrong_fix.sh",
+        "expected_reward": 0.0
+      }
+    ]
+  },
+  "score_semantics": "binary",
+  "protected_paths": [
+    "tests/",
+    "solution/",
+    "boundary/",
+    "oracle.json",
+    "provenance.json"
+  ],
+  "failure_classes": [
+    "agent_failure",
+    "harness_error",
+    "invalid_submission",
+    "timeout",
+    "protected_file_violation"
+  ]
+}

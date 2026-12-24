@@ -1,0 +1,8 @@
+{
+  "backend": "fixed typed-JSON Python engine",
+  "python": "3.11.x",
+  "lock": "environment/requirements.lock",
+  "setup": "Run shared environment/setup.sh with the selected Python 3.11 interpreter and an external virtual-environment destination",
+  "interface_version": "1.0",
+  "public_view": "public/view.json"
+}

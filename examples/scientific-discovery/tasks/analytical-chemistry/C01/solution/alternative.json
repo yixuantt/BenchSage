@@ -1,0 +1,118 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.3383840676575997,
+      "evidence": "marginal",
+      "id": "marginal",
+      "interpretation": "observational",
+      "interval": [
+        0.32340429534832,
+        0.3533638399668794
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "Huber_H1",
+      "units": "quality score / alcohol percent"
+    },
+    {
+      "category": "supported",
+      "estimate": 0.22281846510960068,
+      "evidence": "conditional",
+      "id": "conditional",
+      "interpretation": "observational",
+      "interval": [
+        0.1890742791559748,
+        0.25656265106322657
+      ],
+      "null": 0,
+      "population": "recorded red and white wines",
+      "uncertainty": "Huber_H1",
+      "units": "quality score / alcohol percent"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "categorical": [],
+        "covariance": "HC3",
+        "method": "huber",
+        "numeric": [
+          "alcohol"
+        ],
+        "outcome": "quality",
+        "table": "data"
+      },
+      "id": "marginal_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "marginal_fit",
+        "null": 0,
+        "weights": {
+          "alcohol": 1
+        }
+      },
+      "id": "marginal",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [
+          "type"
+        ],
+        "covariance": "HC3",
+        "method": "huber",
+        "numeric": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "outcome": "quality",
+        "table": "data"
+      },
+      "id": "conditional_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "conditional_fit",
+        "null": 0,
+        "weights": {
+          "alcohol": 1
+        }
+      },
+      "id": "conditional",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "C01",
+  "version": "1.0"
+}

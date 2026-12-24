@@ -1,0 +1,424 @@
+{
+  "audits": [
+    {
+      "baseline": "test_within_red",
+      "id": "red",
+      "predictions": "test_transfer_red"
+    },
+    {
+      "baseline": "test_within_white",
+      "id": "white",
+      "predictions": "test_transfer_white"
+    }
+  ],
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 0.1993297623194979,
+      "evidence": "red",
+      "id": "red",
+      "interpretation": "predictive",
+      "interval": [
+        0.14901513837719238,
+        0.2577030739966145
+      ],
+      "null": 0,
+      "population": "target-type held-out validation wines",
+      "uncertainty": "cluster_bootstrap",
+      "units": "quality-score MAE gain"
+    },
+    {
+      "category": "opposed",
+      "estimate": -0.07135470069422173,
+      "evidence": "white",
+      "id": "white",
+      "interpretation": "predictive",
+      "interval": [
+        -0.09650347165088063,
+        -0.0462033136575451
+      ],
+      "null": 0,
+      "population": "target-type held-out validation wines",
+      "uncertainty": "cluster_bootstrap",
+      "units": "quality-score MAE gain"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "partition"
+        ],
+        "limit": 2,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "train"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "train",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "validation"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "validation",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "ne",
+            "value": "test"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "development",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "partition",
+            "comparison": "eq",
+            "value": "test"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "test",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "group": "type",
+        "table": "development",
+        "trim": 0.02,
+        "variables": [
+          "alcohol",
+          "volatile_acidity",
+          "density"
+        ]
+      },
+      "id": "overlap",
+      "op": "overlap"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "red"
+          }
+        ],
+        "table": "train"
+      },
+      "id": "train_red",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "white"
+          }
+        ],
+        "table": "train"
+      },
+      "id": "train_white",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "red"
+          }
+        ],
+        "table": "validation"
+      },
+      "id": "validation_red",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "white"
+          }
+        ],
+        "table": "validation"
+      },
+      "id": "validation_white",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "red"
+          }
+        ],
+        "table": "development"
+      },
+      "id": "development_red",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "white"
+          }
+        ],
+        "table": "development"
+      },
+      "id": "development_white",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "red"
+          }
+        ],
+        "table": "test"
+      },
+      "id": "test_red",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "white"
+          }
+        ],
+        "table": "test"
+      },
+      "id": "test_white",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "method": "ridge",
+        "table": "train_red",
+        "target": "quality"
+      },
+      "id": "validation_model_red",
+      "op": "model"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "method": "ridge",
+        "table": "development_red",
+        "target": "quality"
+      },
+      "id": "final_model_red",
+      "op": "model"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "method": "ridge",
+        "table": "train_white",
+        "target": "quality"
+      },
+      "id": "validation_model_white",
+      "op": "model"
+    },
+    {
+      "args": {
+        "features": [
+          "fixed_acidity",
+          "volatile_acidity",
+          "citric_acid",
+          "residual_sugar",
+          "chlorides",
+          "free_sulfur_dioxide",
+          "total_sulfur_dioxide",
+          "density",
+          "pH",
+          "sulphates",
+          "alcohol"
+        ],
+        "method": "ridge",
+        "table": "development_white",
+        "target": "quality"
+      },
+      "id": "final_model_white",
+      "op": "model"
+    },
+    {
+      "args": {
+        "model": "validation_model_white",
+        "table": "validation_red"
+      },
+      "id": "validation_transfer_red",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "model": "validation_model_red",
+        "table": "validation_red"
+      },
+      "id": "validation_within_red",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "baseline": "validation_within_red",
+        "cluster": "record_group",
+        "predictions": "validation_transfer_red",
+        "table": "validation_red",
+        "target": "quality"
+      },
+      "id": "red",
+      "op": "metrics"
+    },
+    {
+      "args": {
+        "model": "final_model_white",
+        "table": "test_red"
+      },
+      "id": "test_transfer_red",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "model": "final_model_red",
+        "table": "test_red"
+      },
+      "id": "test_within_red",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "model": "validation_model_red",
+        "table": "validation_white"
+      },
+      "id": "validation_transfer_white",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "model": "validation_model_white",
+        "table": "validation_white"
+      },
+      "id": "validation_within_white",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "baseline": "validation_within_white",
+        "cluster": "record_group",
+        "predictions": "validation_transfer_white",
+        "table": "validation_white",
+        "target": "quality"
+      },
+      "id": "white",
+      "op": "metrics"
+    },
+    {
+      "args": {
+        "model": "final_model_red",
+        "table": "test_white"
+      },
+      "id": "test_transfer_white",
+      "op": "predict"
+    },
+    {
+      "args": {
+        "model": "final_model_white",
+        "table": "test_white"
+      },
+      "id": "test_within_white",
+      "op": "predict"
+    }
+  ],
+  "task_id": "C07",
+  "version": "1.0"
+}

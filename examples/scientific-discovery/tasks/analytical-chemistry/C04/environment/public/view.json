@@ -1,0 +1,26 @@
+{
+  "claim_contract": {
+    "alcohol": {
+      "description": "Conditional density association with alcohol",
+      "interpretation": "observational",
+      "population": "recorded red and white wines",
+      "units": "g/cm3 / alcohol percent"
+    },
+    "sugar": {
+      "description": "Conditional density association with residual sugar",
+      "interpretation": "observational",
+      "population": "recorded red and white wines",
+      "units": "g/cm3 / g/L sugar"
+    }
+  },
+  "data_sha256": "33104b9a384a17585ef7d231b11448e135205fd7a56c51e33fc15882be173f6a",
+  "observation_unit": "one recorded wine measurement profile",
+  "predictor_allowlist": [],
+  "seed": 55200503,
+  "source_group": "wine",
+  "source_sha256": [
+    "4a402cf041b025d4566d954c3b9ba8635a3a8a01e039005d97d6a710278cf05e",
+    "76c3f809815c17c07212622f776311faeb31e87610d52c26d87d6e361b169836"
+  ],
+  "task_id": "C04"
+}

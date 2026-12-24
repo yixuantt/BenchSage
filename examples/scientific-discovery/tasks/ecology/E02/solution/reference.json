@@ -1,0 +1,145 @@
+{
+  "claims": [
+    {
+      "category": "supported",
+      "estimate": 49.68556640610013,
+      "evidence": "pooled",
+      "id": "pooled",
+      "interpretation": "observational",
+      "interval": [
+        46.84105757171717,
+        52.530075240483086
+      ],
+      "null": 0,
+      "population": "sampled penguins",
+      "uncertainty": "HC3",
+      "units": "g/mm"
+    },
+    {
+      "category": "supported",
+      "estimate": 40.70540077728465,
+      "evidence": "within",
+      "id": "within",
+      "interpretation": "observational",
+      "interval": [
+        35.01383583377466,
+        46.39696572079465
+      ],
+      "null": 0,
+      "population": "sampled penguins",
+      "uncertainty": "HC3",
+      "units": "g/mm"
+    },
+    {
+      "category": "supported",
+      "estimate": 20.02491543029313,
+      "evidence": "sex_conditioned",
+      "id": "sex_conditioned",
+      "interpretation": "observational",
+      "interval": [
+        14.632363327968633,
+        25.41746753261763
+      ],
+      "null": 0,
+      "population": "sampled penguins",
+      "uncertainty": "HC3",
+      "units": "g/mm"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "species",
+          "sex"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "covariance": "HC3",
+        "numeric": [
+          "flipper_length_mm"
+        ],
+        "outcome": "body_mass_g",
+        "table": "data"
+      },
+      "id": "pooled_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "pooled_fit",
+        "weights": {
+          "flipper_length_mm": 1
+        }
+      },
+      "id": "pooled",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [
+          "species"
+        ],
+        "covariance": "HC3",
+        "numeric": [
+          "flipper_length_mm"
+        ],
+        "outcome": "body_mass_g",
+        "table": "data"
+      },
+      "id": "within_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "within_fit",
+        "weights": {
+          "flipper_length_mm": 1
+        }
+      },
+      "id": "within",
+      "op": "contrast"
+    },
+    {
+      "args": {
+        "categorical": [
+          "species",
+          "sex"
+        ],
+        "covariance": "HC3",
+        "numeric": [
+          "flipper_length_mm"
+        ],
+        "outcome": "body_mass_g",
+        "table": "data"
+      },
+      "id": "sex_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "sex_fit",
+        "weights": {
+          "flipper_length_mm": 1
+        }
+      },
+      "id": "sex_conditioned",
+      "op": "contrast"
+    }
+  ],
+  "task_id": "E02",
+  "version": "1.0"
+}

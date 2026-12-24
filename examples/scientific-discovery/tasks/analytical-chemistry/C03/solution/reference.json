@@ -1,0 +1,162 @@
+{
+  "claims": [
+    {
+      "category": "opposed",
+      "estimate": -0.08939925534839427,
+      "evidence": "red",
+      "id": "red",
+      "interpretation": "observational",
+      "interval": [
+        -0.09682620559800208,
+        -0.08197230509878646
+      ],
+      "null": 0,
+      "population": "recorded wines within each type",
+      "uncertainty": "HC3",
+      "units": "pH / g/L tartaric acid"
+    },
+    {
+      "category": "opposed",
+      "estimate": -0.07902160781895205,
+      "evidence": "white",
+      "id": "white",
+      "interpretation": "observational",
+      "interval": [
+        -0.08348076245801618,
+        -0.07456245317988792
+      ],
+      "null": 0,
+      "population": "recorded wines within each type",
+      "uncertainty": "HC3",
+      "units": "pH / g/L tartaric acid"
+    }
+  ],
+  "nodes": [
+    {
+      "args": {
+        "view": "observations"
+      },
+      "id": "data",
+      "op": "load"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "limit": 3,
+        "table": "data"
+      },
+      "id": "coverage",
+      "op": "inspect"
+    },
+    {
+      "args": {
+        "by": [
+          "type"
+        ],
+        "table": "data",
+        "x": "fixed_acidity",
+        "y": "pH"
+      },
+      "id": "equivalence_check",
+      "op": "association"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "red"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "red_data",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "covariance": "HC3",
+        "numeric": [
+          "fixed_acidity"
+        ],
+        "outcome": "pH",
+        "powers": [
+          {
+            "column": "fixed_acidity",
+            "degree": 2
+          }
+        ],
+        "table": "red_data"
+      },
+      "id": "red_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "red_fit",
+        "ranges": [
+          [
+            5,
+            9
+          ]
+        ],
+        "table": "red_data",
+        "variable": "fixed_acidity"
+      },
+      "id": "red",
+      "op": "curve"
+    },
+    {
+      "args": {
+        "conditions": [
+          {
+            "column": "type",
+            "comparison": "eq",
+            "value": "white"
+          }
+        ],
+        "table": "data"
+      },
+      "id": "white_data",
+      "op": "filter"
+    },
+    {
+      "args": {
+        "covariance": "HC3",
+        "numeric": [
+          "fixed_acidity"
+        ],
+        "outcome": "pH",
+        "powers": [
+          {
+            "column": "fixed_acidity",
+            "degree": 2
+          }
+        ],
+        "table": "white_data"
+      },
+      "id": "white_fit",
+      "op": "fit"
+    },
+    {
+      "args": {
+        "model": "white_fit",
+        "ranges": [
+          [
+            5,
+            9
+          ]
+        ],
+        "table": "white_data",
+        "variable": "fixed_acidity"
+      },
+      "id": "white",
+      "op": "curve"
+    }
+  ],
+  "task_id": "C03",
+  "version": "1.0"
+}

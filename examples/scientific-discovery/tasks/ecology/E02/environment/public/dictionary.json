@@ -1,0 +1,49 @@
+{
+  "_row_id": {
+    "description": "Opaque within-task record identifier; not a feature",
+    "units": "identifier"
+  },
+  "bill_depth_mm": {
+    "description": "bill_depth_mm",
+    "dtype": "float64",
+    "units": "mm"
+  },
+  "bill_length_mm": {
+    "description": "bill_length_mm",
+    "dtype": "float64",
+    "units": "mm"
+  },
+  "body_mass_g": {
+    "description": "body_mass_g",
+    "dtype": "float64",
+    "units": "g"
+  },
+  "flipper_length_mm": {
+    "description": "flipper_length_mm",
+    "dtype": "float64",
+    "units": "mm"
+  },
+  "island": {
+    "description": "island",
+    "dtype": "object",
+    "units": "category"
+  },
+  "sex": {
+    "description": "sex",
+    "dtype": "object",
+    "units": "category"
+  },
+  "species": {
+    "description": "species",
+    "dtype": "object",
+    "units": "category"
+  },
+  "study": {
+    "description": "Gorman, Williams and Fraser (2014), PLoS ONE 9:e90081; measurements from Palmer Archipelago in 2007\u20132009. Data supplied by Kristen Gorman and Palmer Station Antarctica LTER; simplified table by Horst, Hill and Gorman (2020), DOI 10.5281/zenodo.3960218; CC0."
+  },
+  "year": {
+    "description": "year",
+    "dtype": "int64",
+    "units": "calendar year"
+  }
+}
