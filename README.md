@@ -53,13 +53,5 @@ tests/       Adapter and contract tests (`pytest skills/ tests/`)
 ## Citation
 
 ```bibtex
-@misc{tang2026benchsage,
-  title={BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests},
-  author={Yixuan Tang and Yi Yang},
-  year={2026},
-  eprint={26XX.XXXXX},
-  archivePrefix={arXiv},
-  primaryClass={cs.AI},
-  url={https://arxiv.org/abs/26XX.XXXXX}
-}
+
 ```
