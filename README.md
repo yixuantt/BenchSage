@@ -2,11 +2,15 @@
   <img src="assets/banner.png" alt="BenchSage" width="100%" />
 </p>
 
-# BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests
+<p align="center">
+  <a href="https://arxiv.org/abs/26XX.XXXXX"><img src="https://img.shields.io/badge/arXiv-Coming_Soon-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="Paper" /></a>
+  <a href="skills/domains/ROUTES.md"><img src="https://img.shields.io/badge/Skills-Routes-2d7d5e?style=flat-square&logo=bookstack&logoColor=white" alt="Skill Routes" /></a>
+  <a href="pipeline/README.md"><img src="https://img.shields.io/badge/Pipeline-Docs-2563a8?style=flat-square&logo=readthedocs&logoColor=white" alt="Pipeline Docs" /></a>
+  <a href="examples/scientific-discovery/"><img src="https://img.shields.io/badge/Example-Benchmark-1e293b?style=flat-square&logo=python&logoColor=white" alt="Example Benchmark" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-Apache_2.0-64748b?style=flat-square&logo=apache&logoColor=white" alt="License" /></a>
+</p>
 
 **BenchSage** turns a plain-language evaluation request into an executable agent benchmark, pairing a 269-skill library distilled from 1,167 benchmarks across 15 domains ([`skills/`](skills/)) with a four-role Planner, Plan Reviewer, Builder, and Verifier pipeline ([`pipeline/`](pipeline/)).
-
-[Paper (arXiv coming soon)](https://arxiv.org/abs/26XX.XXXXX) · [Skill Routes](skills/domains/ROUTES.md) · [Pipeline Docs](pipeline/README.md) · [Example Benchmark](examples/scientific-discovery/)
 
 ## Quick Start
 
