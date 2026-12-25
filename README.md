@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/26XX.XXXXX"><img src="https://img.shields.io/badge/arXiv-Coming_Soon-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="Paper" /></a>
+  <a href="https://arxiv.org/abs/2612.40707"><img src="https://img.shields.io/badge/arXiv-2612.40707-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="Paper" /></a>
   <a href="skills/domains/ROUTES.md"><img src="https://img.shields.io/badge/Skills-Routes-2d7d5e?style=flat-square&logo=bookstack&logoColor=white" alt="Skill Routes" /></a>
   <a href="pipeline/README.md"><img src="https://img.shields.io/badge/Pipeline-Docs-2563a8?style=flat-square&logo=readthedocs&logoColor=white" alt="Pipeline Docs" /></a>
   <a href="examples/scientific-discovery/"><img src="https://img.shields.io/badge/Example-Benchmark-1e293b?style=flat-square&logo=python&logoColor=white" alt="Example Benchmark" /></a>
@@ -53,5 +53,13 @@ tests/       Adapter and contract tests (`pytest skills/ tests/`)
 ## Citation
 
 ```bibtex
-
+@misc{tang2026benchsagebuildingexecutableagent,
+      title={BenchSage: Building Executable Agent Benchmarks from Plain-Language Requests}, 
+      author={Yixuan Tang and Yi Yang},
+      year={2026},
+      eprint={2612.40707},
+      archivePrefix={arXiv},
+      primaryClass={cs.CL},
+      url={https://arxiv.org/abs/2612.40707}, 
+}
 ```
